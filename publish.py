@@ -11,7 +11,7 @@ def save(msg,*paths):
     if git("status","--porcelain",*paths):
         git("commit","-m",msg);git("pull","--rebase");git("push")
 def send(service,item,url,draft):
-    meta={"instagram":{"type":"reel","shouldShareToFeed":True}} if service=="instagram" else {"tiktok":{"isAiGenerated":True}}
+    meta={"instagram":{"type":"reel","shouldShareToFeed":True,"isAiGenerated":True}} if service=="instagram" else {"tiktok":{"isAiGenerated":True}}
     inp={"channelId":CHANNELS[service],"text":item["caption"],"schedulingType":"automatic","mode":"shareNow",
          "metadata":meta,"assets":[{"video":{"url":url,"metadata":{"thumbnailOffset":500}}}]}
     if draft: inp.update(mode="addToQueue",saveToDraft=True)
