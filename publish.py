@@ -1,6 +1,6 @@
 """Render the next unposted item and send it to Buffer. Modes: preview, draft, publish."""
 import json,os,subprocess,sys,time,urllib.request
-from render import render
+from carpenter import render
 REPO=os.environ.get("GITHUB_REPOSITORY","lovaelufimov12-crypto/InstaTiktokdiy")
 CHANNELS={"instagram":"6b1fd76ace80d47a49ae7e45","tiktok":"6b1fd7fcce80d47a49ae8312"}
 QUERY="""mutation P($input: CreatePostInput!){createPost(input:$input){
