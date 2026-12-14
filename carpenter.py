@@ -83,6 +83,7 @@ def stage(i,p,t,mouth):
     px,py=s["plug"];g.line([(800,1315),(850,1325),(px+10,(py+1325)/2),(px,py)],10,INK);g.box((px-24,py-20,px+24,py+22),8,(70,70,75))
     if s["lamp"]: bulb(g,*BULB,s["lamp"],s["lit"])
     # carpenter
+    g.d.text((540*S,180*S),"@random.facts.diy",font=F(38*S),fill=(120,90,70),anchor="mm")
     bob=4*math.sin(t*2.5)
     for x in (360,440): g.box((x,1360,x+75,1620),20,DENIM);g.box((x-10,1590,x+90,1650),22,(100,65,40))
     g.box((320,1085+bob,520,1400),50,SHIRT);g.box((350,1210+bob,490,1400),18,DENIM)
@@ -97,8 +98,7 @@ def stage(i,p,t,mouth):
         else: g.oval(hx+x+look,hy-8,10,13,INK,False)
     g.oval(hx+look+6,hy+20,14,12,(225,160,125),False)
     g.arc(hx+look,hy+22,52,35,145,(120,75,45),16)  # beard line
-    if mouth>.08: g.oval(hx+look+4,hy+52,22,6+20*mouth,(110,40,40))
-    else: g.arc(hx+look+4,hy+30,28,30,150,INK,7)
+    g.d.chord([(hx+look-24)*S,(hy+26)*S,(hx+look+32)*S,(hy+70)*S],0,180,fill=(255,255,255),outline=INK,width=5*S)
     g.d.pieslice([(hx-108)*S,(hy-145)*S,(hx+108)*S,(hy+45)*S],180,360,fill=HAT,outline=INK,width=6*S)
     g.box((hx-125,hy-58,hx+135,hy-35),10,HAT)
     arm(g,(345,1125+bob),s["l"],-1 if s["l"][1]<1125 else 1);arm(g,(495,1125+bob),s["r"],1)
@@ -106,12 +106,24 @@ def stage(i,p,t,mouth):
         if kind: x,y=s[hand];bulb(g,x,y-62,kind);g.oval(x,y,32,22,SKIN)
     if s.get("thumb"): x,y=s["r"];g.line([(x-5,y-10),(x-5,y-62)],30,SKIN)
     return im.reduce(S)
-def card(i):
-    t=Image.new("RGBA",(W,H));d=ImageDraw.Draw(t)
-    d.text((540,180),"@random.facts.diy",font=F(38),fill=(120,90,70),anchor="mm")
-    d.rounded_rectangle((70,250,1010,620),50,fill=(18,24,48))
-    f=F(68);lines=wrap(d,STEPS[i][0],f,840);y=435-len(lines)*44
-    for l in lines: d.text((540,y),l,font=f,fill=(255,209,63) if i in(0,6) else (248,248,245),anchor="ma");y+=88
+def chunks(text,n=4):
+    """Caption groups of at most n words, never crossing punctuation."""
+    out=[[]]
+    for w in text.split():
+        out[-1].append(w)
+        if len(out[-1])==n or w[-1] in ",.!?:": out.append([])
+    return [" ".join(c) for c in out if c]
+def caption_at(text,sec,length):
+    """Timing follows the share of characters spoken; pauses after punctuation count extra."""
+    c=chunks(text);weight=[len(x)+(6 if x[-1] in ",.!?:" else 0) for x in c];acc=0
+    for x,wt in zip(c,weight):
+        acc+=wt
+        if sec<length*acc/sum(weight): return x
+    return c[-1]
+def card(line):
+    t=Image.new("RGBA",(W,H));d=ImageDraw.Draw(t);size=64
+    while d.textlength(line,font=F(size))>900: size-=2
+    d.text((540,600),line,font=F(size),fill=(255,255,255),anchor="mm",stroke_width=7,stroke_fill=(0,0,0))
     return t
 def voices(tmp):
     if not os.path.exists("voices/kokoro-v1.0.onnx"): return [array.array("h")]*len(STEPS)
@@ -119,7 +131,7 @@ def voices(tmp):
     from kokoro_onnx import Kokoro
     k=Kokoro("voices/kokoro-v1.0.onnx","voices/voices-v1.0.bin");out=[]
     for i,(_,text) in enumerate(STEPS):
-        a,rate=k.create(text,voice="af_heart",speed=0.95,lang="en-us")
+        a,rate=k.create(text,voice="am_michael",speed=0.95,lang="en-us")
         sf.write(f"{tmp}/k{i}.wav",a,rate);run("-i",f"{tmp}/k{i}.wav","-ar",str(SR),"-ac","1",f"{tmp}/r{i}.wav")
         with wave.open(f"{tmp}/r{i}.wav") as w: out.append(array.array("h",w.readframes(w.getnframes())))
     return out
@@ -131,11 +143,11 @@ def main(out):
         "-i",f"{tmp}/m.wav","-c:v","libx264","-preset","veryfast","-crf","21","-pix_fmt","yuv420p","-c:a","aac","-shortest",out],stdin=subprocess.PIPE)
     t=0
     for i,(part,dur) in enumerate(zip(parts,durs)):
-        c=card(i);n=round(dur*30)
+        n=round(dur*30);length=len(part)/SR if part else dur-.6;cards={}
         for k in range(n):
-            a=int((k/30-.2)*SR);chunk=part[max(a,0):max(a+1470,0)]
-            mouth=min(1,sum(map(abs,chunk))/len(chunk)/4000) if chunk else 0
-            f=stage(i,k/max(1,n-1),t,mouth);f.paste(c,(0,0),c);enc.stdin.write(f.tobytes());t+=1/30
+            line=caption_at(STEPS[i][1],k/30-.2,length)
+            if line not in cards: cards[line]=card(line)
+            c=cards[line];f=stage(i,k/max(1,n-1),t,0);f.paste(c,(0,0),c);enc.stdin.write(f.tobytes());t+=1/30
     enc.stdin.close()
     if enc.wait(): sys.exit("ffmpeg failed")
 if __name__=="__main__":
