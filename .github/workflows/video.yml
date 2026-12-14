@@ -5,7 +5,7 @@ on:
       mode:
         description: "preview = only make video, draft = Buffer draft, publish = post now"
         type: choice
-        options: [preview, draft, publish]
+        options: [preview, draft, publish, sample]
         default: preview
 permissions:
   contents: write
@@ -25,7 +25,15 @@ jobs:
       - run: |
           git config user.name "video-bot"
           git config user.email "video-bot@users.noreply.github.com"
-      - run: python publish.py "${{ inputs.mode || 'publish' }}"
+      - if: inputs.mode == 'sample'
+        run: |
+          pip install kokoro-onnx soundfile
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          curl -sSfL -o voices/kokoro-v1.0.onnx $base/kokoro-v1.0.onnx
+          curl -sSfL -o voices/voices-v1.0.bin $base/voices-v1.0.bin
+          python carpenter.py
+      - if: inputs.mode != 'sample'
+        run: python publish.py "${{ inputs.mode || 'publish' }}"
         env:
           PIPER_VOICE: en_US-ljspeech-medium
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}

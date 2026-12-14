@@ -1,0 +1,142 @@
+"""Sample: cartoon carpenter changes a light bulb. Voice: Kokoro (if model files exist)."""
+import array,math,os,subprocess,sys,tempfile,wave
+from PIL import Image,ImageDraw
+from render import F,wrap,run,soundtrack,SR,W,H
+STEPS=[("Change a light bulb safely","Let's change a light bulb, the safe way."),
+("Unplug the lamp and let the bulb cool","First, unplug the lamp, and give the old bulb time to cool down."),
+("Twist the old bulb out, counterclockwise","Now gently twist the old bulb counterclockwise, and lift it out."),
+("Match the fitting and wattage","Check that the new bulb has the same fitting, and a wattage your lamp can handle."),
+("Screw in the new bulb, clockwise","Screw the new one in clockwise, until it's snug. Don't force it."),
+("Plug in and switch on","Plug the lamp back in, switch it on, and you're done!"),
+("Save this for later","Save this for later, and follow for more.")]
+INK=(45,35,35);SKIN=(240,190,150);SHIRT=(200,70,60);DENIM=(60,90,140);HAT=(255,200,40);WOOD=(170,115,65)
+S=2
+BULB=(760,1065);PLUG=(875,1190);OUT=(800,1310);REST_L=(290,1340);REST_R=(560,1340)
+def ease(p): p=max(0,min(1,p));return p*p*(3-2*p)
+def mix(a,b,p): p=ease(p);return (a[0]+(b[0]-a[0])*p,a[1]+(b[1]-a[1])*p)
+def path(p,*k):
+    """k = (time, point) keyframes"""
+    for (t0,a),(t1,b) in zip(k,k[1:]):
+        if p<=t1: return mix(a,b,(p-t0)/(t1-t0))
+    return k[-1][1]
+def state(i,p,t):
+    """hands, plug position, held/lamp bulbs, lamp lit"""
+    s=dict(l=REST_L,r=REST_R,plug=OUT if 1<i<5 else PLUG,lamp="old" if i<3 else "new" if i>4 else None,
+           lbulb=None,rbulb=None,lit=i in(0,6))
+    grip=(BULB[0],BULB[1]+55);wig=lambda:(grip[0]+22*math.sin(t*9),grip[1])
+    if i==0: s["r"]=path(p,(0,REST_R),(.25,(640,930)),(1,(660+20*math.sin(t*5),920)))
+    elif i==1:
+        s["r"]=path(p,(0,REST_R),(.3,PLUG),(.4,PLUG),(.65,OUT),(1,REST_R))
+        s["plug"]=PLUG if p<.4 else mix(PLUG,OUT,(p-.4)/.25)
+    elif i==2:
+        if p<.25: s["r"]=mix(REST_R,grip,p/.25)
+        elif p<.65: s["r"]=wig()
+        else:
+            s["r"]=path(p,(.65,grip),(.95,(600,1060)));s["lamp"]=None;s["rbulb"]="old"
+    elif i==3:
+        s.update(l=mix(REST_L,(250,1010),p/.25),r=mix((600,1060),(640,1010),p/.25),lbulb="old",rbulb="new")
+    elif i==4:
+        s["l"]=REST_L
+        if p<.3: s["r"]=mix((640,1010),grip,p/.3);s["rbulb"]="new"
+        elif p<.8: s["r"]=wig();s["lamp"]="new"
+        else: s["r"]=mix(grip,REST_R,(p-.8)/.2);s["lamp"]="new"
+    elif i==5:
+        s["r"]=path(p,(0,REST_R),(.15,OUT),(.4,PLUG),(.5,PLUG),(.7,(765,1285)),(1,REST_R))
+        s["plug"]=OUT if p<.15 else mix(OUT,PLUG,(p-.15)/.25)
+        s["lit"]=p>.7
+    else: s["r"]=mix(REST_R,(620,1000),p/.3);s["thumb"]=True
+    return s
+class Pen:
+    def __init__(s,d): s.d=d
+    def box(s,xy,r,fill,o=True): s.d.rounded_rectangle([v*S for v in xy],r*S,fill=fill,outline=INK if o else None,width=6*S)
+    def oval(s,x,y,rx,ry,fill,o=True): s.d.ellipse([(x-rx)*S,(y-ry)*S,(x+rx)*S,(y+ry)*S],fill=fill,outline=INK if o else None,width=6*S)
+    def line(s,pts,w,fill):
+        s.d.line([(x*S,y*S) for x,y in pts],fill=fill,width=w*S,joint="curve")
+        for x,y in (pts[0],pts[-1]): s.oval(x,y,w/2,w/2,fill,False)
+    def arc(s,x,y,r,a,b,fill,w): s.d.arc([(x-r)*S,(y-r)*S,(x+r)*S,(y+r)*S],a,b,fill=fill,width=w*S)
+def elbow(a,b,side,n=190):
+    dx,dy=b[0]-a[0],b[1]-a[1];d=min(math.hypot(dx,dy) or 1,2*n-1);h=math.sqrt(n*n-d*d/4)
+    u,v=dx/(math.hypot(dx,dy) or 1),dy/(math.hypot(dx,dy) or 1)
+    return (a[0]+u*d/2-v*h*side,a[1]+v*d/2+u*h*side)
+def arm(g,sh,hand,side):
+    e=elbow(sh,hand,side)
+    for w,c in ((62,INK),(50,SHIRT)): g.line([sh,e,hand],w,c)
+    g.oval(*hand,32,32,SKIN)
+def bulb(g,x,y,kind,lit=False):
+    if lit:
+        for k in range(10):
+            a=k*math.pi/5;g.line([(x+75*math.cos(a),y+75*math.sin(a)),(x+120*math.cos(a),y+120*math.sin(a))],10,HAT)
+    g.oval(x,y,48,52,(255,235,120) if lit else (150,140,135) if kind=="old" else (225,240,255))
+    g.box((x-25,y+40,x+25,y+90),6,(150,155,165))
+    for k in (55,70): g.line([(x-24,y+k),(x+24,y+k+5)],5,INK)
+def stage(i,p,t,mouth):
+    im=Image.new("RGB",(W*S,H*S),(232,215,190));g=Pen(ImageDraw.Draw(im));s=state(i,p,t)
+    g.box((-20,1640,1100,1940),0,(150,105,70))
+    for x,y,w in ((90,800,200),(800,780,190)):  # tool shelves
+        g.box((x,y,x+w,y+22),6,WOOD)
+        for k,c in enumerate(((90,140,170),HAT,(120,160,90))): g.box((x+18+k*58,y-55-k*9,x+60+k*58,y),6,c)
+    g.box((845,1150,915,1240),12,(245,245,240))
+    # workbench and lamp
+    for x in (570,990): g.box((x,1345,x+40,1640),5,(130,85,50))
+    g.box((520,1325,1060,1375),10,WOOD)
+    g.oval(760,1315,90,22,(70,110,110));g.box((746,1150,774,1315),6,(70,110,110));g.box((722,1125,798,1170),8,(90,90,95))
+    px,py=s["plug"];g.line([(800,1315),(850,1325),(px+10,(py+1325)/2),(px,py)],10,INK);g.box((px-24,py-20,px+24,py+22),8,(70,70,75))
+    if s["lamp"]: bulb(g,*BULB,s["lamp"],s["lit"])
+    # carpenter
+    bob=4*math.sin(t*2.5)
+    for x in (360,440): g.box((x,1360,x+75,1620),20,DENIM);g.box((x-10,1590,x+90,1650),22,(100,65,40))
+    g.box((320,1085+bob,520,1400),50,SHIRT);g.box((350,1210+bob,490,1400),18,DENIM)
+    for x in (362,458): g.line([(x,1220+bob),(x-8 if x<400 else x+8,1095+bob)],20,DENIM)
+    g.box((325,1345,515,1385),10,(125,80,45))
+    for x in (335,470): g.box((x,1375,x+40,1445),8,(150,100,55))
+    hx,hy=420,985+bob
+    g.oval(hx,hy,95,100,SKIN)
+    look=10
+    for x in (-30,38):
+        if t%3.4<.12: g.line([(hx+x-10+look,hy-8),(hx+x+10+look,hy-8)],7,INK)
+        else: g.oval(hx+x+look,hy-8,10,13,INK,False)
+    g.oval(hx+look+6,hy+20,14,12,(225,160,125),False)
+    g.arc(hx+look,hy+22,52,35,145,(120,75,45),16)  # beard line
+    if mouth>.08: g.oval(hx+look+4,hy+52,22,6+20*mouth,(110,40,40))
+    else: g.arc(hx+look+4,hy+30,28,30,150,INK,7)
+    g.d.pieslice([(hx-108)*S,(hy-145)*S,(hx+108)*S,(hy+45)*S],180,360,fill=HAT,outline=INK,width=6*S)
+    g.box((hx-125,hy-58,hx+135,hy-35),10,HAT)
+    arm(g,(345,1125+bob),s["l"],-1 if s["l"][1]<1125 else 1);arm(g,(495,1125+bob),s["r"],1)
+    for hand,kind in (("l",s["lbulb"]),("r",s["rbulb"])):
+        if kind: x,y=s[hand];bulb(g,x,y-62,kind);g.oval(x,y,32,22,SKIN)
+    if s.get("thumb"): x,y=s["r"];g.line([(x-5,y-10),(x-5,y-62)],30,SKIN)
+    return im.reduce(S)
+def card(i):
+    t=Image.new("RGBA",(W,H));d=ImageDraw.Draw(t)
+    d.text((540,180),"@random.facts.diy",font=F(38),fill=(120,90,70),anchor="mm")
+    d.rounded_rectangle((70,250,1010,620),50,fill=(18,24,48))
+    f=F(68);lines=wrap(d,STEPS[i][0],f,840);y=435-len(lines)*44
+    for l in lines: d.text((540,y),l,font=f,fill=(255,209,63) if i in(0,6) else (248,248,245),anchor="ma");y+=88
+    return t
+def voices(tmp):
+    if not os.path.exists("voices/kokoro-v1.0.onnx"): return [array.array("h")]*len(STEPS)
+    import soundfile as sf
+    from kokoro_onnx import Kokoro
+    k=Kokoro("voices/kokoro-v1.0.onnx","voices/voices-v1.0.bin");out=[]
+    for i,(_,text) in enumerate(STEPS):
+        a,rate=k.create(text,voice="af_heart",speed=0.95,lang="en-us")
+        sf.write(f"{tmp}/k{i}.wav",a,rate);run("-i",f"{tmp}/k{i}.wav","-ar",str(SR),"-ac","1",f"{tmp}/r{i}.wav")
+        with wave.open(f"{tmp}/r{i}.wav") as w: out.append(array.array("h",w.readframes(w.getnframes())))
+    return out
+def main(out):
+    tmp=tempfile.mkdtemp();parts=voices(tmp)
+    durs=[math.ceil(max(3.2,len(x)/SR+.6 if x else len(s[1].split())/2.5+.8)*30)/30 for x,s in zip(parts,STEPS)]
+    soundtrack(f"{tmp}/m.wav",parts,durs)
+    enc=subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r","30","-i","-",
+        "-i",f"{tmp}/m.wav","-c:v","libx264","-preset","veryfast","-crf","21","-pix_fmt","yuv420p","-c:a","aac","-shortest",out],stdin=subprocess.PIPE)
+    t=0
+    for i,(part,dur) in enumerate(zip(parts,durs)):
+        c=card(i);n=round(dur*30)
+        for k in range(n):
+            a=int((k/30-.2)*SR);chunk=part[max(a,0):max(a+1470,0)]
+            mouth=min(1,sum(map(abs,chunk))/len(chunk)/4000) if chunk else 0
+            f=stage(i,k/max(1,n-1),t,mouth);f.paste(c,(0,0),c);enc.stdin.write(f.tobytes());t+=1/30
+    enc.stdin.close()
+    if enc.wait(): sys.exit("ffmpeg failed")
+if __name__=="__main__":
+    os.makedirs("media",exist_ok=True);main("media/sample-carpenter.mp4")
