@@ -1,0 +1,36 @@
+name: Video
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "preview = only make video, draft = Buffer draft, publish = post now"
+        type: choice
+        options: [preview, draft, publish]
+        default: preview
+permissions:
+  contents: write
+concurrency: video
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install pillow piper-tts
+      - run: python -m piper.download_voices en_US-ljspeech-medium --data-dir voices
+      - run: |
+          git config user.name "video-bot"
+          git config user.email "video-bot@users.noreply.github.com"
+      - run: python publish.py "${{ inputs.mode || 'publish' }}"
+        env:
+          PIPER_VOICE: en_US-ljspeech-medium
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: media/*.mp4

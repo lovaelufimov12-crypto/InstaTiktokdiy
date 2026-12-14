@@ -1,0 +1,51 @@
+"""Render the next unposted item and send it to Buffer. Modes: preview, draft, publish."""
+import json,os,subprocess,sys,time,urllib.request
+from render import render
+REPO=os.environ.get("GITHUB_REPOSITORY","lovaelufimov12-crypto/InstaTiktokdiy")
+CHANNELS={"instagram":"6b1fd76ace80d47a49ae7e45","tiktok":"6b1fd7fcce80d47a49ae8312"}
+QUERY="""mutation P($input: CreatePostInput!){createPost(input:$input){
+ ... on PostActionSuccess{post{id status}} ... on MutationError{message}}}"""
+def git(*a): return subprocess.run(["git",*a],check=True,capture_output=True,text=True).stdout.strip()
+def save(msg,*paths):
+    git("add",*paths)
+    if git("status","--porcelain",*paths):
+        git("commit","-m",msg);git("pull","--rebase");git("push")
+def send(service,item,url,draft):
+    meta={"instagram":{"type":"reel","shouldShareToFeed":True}} if service=="instagram" else {"tiktok":{"isAiGenerated":True}}
+    inp={"channelId":CHANNELS[service],"text":item["caption"],"schedulingType":"automatic","mode":"shareNow",
+         "metadata":meta,"assets":[{"video":{"url":url,"metadata":{"thumbnailOffset":500}}}]}
+    if draft: inp.update(mode="addToQueue",saveToDraft=True)
+    req=urllib.request.Request("https://api.buffer.com",
+        data=json.dumps({"query":QUERY,"variables":{"input":inp}}).encode(),
+        headers={"Content-Type":"application/json","Authorization":"Bearer "+os.environ["BUFFER_API_KEY"],"User-Agent":"random-facts-diy"})
+    res=json.load(urllib.request.urlopen(req,timeout=120))
+    post=((res.get("data") or {}).get("createPost") or {}).get("post")
+    if not post: raise RuntimeError(f"{service}: {json.dumps(res)}")
+    print(service,"ok",post)
+def main(mode):
+    items=json.load(open("content.json"))
+    state=json.load(open("state.json")) if os.path.exists("state.json") else {}
+    item=next((x for x in items if len(state.get(x["id"],[]))<len(CHANNELS)),None)
+    if not item: sys.exit("The content bank is empty. Add more items to content.json.")
+    os.makedirs("media",exist_ok=True);path=f"media/{item['id']}.mp4"
+    if not os.path.exists(path): render(item,path)
+    if mode=="preview": return
+    save(f"Add video {item['id']}",path)
+    url=f"https://cdn.jsdelivr.net/gh/{REPO}@{git('rev-parse','HEAD')}/{path}"
+    for attempt in range(10):
+        try:
+            urllib.request.urlopen(urllib.request.Request(url,method="HEAD",headers={"User-Agent":"Mozilla/5.0"}),timeout=60);break
+        except Exception as e:
+            if attempt==9: raise
+            time.sleep(15)
+    errors=[]
+    for service in CHANNELS:
+        if service in state.get(item["id"],[]): continue
+        try: send(service,item,url,mode=="draft")
+        except Exception as e: errors.append(str(e));continue
+        if mode=="publish":
+            state.setdefault(item["id"],[]).append(service)
+            json.dump(state,open("state.json","w"),indent=1);save(f"Posted {item['id']} to {service}","state.json")
+    if errors: sys.exit("\n".join(errors))
+if __name__=="__main__":
+    main(sys.argv[1] if len(sys.argv)>1 else "preview")

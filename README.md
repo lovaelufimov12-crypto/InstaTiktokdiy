@@ -1,2 +1,3 @@
 # InstaTiktokdiy
-Insta and tiktok diy
+
+Runs from Actions -> Video. Content lives in content.json, posted items in state.json.
