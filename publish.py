@@ -2,7 +2,7 @@
 import json,os,subprocess,sys,time,urllib.request
 from carpenter import render
 REPO=os.environ.get("GITHUB_REPOSITORY","lovaelufimov12-crypto/InstaTiktokdiy")
-CHANNELS={"instagram":"6b1fd76ace80d47a49ae7e45","tiktok":"6b1fd7fcce80d47a49ae8312"}
+CHANNELS={"instagram":"6b1fd76ace80d47a49ae7e45","tiktok":"6b1fd7fcce80d47a49ae8312","youtube":"6b1ff7c6ce80d47a49b04c0d"}
 QUERY="""mutation P($input: CreatePostInput!){createPost(input:$input){
  ... on PostActionSuccess{post{id status}} ... on MutationError{message}}}"""
 def git(*a): return subprocess.run(["git",*a],check=True,capture_output=True,text=True).stdout.strip()
@@ -11,7 +11,10 @@ def save(msg,*paths):
     if git("status","--porcelain",*paths):
         git("commit","-m",msg);git("pull","--rebase");git("push")
 def send(service,item,url,draft):
-    meta={"instagram":{"type":"reel","shouldShareToFeed":True,"isAiGenerated":True}} if service=="instagram" else {"tiktok":{"isAiGenerated":True}}
+    meta={"instagram":{"instagram":{"type":"reel","shouldShareToFeed":True,"isAiGenerated":True}},
+          "tiktok":{"tiktok":{"isAiGenerated":True}},
+          "youtube":{"youtube":{"title":item["title"].rstrip(".")[:100],"categoryId":"26","privacy":"public",
+                                "madeForKids":False,"isAiGenerated":True}}}[service]
     inp={"channelId":CHANNELS[service],"text":item["caption"],"schedulingType":"automatic","mode":"shareNow",
          "metadata":meta,"assets":[{"video":{"url":url,"metadata":{"thumbnailOffset":500}}}]}
     if draft: inp.update(mode="addToQueue",saveToDraft=True)
