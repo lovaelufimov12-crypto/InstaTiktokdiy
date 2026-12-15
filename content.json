@@ -11,7 +11,8 @@
    "Screw the new one in clockwise, until it's snug. Don't force it.",
    "Plug the lamp back in, switch it on, and you're done!"
   ],
-  "outro": "Save this for later, and follow for more."
+  "outro": "Save this, and follow for a new DIY hack every day.",
+  "hook": "Let's change a light bulb, the safe way."
  },
  {
   "id": "microwave-lemon",
@@ -24,7 +25,7 @@
    "Keep the door closed for 5 minutes. Let the steam work.",
    "Carefully remove the hot bowl and wipe the inside clean."
   ],
-  "outro": "Save this for later",
+  "outro": "Save this, and follow for a new DIY hack every day.",
   "caption": "Clean your microwave without scrubbing 🛠️ #diy #lifehacks #homehacks #randomfacts",
   "acts": [
    [
@@ -57,7 +58,8 @@
     "",
     "micro"
    ]
-  ]
+  ],
+  "hook": "Stop scrubbing your microwave."
  },
  {
   "id": "octopus-hearts",
@@ -69,7 +71,7 @@
    "The third one pumps blood to the rest of the body.",
    "Their blood is blue, because it uses copper to carry oxygen."
   ],
-  "outro": "Did you know that?",
+  "outro": "Did you know that? Follow for a new fact every day.",
   "caption": "Octopuses have three hearts 🤯 #randomfacts #didyouknow #facts #learning",
   "acts": [
    [
@@ -97,7 +99,8 @@
     "",
     "🐙"
    ]
-  ]
+  ],
+  "hook": "Octopuses have three hearts."
  },
  {
   "id": "squeaky-hinge",
@@ -109,7 +112,7 @@
    "Wipe off old dirt and add a little grease or oil.",
    "Put the pin back and swing the door a few times."
   ],
-  "outro": "Save this for later",
+  "outro": "Save this, and follow for a new DIY hack every day.",
   "caption": "Stop a squeaky door hinge 🛠️ #diy #lifehacks #homehacks #randomfacts",
   "acts": [
    [
@@ -137,7 +140,8 @@
     "",
     "🚪"
    ]
-  ]
+  ],
+  "hook": "That squeaky door? Fixed in two minutes."
  },
  {
   "id": "banana-berry",
@@ -149,7 +153,7 @@
    "Bananas fit that rule.",
    "Strawberries do not."
   ],
-  "outro": "Did you know that?",
+  "outro": "Did you know that? Follow for a new fact every day.",
   "caption": "A banana is a berry 🤯 #randomfacts #didyouknow #facts #learning",
   "acts": [
    [
@@ -177,7 +181,8 @@
     "",
     "🍌"
    ]
-  ]
+  ],
+  "hook": "A banana is a berry. A strawberry is not."
  },
  {
   "id": "rubber-band-screw",
@@ -189,7 +194,7 @@
    "Press the screwdriver firmly into the band.",
    "Turn slowly. The rubber adds grip."
   ],
-  "outro": "Save this for later",
+  "outro": "Save this, and follow for a new DIY hack every day.",
   "caption": "Rescue a stripped screw 🛠️ #diy #lifehacks #homehacks #randomfacts",
   "acts": [
    [
@@ -217,7 +222,8 @@
     "",
     "🔩"
    ]
-  ]
+  ],
+  "hook": "Stripped screw? Grab a rubber band."
  },
  {
   "id": "venus-day",
@@ -228,7 +234,7 @@
    "Venus takes about 243 Earth days to spin once.",
    "It orbits the Sun in about 225 Earth days."
   ],
-  "outro": "Did you know that?",
+  "outro": "Did you know that? Follow for a new fact every day.",
   "caption": "A day on Venus is longer than its year 🤯 #randomfacts #didyouknow #facts #learning",
   "acts": [
    [
@@ -251,7 +257,8 @@
     "",
     "🪐"
    ]
-  ]
+  ],
+  "hook": "On Venus, a day is longer than a year."
  },
  {
   "id": "cable-clips",
@@ -263,7 +270,7 @@
    "Clip them to the edge of the desk.",
    "Thread each cable through the metal loop."
   ],
-  "outro": "Save this for later",
+  "outro": "Save this, and follow for a new DIY hack every day.",
   "caption": "Keep cables from falling off your desk 🛠️ #diy #lifehacks #homehacks #randomfacts",
   "acts": [
    [
@@ -291,7 +298,8 @@
     "",
     "🖥"
    ]
-  ]
+  ],
+  "hook": "Your cables keep falling? Use binder clips."
  },
  {
   "id": "wombat-cubes",
@@ -303,7 +311,7 @@
    "The cubes are less likely to roll away.",
    "Wombats use them to mark their territory."
   ],
-  "outro": "Did you know that?",
+  "outro": "Did you know that? Follow for a new fact every day.",
   "caption": "Wombats make cube-shaped poop 🤯 #randomfacts #didyouknow #facts #learning",
   "acts": [
    [
@@ -331,7 +339,8 @@
     "",
     "🎲"
    ]
-  ]
+  ],
+  "hook": "This animal poops in cubes. Seriously."
  },
  {
   "id": "nail-comb",
@@ -343,7 +352,7 @@
    "Hold the comb instead of the nail.",
    "Tap until the nail stands, then remove the comb."
   ],
-  "outro": "Save this for later",
+  "outro": "Save this, and follow for a new DIY hack every day.",
   "caption": "Hammer small nails without hitting your fingers 🛠️ #diy #lifehacks #homehacks #randomfacts",
   "acts": [
    [
@@ -371,7 +380,8 @@
     "",
     "🪵"
    ]
-  ]
+  ],
+  "hook": "Stop hitting your fingers with the hammer."
  },
  {
   "id": "eiffel-summer",
@@ -382,7 +392,7 @@
    "Iron expands when it gets warm.",
    "On hot days the tower can be several centimetres taller."
   ],
-  "outro": "Did you know that?",
+  "outro": "Did you know that? Follow for a new fact every day.",
   "caption": "The Eiffel Tower grows in summer 🤯 #randomfacts #didyouknow #facts #learning",
   "acts": [
    [
@@ -405,7 +415,8 @@
     "",
     "🗼"
    ]
-  ]
+  ],
+  "hook": "The Eiffel Tower gets taller every summer."
  },
  {
   "id": "paint-tray-foil",
@@ -417,7 +428,7 @@
    "Pour in the paint and get to work.",
    "When dry, peel off the liner. The tray stays clean."
   ],
-  "outro": "Save this for later",
+  "outro": "Save this, and follow for a new DIY hack every day.",
   "caption": "Skip washing the paint tray 🛠️ #diy #lifehacks #homehacks #randomfacts",
   "acts": [
    [
@@ -445,7 +456,8 @@
     "",
     "🪣"
    ]
-  ]
+  ],
+  "hook": "Never wash a paint tray again."
  },
  {
   "id": "sea-otters",
@@ -456,7 +468,7 @@
    "It helps them stay together on the water.",
    "Some also wrap themselves in kelp to avoid drifting."
   ],
-  "outro": "Did you know that?",
+  "outro": "Did you know that? Follow for a new fact every day.",
   "caption": "Sea otters hold hands while sleeping 🤯 #randomfacts #didyouknow #facts #learning",
   "acts": [
    [
@@ -479,7 +491,8 @@
     "",
     "🦦"
    ]
-  ]
+  ],
+  "hook": "Sea otters hold hands while they sleep."
  },
  {
   "id": "sticker-residue",
@@ -491,7 +504,7 @@
    "Wait a few minutes.",
    "Wipe it off, then wash with soap and water."
   ],
-  "outro": "Save this for later",
+  "outro": "Save this, and follow for a new DIY hack every day.",
   "caption": "Remove sticky label residue 🛠️ #diy #lifehacks #homehacks #randomfacts",
   "acts": [
    [
@@ -519,7 +532,8 @@
     "",
     "🫙"
    ]
-  ]
+  ],
+  "hook": "Sticky label glue? Your kitchen has the fix."
  },
  {
   "id": "sharks-trees",
@@ -530,7 +544,7 @@
    "Early sharks swam more than 400 million years ago.",
    "The first trees appeared tens of millions of years later."
   ],
-  "outro": "Did you know that?",
+  "outro": "Did you know that? Follow for a new fact every day.",
   "caption": "Sharks are older than trees 🤯 #randomfacts #didyouknow #facts #learning",
   "acts": [
    [
@@ -553,7 +567,8 @@
     "",
     "🦈"
    ]
-  ]
+  ],
+  "hook": "Sharks are older than trees."
  },
  {
   "id": "drill-dust",
@@ -565,7 +580,7 @@
    "Stick it just below the drilling spot.",
    "The pocket catches the dust."
   ],
-  "outro": "Save this for later",
+  "outro": "Save this, and follow for a new DIY hack every day.",
   "caption": "Drill a hole without dust on the floor 🛠️ #diy #lifehacks #homehacks #randomfacts",
   "acts": [
    [
@@ -593,7 +608,8 @@
     "",
     "🧱"
    ]
-  ]
+  ],
+  "hook": "Drill a hole with zero dust on the floor."
  },
  {
   "id": "light-sun",
@@ -605,7 +621,7 @@
    "The Sun is about 150 million kilometres away.",
    "So you see the Sun as it was about 8 minutes ago."
   ],
-  "outro": "Did you know that?",
+  "outro": "Did you know that? Follow for a new fact every day.",
   "caption": "Sunlight is about 8 minutes old 🤯 #randomfacts #didyouknow #facts #learning",
   "acts": [
    [
@@ -633,7 +649,8 @@
     "",
     "☀"
    ]
-  ]
+  ],
+  "hook": "The sunlight you see is eight minutes old."
  },
  {
   "id": "wall-dent",
@@ -645,7 +662,7 @@
    "Scrape it flat with an old card.",
    "Let it dry, sand lightly and touch up with paint."
   ],
-  "outro": "Save this for later",
+  "outro": "Save this, and follow for a new DIY hack every day.",
   "caption": "Fill a small nail hole in a white wall 🛠️ #diy #lifehacks #homehacks #randomfacts",
   "acts": [
    [
@@ -673,7 +690,8 @@
     "",
     "🧱"
    ]
-  ]
+  ],
+  "hook": "Make a nail hole disappear from your wall."
  },
  {
   "id": "hot-pink-flamingo",
@@ -685,7 +703,7 @@
    "These contain pigments called carotenoids.",
    "The pigments turn their feathers pink."
   ],
-  "outro": "Did you know that?",
+  "outro": "Did you know that? Follow for a new fact every day.",
   "caption": "Flamingos get their colour from food 🤯 #randomfacts #didyouknow #facts #learning",
   "acts": [
    [
@@ -713,7 +731,8 @@
     "",
     "🦩"
    ]
-  ]
+  ],
+  "hook": "Flamingos aren't born pink. Here's why."
  },
  {
   "id": "shoe-newspaper",
@@ -725,7 +744,7 @@
    "Stuff the shoes with crumpled newspaper.",
    "Leave them at room temperature, away from strong heat."
   ],
-  "outro": "Save this for later",
+  "outro": "Save this, and follow for a new DIY hack every day.",
   "caption": "Dry wet shoes overnight 🛠️ #diy #lifehacks #homehacks #randomfacts",
   "acts": [
    [
@@ -753,7 +772,8 @@
     "",
     "👟"
    ]
-  ]
+  ],
+  "hook": "Soaked shoes? Dry them overnight like this."
  },
  {
   "id": "cloud-weight",
@@ -765,7 +785,7 @@
    "The droplets are tiny and spread over a huge volume.",
    "Rising air helps keep them up."
   ],
-  "outro": "Did you know that?",
+  "outro": "Did you know that? Follow for a new fact every day.",
   "caption": "A cloud can weigh hundreds of tonnes 🤯 #randomfacts #didyouknow #facts #learning",
   "acts": [
    [
@@ -793,7 +813,8 @@
     "",
     "☁"
    ]
-  ]
+  ],
+  "hook": "That fluffy cloud weighs hundreds of tonnes."
  },
  {
   "id": "key-labels",
@@ -805,7 +826,7 @@
    "Paint the top of the key only.",
    "Let it dry completely before using it."
   ],
-  "outro": "Save this for later",
+  "outro": "Save this, and follow for a new DIY hack every day.",
   "caption": "Tell your keys apart 🛠️ #diy #lifehacks #homehacks #randomfacts",
   "acts": [
    [
@@ -833,7 +854,8 @@
     "",
     "🔑"
    ]
-  ]
+  ],
+  "hook": "Stop trying every key in the door."
  },
  {
   "id": "koala-prints",
@@ -844,7 +866,7 @@
    "Their fingerprints look a lot like human ones.",
    "The ridges likely help them grip and sense texture."
   ],
-  "outro": "Did you know that?",
+  "outro": "Did you know that? Follow for a new fact every day.",
   "caption": "Koalas have fingerprints 🤯 #randomfacts #didyouknow #facts #learning",
   "acts": [
    [
@@ -867,7 +889,8 @@
     "",
     "🐨"
    ]
-  ]
+  ],
+  "hook": "Koala fingerprints look almost like yours."
  },
  {
   "id": "jar-grip",
@@ -879,7 +902,7 @@
    "Wrap a wide rubber band around the lid.",
    "Grip the band and twist."
   ],
-  "outro": "Save this for later",
+  "outro": "Save this, and follow for a new DIY hack every day.",
   "caption": "Open a stubborn jar 🛠️ #diy #lifehacks #homehacks #randomfacts",
   "acts": [
    [
@@ -907,7 +930,8 @@
     "",
     "🫙"
    ]
-  ]
+  ],
+  "hook": "Can't open that jar? Try this."
  },
  {
   "id": "saturn-float",
@@ -918,7 +942,7 @@
    "Saturn is mostly hydrogen and helium.",
    "Its average density is lower than that of water."
   ],
-  "outro": "Did you know that?",
+  "outro": "Did you know that? Follow for a new fact every day.",
   "caption": "Saturn is less dense than water 🤯 #randomfacts #didyouknow #facts #learning",
   "acts": [
    [
@@ -941,7 +965,8 @@
     "",
     "🪐"
    ]
-  ]
+  ],
+  "hook": "Saturn is lighter than water, for its size."
  },
  {
   "id": "zipper-pencil",
@@ -953,7 +978,7 @@
    "Move the zipper up and down a few times.",
    "Wipe off extra graphite. Avoid light fabrics."
   ],
-  "outro": "Save this for later",
+  "outro": "Save this, and follow for a new DIY hack every day.",
   "caption": "Fix a stiff zipper 🛠️ #diy #lifehacks #homehacks #randomfacts",
   "acts": [
    [
@@ -981,7 +1006,8 @@
     "",
     "👖"
    ]
-  ]
+  ],
+  "hook": "Stuck zipper? Grab a pencil."
  },
  {
   "id": "blue-whale",
@@ -992,7 +1018,7 @@
    "It can weigh around 180 kilograms.",
    "When diving, it may beat only a few times a minute."
   ],
-  "outro": "Did you know that?",
+  "outro": "Did you know that? Follow for a new fact every day.",
   "caption": "A blue whale's heart is huge 🤯 #randomfacts #didyouknow #facts #learning",
   "acts": [
    [
@@ -1015,7 +1041,8 @@
     "",
     "🐋"
    ]
-  ]
+  ],
+  "hook": "This heart weighs as much as two grown men."
  },
  {
   "id": "paintbrush-wrap",
@@ -1027,7 +1054,7 @@
    "Squeeze out the air.",
    "Keep it cool and use it again the next day."
   ],
-  "outro": "Save this for later",
+  "outro": "Save this, and follow for a new DIY hack every day.",
   "caption": "Pause painting without washing the brush 🛠️ #diy #lifehacks #homehacks #randomfacts",
   "acts": [
    [
@@ -1055,7 +1082,8 @@
     "",
     "🖌"
    ]
-  ]
+  ],
+  "hook": "Taking a break from painting? Don't wash the brush."
  },
  {
   "id": "oxford-aztec",
@@ -1066,7 +1094,7 @@
    "Teaching in Oxford existed by 1096.",
    "The Aztec city of Tenochtitlan was founded around 1325."
   ],
-  "outro": "Did you know that?",
+  "outro": "Did you know that? Follow for a new fact every day.",
   "caption": "Oxford University is older than the Aztec capital 🤯 #randomfacts #didyouknow #facts #learning",
   "acts": [
    [
@@ -1089,7 +1117,8 @@
     "",
     "🎓"
    ]
-  ]
+  ],
+  "hook": "Oxford University is older than the Aztec capital."
  },
  {
   "id": "herb-ice",
@@ -1101,7 +1130,7 @@
    "Cover them with olive oil or water.",
    "Freeze, then drop a cube into your cooking."
   ],
-  "outro": "Save this for later",
+  "outro": "Save this, and follow for a new DIY hack every day.",
   "caption": "Save leftover herbs 🛠️ #diy #lifehacks #homehacks #randomfacts",
   "acts": [
    [
@@ -1129,7 +1158,8 @@
     "",
     "🍳"
    ]
-  ]
+  ],
+  "hook": "Stop throwing away leftover herbs."
  },
  {
   "id": "butterfly-taste",
@@ -1140,7 +1170,7 @@
    "They have taste sensors on their legs and feet.",
    "A female can test a leaf before laying eggs on it."
   ],
-  "outro": "Did you know that?",
+  "outro": "Did you know that? Follow for a new fact every day.",
   "caption": "Butterflies taste with their feet 🤯 #randomfacts #didyouknow #facts #learning",
   "acts": [
    [
@@ -1163,6 +1193,7 @@
     "",
     "🦋"
    ]
-  ]
+  ],
+  "hook": "Butterflies taste with their feet."
  }
 ]

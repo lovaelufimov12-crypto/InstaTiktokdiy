@@ -60,6 +60,7 @@ def soundtrack(path,parts,durs):
             v=0.12*math.sin(2*math.pi*c[int(t*2)%3]*2*t)*math.exp(-6*b)+0.025*sum(math.sin(2*math.pi*f*t) for f in c)
             x=int(v*min(1,t,max(0,sec-t))*32767*gain)
             if 0<=j-start<len(part): x+=part[j-start]
+            if k>j and j<2600: x+=int(5200*math.sin(2*math.pi*(900-250*j/2600)*j/SR)*math.exp(-j/500))  # pop on scene change
             a.append(max(-32768,min(32767,x)));k+=1
     with wave.open(path,"wb") as w:
         w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes(a.tobytes())

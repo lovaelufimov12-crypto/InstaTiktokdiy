@@ -113,7 +113,7 @@ def stage(item,i,p,t):
         if s["lamp"]: bulb(g,*BULB,s["lamp"],s["lit"])
         # carpenter
     elif fact:
-        g.box((590,820,1040,1270),40,(250,246,235));put(im,obj,815,1045,330)
+        g.box((590,820,1040,1270),40,(250,246,235));put(im,obj,815,1045,int(330*(.6+.4*min(1,p/.08)+.06*math.sin(min(1,p/.08)*math.pi))),6*math.sin(t*2))
     elif obj=="micro":
         g.box((620,1100,1020,1322),18,(225,228,232));g.box((645,1125,905,1297),12,(80,100,120))
         for k in range(3): g.oval(962,1150+k*55,18,18,(120,125,135))
@@ -127,7 +127,7 @@ def stage(item,i,p,t):
         if kind=="tap" and p>.1 and abs(math.sin(t*6))<.12: put(im,"💥",TG[0]+10,TG[1]+10,90)
         if kind=="show" and tool=="⏳": pie(g,930,1000,70,min(1,p/.85))
         if kind=="show" and tool=="❄": put(im,"❄",TG[0],TG[1]-70-30*p,80)
-        if kind=="thumb" or (i==len(item["acts"])-2 and p>.7): spark(im,TG[0],TG[1],70,t,4)
+        if kind=="thumb" or i==0 or (i==len(item["acts"])-2 and p>.7): spark(im,TG[0],TG[1],70,t,4)
     bg=0
     bob=4*math.sin(t*2.5)
     for x in (360,440): g.box((x,1360,x+75,1620),20,DENIM);g.box((x-10,1590,x+90,1650),22,(100,65,40))
@@ -173,10 +173,27 @@ def caption_at(text,sec,length):
         acc+=wt
         if sec<length*acc/sum(weight): return x
     return c[-1]
+def headline(item):
+    t=Image.new("RGBA",(W,H));d=ImageDraw.Draw(t);f=F(54);lines=wrap(d,item["title"],f,860)[:2]
+    h=40+len(lines)*68;d.rounded_rectangle((70,240,1010,240+h),34,fill=(18,24,48,235))
+    y=262
+    for l in lines: d.text((540,y),l,font=f,fill=(255,209,63),anchor="ma");y+=68
+    return t
+def badge(i,n):
+    t=Image.new("RGBA",(W,H));d=ImageDraw.Draw(t)
+    d.rounded_rectangle((420,1700,660,1780),40,fill=(255,209,63));d.text((540,1740),f"STEP {i}/{n}",font=F(42),fill=(18,24,48),anchor="mm")
+    return t
+def follow(p):
+    t=Image.new("RGBA",(W,H));d=ImageDraw.Draw(t);k=1+.06*math.sin(p*math.pi*6)*(p<.5)
+    w,h=330*k,62*k
+    d.rounded_rectangle((540-w,1600-h,540+w,1600+h),int(h),fill=(254,44,85))
+    d.text((540,1600),"FOLLOW FOR MORE",font=F(int(58*k)),fill=(255,255,255),anchor="mm")
+    d.text((540,1710),"@random.facts.diy",font=F(44),fill=(18,24,48),anchor="mm")
+    return t
 def card(line):
     t=Image.new("RGBA",(W,H));d=ImageDraw.Draw(t);size=64
     while d.textlength(line,font=F(size))>900: size-=2
-    d.text((540,600),line,font=F(size),fill=(255,255,255),anchor="mm",stroke_width=7,stroke_fill=(0,0,0))
+    d.text((540,555),line,font=F(size),fill=(255,255,255),anchor="mm",stroke_width=7,stroke_fill=(0,0,0))
     return t
 def voices(texts,tmp):
     if not os.path.exists("voices/kokoro-v1.0.onnx"): return [array.array("h")]*len(texts)
@@ -189,8 +206,9 @@ def voices(texts,tmp):
         with wave.open(f"{tmp}/r{i}.wav") as w: out.append(array.array("h",w.readframes(w.getnframes())))
     return out
 def render(item,out):
-    tmp=tempfile.mkdtemp();texts=[item["title"],*item["steps"],item["outro"]]
+    tmp=tempfile.mkdtemp();texts=[item.get("hook") or item["title"],*item["steps"],item["outro"]]
     texts[0]=texts[0] if texts[0][-1] in ".!?" else texts[0]+"."
+    pops=[]
     parts=voices(texts,tmp)
     durs=[math.ceil(max(3.0,len(x)/SR+.6 if x else len(s.split())/2.5+.8)*30)/30 for x,s in zip(parts,texts)]
     soundtrack(f"{tmp}/m.wav",parts,durs)
@@ -198,13 +216,16 @@ def render(item,out):
     enc=subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r","30","-i","-",
         "-i",f"{tmp}/m.wav","-c:v","libx264","-preset","veryfast","-crf","21","-pix_fmt","yuv420p","-c:a","aac","-shortest",
         "-movflags","+faststart",part_file],stdin=subprocess.PIPE)
-    t=0
+    t=0;head=headline(item);badges={j:badge(j,len(texts)-2) for j in range(1,len(texts)-1)}
     for i,(part,dur) in enumerate(zip(parts,durs)):
         n=round(dur*30);length=len(part)/SR if part else dur-.6;cards={}
         for k in range(n):
             line=caption_at(texts[i],k/30-.2,length)
             if line not in cards: cards[line]=card(line)
-            c=cards[line];f=stage(item,i,k/max(1,n-1),t);f.paste(c,(0,0),c);enc.stdin.write(f.tobytes());t+=1/30
+            c=cards[line];f=stage(item,i,k/max(1,n-1),t);f.paste(c,(0,0),c)
+            f.paste(head,(0,0),head)
+            if 0<i<len(texts)-1 and item["kind"]!="f": f.paste(badges[i],(0,0),badges[i])
+            if i==len(texts)-1: e=follow(k/max(1,n-1));f.paste(e,(0,0),e);enc.stdin.write(f.tobytes());t+=1/30
     enc.stdin.close()
     if enc.wait(): sys.exit("ffmpeg failed")
     os.rename(part_file,out)
