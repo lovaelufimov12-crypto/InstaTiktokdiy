@@ -225,7 +225,8 @@ def render(item,out):
             c=cards[line];f=stage(item,i,k/max(1,n-1),t);f.paste(c,(0,0),c)
             f.paste(head,(0,0),head)
             if 0<i<len(texts)-1 and item["kind"]!="f": f.paste(badges[i],(0,0),badges[i])
-            if i==len(texts)-1: e=follow(k/max(1,n-1));f.paste(e,(0,0),e);enc.stdin.write(f.tobytes());t+=1/30
+            if i==len(texts)-1: e=follow(k/max(1,n-1));f.paste(e,(0,0),e)
+            enc.stdin.write(f.tobytes());t+=1/30
     enc.stdin.close()
     if enc.wait(): sys.exit("ffmpeg failed")
     os.rename(part_file,out)
