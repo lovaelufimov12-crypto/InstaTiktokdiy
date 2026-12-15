@@ -15,7 +15,8 @@ def send(service,item,url,draft):
           "tiktok":{"tiktok":{"isAiGenerated":True}},
           "youtube":{"youtube":{"title":item["title"].rstrip(".")[:100],"categoryId":"26","privacy":"public",
                                 "madeForKids":False,"isAiGenerated":True}}}[service]
-    inp={"channelId":CHANNELS[service],"text":item["caption"],"schedulingType":"automatic","mode":"shareNow",
+    text=item["caption"]+(" #shorts" if service=="youtube" else "")
+    inp={"channelId":CHANNELS[service],"text":text,"schedulingType":"automatic","mode":"shareNow",
          "metadata":meta,"assets":[{"video":{"url":url,"metadata":{"thumbnailOffset":500}}}]}
     if draft: inp.update(mode="addToQueue",saveToDraft=True)
     req=urllib.request.Request("https://api.buffer.com",
