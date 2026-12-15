@@ -69,25 +69,36 @@ def emoji(ch,size):
     im=Image.new("RGBA",(170,170));ImageDraw.Draw(im).text((85,85),ch,font=f,embedded_color=True,anchor="mm")
     im=im.crop(im.getbbox());k=size*S/max(im.size)
     return im.resize((int(im.width*k),int(im.height*k)),Image.LANCZOS)
-def put(im,ch,x,y,size):
-    e=emoji(ch,size);im.paste(e,(int(x*S-e.width/2),int(y*S-e.height/2)),e)
+def put(im,ch,x,y,size,angle=0):
+    e=emoji(ch,size)
+    if angle: e=e.rotate(angle,expand=True,resample=Image.BICUBIC)
+    im.paste(e,(int(x*S-e.width/2),int(y*S-e.height/2)),e)
+TG=(800,1170)
 def act(kind,p,t):
-    """Hand position for the generic actions."""
-    top=(720,1100)
-    if kind=="place": return path(p,(0,(640,940)),(.25,(640,940)),(.6,(740,1150)),(.75,(740,1150)),(1,REST_R))
-    if kind=="rub": return mix(REST_R,(730+75*math.sin(t*7),1140),p/.2)
-    if kind=="twist": return mix(REST_R,(top[0]+35*math.cos(t*8),top[1]+25*math.sin(t*8)),p/.2)
-    if kind=="tap": return mix(REST_R,(720,1090-70*abs(math.sin(t*6))),p/.2)
-    if kind=="show": return mix(REST_R,(660,960),p/.25)
-    if kind=="thumb": return mix(REST_R,(620,1000),p/.3)
-    return mix(REST_R,(635+14*math.sin(t*4),1040),p/.25)
+    """Right hand position and tool angle for the generic actions."""
+    if kind=="place": return path(p,(0,(640,930)),(.2,(640,930)),(.6,(TG[0]-10,TG[1]-20)),(.78,(TG[0]-10,TG[1]-20)),(1,REST_R)),-10
+    if kind=="rub": return mix(REST_R,(TG[0]-20+85*math.sin(t*7),TG[1]+30+10*math.sin(t*14)),p/.15),25*math.sin(t*7)
+    if kind=="twist": return mix(REST_R,(TG[0]+30*math.cos(t*8),TG[1]-10+22*math.sin(t*8)),p/.15),35*math.sin(t*8)
+    if kind=="tap": return mix(REST_R,(TG[0]+10,TG[1]-80+85*abs(math.sin(t*6))),p/.15),-15
+    if kind=="show": return mix(REST_R,(650,950),p/.25),0
+    if kind=="thumb": return mix(REST_R,(620,1000),p/.3),0
+    return mix(REST_R,(635+14*math.sin(t*4),1040),p/.25),0
+def spark(im,x,y,size,t,n=4):
+    for k in range(n):
+        ph=(t*2.2+k/n)%1;a=k*2.4+1
+        put(im,"✨",x+60*math.cos(a)*(.5+ph),y+40*math.sin(a)-45*ph,int(size*(1-ph*.5)))
+def pie(g,x,y,r,p):
+    g.oval(x,y,r,r,(255,255,255));g.d.pieslice([(x-r+6)*S,(y-r+6)*S,(x+r-6)*S,(y+r-6)*S],-90,-90+360*p,fill=(240,90,70))
+    g.line([(x,y),(x+(r-14)*math.sin(2*math.pi*p),y-(r-14)*math.cos(2*math.pi*p))],6,INK)
 def stage(item,i,p,t):
     im=Image.new("RGB",(W*S,H*S),(232,215,190));g=Pen(ImageDraw.Draw(im));lamp=item["kind"]=="lamp";fact=item["kind"]=="f"
     if lamp: s=state(i,p,t)
     else:
         kind,tool,obj=item["acts"][i]
-        s=dict(l=REST_L,r=act(kind,p,t),lbulb=None,rbulb=None,thumb=kind=="thumb")
-        gone=kind=="place" and p>.65
+        r,ang=act(kind,p,t);hold=kind in("place","rub","twist","tap","show")
+        s=dict(l=mix(REST_L,(690,1235),p/.2) if hold and kind!="show" else REST_L,r=r,lbulb=None,rbulb=None,thumb=kind=="thumb")
+        placed=[item["acts"][j][1] for j in range(1,i) if item["acts"][j][0]=="place" and item["acts"][j][1]]
+        gone=kind=="place" and p>.6
     g.box((-20,1640,1100,1940),0,(150,105,70))
     for x,y,w in ((90,800,200),(800,780,190)):  # tool shelves
         g.box((x,y,x+w,y+22),6,WOOD)
@@ -106,8 +117,18 @@ def stage(item,i,p,t):
     elif obj=="micro":
         g.box((620,1100,1020,1322),18,(225,228,232));g.box((645,1125,905,1297),12,(80,100,120))
         for k in range(3): g.oval(962,1150+k*55,18,18,(120,125,135))
-    else: put(im,obj,800,1220,220)
-    g.d.text((540*S,180*S),"@random.facts.diy",font=F(38*S),fill=(120,90,70),anchor="mm")
+    else: put(im,obj,800,1230,230)
+    if not fact and not lamp:
+        cur=([tool] if kind=="place" and tool and gone else [])
+        for n,ch in enumerate(placed+cur):
+            put(im,ch,TG[0]+(n-(len(placed+cur)-1)/2)*70+(-10 if obj=="micro" else 0),TG[1]+(75 if obj=="micro" else -15),90)
+        if kind=="rub": spark(im,TG[0],TG[1]+10,60,t,3)
+        if kind=="twist": g.arc(TG[0],TG[1],80,200,340,(120,130,150),8)
+        if kind=="tap" and p>.1 and abs(math.sin(t*6))<.12: put(im,"💥",TG[0]+10,TG[1]+10,90)
+        if kind=="show" and tool=="⏳": pie(g,930,1000,70,min(1,p/.85))
+        if kind=="show" and tool=="❄": put(im,"❄",TG[0],TG[1]-70-30*p,80)
+        if kind=="thumb" or (i==len(item["acts"])-2 and p>.7): spark(im,TG[0],TG[1],70,t,4)
+    bg=0
     bob=4*math.sin(t*2.5)
     for x in (360,440): g.box((x,1360,x+75,1620),20,DENIM);g.box((x-10,1590,x+90,1650),22,(100,65,40))
     g.box((320,1085+bob,520,1400),50,SHIRT);g.box((350,1210+bob,490,1400),18,DENIM)
@@ -116,7 +137,7 @@ def stage(item,i,p,t):
     for x in (335,470): g.box((x,1375,x+40,1445),8,(150,100,55))
     hx,hy=420,985+bob
     g.oval(hx,hy,95,100,SKIN)
-    look=10
+    look=max(2,min(18,(s['r'][0]-420)/22)) if not lamp else 10
     for x in (-30,38):
         if t%3.4<.12: g.line([(hx+x-10+look,hy-8),(hx+x+10+look,hy-8)],7,INK)
         else: g.oval(hx+x+look,hy-8,10,13,INK,False)
@@ -128,9 +149,16 @@ def stage(item,i,p,t):
     arm(g,(345,1125+bob),s["l"],-1 if s["l"][1]<1125 else 1);arm(g,(495,1125+bob),s["r"],1)
     for hand,kind in (("l",s["lbulb"]),("r",s["rbulb"])):
         if kind: x,y=s[hand];bulb(g,x,y-62,kind);g.oval(x,y,32,22,SKIN)
-    if not lamp and tool and not gone: put(im,tool,s["r"][0]+10,s["r"][1]-55,120)
+    if not lamp and tool and not gone: put(im,tool,s["r"][0]+10,s["r"][1]-55,120,ang)
     if s.get("thumb"): x,y=s["r"];g.line([(x-5,y-10),(x-5,y-62)],30,SKIN)
-    return im.reduce(S)
+    if lamp or fact or i==0 or i==len(item.get("acts",[]))-1:
+        out=im.reduce(S)
+    else:
+        z=1+.28*ease(min(1,(i-1+min(1,p/.25)*(i==1))/1)) if i==1 else 1.28
+        w,h=W/z,H/z;x0=min(max(0,700-w/2),W-w);y0=min(max(0,1180-h/2),H-h)
+        out=im.crop((int(x0*S),int(y0*S),int((x0+w)*S),int((y0+h)*S))).resize((W,H),Image.LANCZOS)
+    ImageDraw.Draw(out).text((540,180),"@random.facts.diy",font=F(38),fill=(120,90,70),anchor="mm")
+    return out
 def chunks(text,n=4):
     """Caption groups of at most n words, never crossing punctuation."""
     out=[[]]
