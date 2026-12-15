@@ -23,28 +23,32 @@ def send(service,item,url,draft):
         headers={"Content-Type":"application/json","Authorization":"Bearer "+os.environ["BUFFER_API_KEY"],"User-Agent":"random-facts-diy"})
     res=json.load(urllib.request.urlopen(req,timeout=120))
     post=((res.get("data") or {}).get("createPost") or {}).get("post")
-    if not post: raise RuntimeError(f"{service}: {json.dumps(res)}")
+    if not post or post.get('status')=='error': raise RuntimeError(f"{service}: {json.dumps(res)}")
     print(service,"ok",post)
 def main(mode):
     items=json.load(open("content.json"))
     state=json.load(open("state.json")) if os.path.exists("state.json") else {}
-    item=next((x for x in items if len(state.get(x["id"],[]))<len(CHANNELS)),None)
-    if not item: sys.exit("The content bank is empty. Add more items to content.json.")
-    os.makedirs("media",exist_ok=True);path=f"media/{item['id']}.mp4"
-    if not os.path.exists(path): render(item,path)
+    # each channel has its own queue: the first item it has not had yet
+    todo={sv:next((x for x in items if sv not in state.get(x["id"],[])),None) for sv in CHANNELS}
+    if not any(todo.values()): sys.exit("The content bank is empty. Add more items to content.json.")
+    os.makedirs("media",exist_ok=True);errors=[];urls={}
+    for item in {x["id"]:x for x in todo.values() if x}.values():
+        path=f"media/{item['id']}.mp4"
+        if not os.path.exists(path): render(item,path)
+        if mode=="preview": continue
+        save(f"Add video {item['id']}",path)
+        url=f"https://cdn.jsdelivr.net/gh/{REPO}@{git('rev-parse','HEAD')}/{path}"
+        for attempt in range(10):
+            try:
+                urllib.request.urlopen(urllib.request.Request(url,method="HEAD",headers={"User-Agent":"Mozilla/5.0"}),timeout=60);break
+            except Exception:
+                if attempt==9: raise
+                time.sleep(15)
+        urls[item["id"]]=url
     if mode=="preview": return
-    save(f"Add video {item['id']}",path)
-    url=f"https://cdn.jsdelivr.net/gh/{REPO}@{git('rev-parse','HEAD')}/{path}"
-    for attempt in range(10):
-        try:
-            urllib.request.urlopen(urllib.request.Request(url,method="HEAD",headers={"User-Agent":"Mozilla/5.0"}),timeout=60);break
-        except Exception as e:
-            if attempt==9: raise
-            time.sleep(15)
-    errors=[]
-    for service in CHANNELS:
-        if service in state.get(item["id"],[]): continue
-        try: send(service,item,url,mode=="draft")
+    for service,item in todo.items():
+        if not item: continue
+        try: send(service,item,urls[item["id"]],mode=="draft")
         except Exception as e: errors.append(str(e));continue
         if mode=="publish":
             state.setdefault(item["id"],[]).append(service)
