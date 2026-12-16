@@ -302,45 +302,39 @@
   "hook": "Your cables keep falling? Use binder clips."
  },
  {
-  "id": "wombat-cubes",
+  "id": "wd40",
   "kind": "f",
-  "kicker": "RANDOM FACT",
-  "title": "Wombats make cube-shaped poop",
+  "kicker": "DIY FACT",
+  "title": "WD-40 is named after failed attempts",
+  "hook": "WD-40 got its name from 39 failed attempts.",
   "steps": [
-   "The shape forms inside their intestines.",
-   "The cubes are less likely to roll away.",
-   "Wombats use them to mark their territory."
+   "WD stands for Water Displacement.",
+   "The 40 means it was the fortieth formula they tried."
   ],
   "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Wombats make cube-shaped poop 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
+  "caption": "WD-40 is named after failed attempts 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
   "acts": [
    [
     "point",
     "",
-    "🎲"
+    "🛢"
    ],
    [
     "point",
     "",
-    "💩"
+    "💧"
    ],
    [
     "point",
     "",
-    "🎲"
-   ],
-   [
-    "point",
-    "",
-    "🚩"
+    "🔢"
    ],
    [
     "thumb",
     "",
-    "🎲"
+    "🛢"
    ]
-  ],
-  "hook": "This animal poops in cubes. Seriously."
+  ]
  },
  {
   "id": "nail-comb",
@@ -384,39 +378,39 @@
   "hook": "Stop hitting your fingers with the hammer."
  },
  {
-  "id": "eiffel-summer",
+  "id": "duct-tape",
   "kind": "f",
-  "kicker": "RANDOM FACT",
-  "title": "The Eiffel Tower grows in summer",
+  "kicker": "DIY FACT",
+  "title": "Duct tape started in a war",
+  "hook": "Duct tape was invented for ammunition boxes.",
   "steps": [
-   "Iron expands when it gets warm.",
-   "On hot days the tower can be several centimetres taller."
+   "During World War Two, soldiers needed a waterproof tape to seal ammo cases.",
+   "Its nickname was duck tape, because water rolled off it like off a duck."
   ],
   "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "The Eiffel Tower grows in summer 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
+  "caption": "Duct tape started in a war 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
   "acts": [
    [
     "point",
     "",
-    "🗼"
+    "🦆"
    ],
    [
     "point",
     "",
-    "🌡"
+    "📦"
    ],
    [
     "point",
     "",
-    "☀"
+    "💧"
    ],
    [
     "thumb",
     "",
-    "🗼"
+    "🦆"
    ]
-  ],
-  "hook": "The Eiffel Tower gets taller every summer."
+  ]
  },
  {
   "id": "paint-tray-foil",
@@ -460,39 +454,39 @@
   "hook": "Never wash a paint tray again."
  },
  {
-  "id": "sea-otters",
+  "id": "tape-hook",
   "kind": "f",
-  "kicker": "RANDOM FACT",
-  "title": "Sea otters hold hands while sleeping",
+  "kicker": "DIY FACT",
+  "title": "The loose tape measure hook is on purpose",
+  "hook": "That wobbly hook on your tape measure isn't broken.",
   "steps": [
-   "It helps them stay together on the water.",
-   "Some also wrap themselves in kelp to avoid drifting."
+   "It slides exactly the thickness of the hook.",
+   "So you get the same reading when you push against a wall or hook over an edge."
   ],
   "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Sea otters hold hands while sleeping 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
+  "caption": "The loose tape measure hook is on purpose 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
   "acts": [
    [
     "point",
     "",
-    "🦦"
+    "📏"
    ],
    [
     "point",
     "",
-    "🌊"
+    "📏"
    ],
    [
     "point",
     "",
-    "🌿"
+    "🧱"
    ],
    [
     "thumb",
     "",
-    "🦦"
+    "📏"
    ]
-  ],
-  "hook": "Sea otters hold hands while they sleep."
+  ]
  },
  {
   "id": "sticker-residue",
@@ -536,39 +530,39 @@
   "hook": "Sticky label glue? Your kitchen has the fix."
  },
  {
-  "id": "sharks-trees",
+  "id": "two-by-four",
   "kind": "f",
-  "kicker": "RANDOM FACT",
-  "title": "Sharks are older than trees",
+  "kicker": "DIY FACT",
+  "title": "A 2x4 is not 2 by 4 inches",
+  "hook": "Measure a two by four. It's not two by four.",
   "steps": [
-   "Early sharks swam more than 400 million years ago.",
-   "The first trees appeared tens of millions of years later."
+   "The board is cut at that size while still rough and wet.",
+   "After drying and planing, it's about one and a half by three and a half inches."
   ],
   "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Sharks are older than trees 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
+  "caption": "A 2x4 is not 2 by 4 inches 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
   "acts": [
    [
     "point",
     "",
-    "🦈"
+    "🪵"
    ],
    [
     "point",
     "",
-    "🦈"
+    "🪚"
    ],
    [
     "point",
     "",
-    "🌳"
+    "🪵"
    ],
    [
     "thumb",
     "",
-    "🦈"
+    "🪵"
    ]
-  ],
-  "hook": "Sharks are older than trees."
+  ]
  },
  {
   "id": "drill-dust",
@@ -612,45 +606,39 @@
   "hook": "Drill a hole with zero dust on the floor."
  },
  {
-  "id": "light-sun",
+  "id": "super-glue",
   "kind": "f",
-  "kicker": "RANDOM FACT",
-  "title": "Sunlight is about 8 minutes old",
+  "kicker": "DIY FACT",
+  "title": "Super glue was discovered by accident",
+  "hook": "Super glue was invented by mistake.",
   "steps": [
-   "Light travels about 300,000 kilometres per second.",
-   "The Sun is about 150 million kilometres away.",
-   "So you see the Sun as it was about 8 minutes ago."
+   "During World War Two, researchers were trying to make clear plastic gun sights.",
+   "The material stuck to everything, so it was rejected, until someone saw its real use years later."
   ],
   "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Sunlight is about 8 minutes old 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
+  "caption": "Super glue was discovered by accident 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
   "acts": [
    [
     "point",
     "",
-    "☀"
+    "🧪"
    ],
    [
     "point",
     "",
-    "⚡"
+    "🔭"
    ],
    [
     "point",
     "",
-    "🌍"
-   ],
-   [
-    "point",
-    "",
-    "👀"
+    "🧪"
    ],
    [
     "thumb",
     "",
-    "☀"
+    "🧪"
    ]
-  ],
-  "hook": "The sunlight you see is eight minutes old."
+  ]
  },
  {
   "id": "wall-dent",
@@ -694,45 +682,39 @@
   "hook": "Make a nail hole disappear from your wall."
  },
  {
-  "id": "hot-pink-flamingo",
+  "id": "sandpaper-grit",
   "kind": "f",
-  "kicker": "RANDOM FACT",
-  "title": "Flamingos get their colour from food",
+  "kicker": "DIY FACT",
+  "title": "Higher grit means smoother sandpaper",
+  "hook": "Bigger number, smoother sandpaper. Here's why.",
   "steps": [
-   "They eat algae and small shrimp.",
-   "These contain pigments called carotenoids.",
-   "The pigments turn their feathers pink."
+   "The grit number comes from how fine the grains are sorted.",
+   "Low numbers like 60 remove material fast. High numbers like 400 polish."
   ],
   "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Flamingos get their colour from food 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
+  "caption": "Higher grit means smoother sandpaper 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
   "acts": [
    [
     "point",
     "",
-    "🦩"
+    "📄"
    ],
    [
     "point",
     "",
-    "🦐"
+    "🪨"
    ],
    [
     "point",
     "",
-    "🥕"
-   ],
-   [
-    "point",
-    "",
-    "🦩"
+    "✨"
    ],
    [
     "thumb",
     "",
-    "🦩"
+    "📄"
    ]
-  ],
-  "hook": "Flamingos aren't born pink. Here's why."
+  ]
  },
  {
   "id": "shoe-newspaper",
@@ -776,45 +758,39 @@
   "hook": "Soaked shoes? Dry them overnight like this."
  },
  {
-  "id": "cloud-weight",
+  "id": "allen-key",
   "kind": "f",
-  "kicker": "RANDOM FACT",
-  "title": "A cloud can weigh hundreds of tonnes",
+  "kicker": "DIY FACT",
+  "title": "The Allen key is named after a company",
+  "hook": "Why is it called an Allen key?",
   "steps": [
-   "A typical small cumulus cloud holds a lot of water.",
-   "The droplets are tiny and spread over a huge volume.",
-   "Rising air helps keep them up."
+   "It's named after the Allen Manufacturing Company in the United States.",
+   "They sold hex screws and the matching keys early in the twentieth century."
   ],
   "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "A cloud can weigh hundreds of tonnes 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
+  "caption": "The Allen key is named after a company 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
   "acts": [
    [
     "point",
     "",
-    "☁"
+    "🔧"
    ],
    [
     "point",
     "",
-    "💧"
+    "🏭"
    ],
    [
     "point",
     "",
-    "🌫"
-   ],
-   [
-    "point",
-    "",
-    "🌬"
+    "🔩"
    ],
    [
     "thumb",
     "",
-    "☁"
+    "🔧"
    ]
-  ],
-  "hook": "That fluffy cloud weighs hundreds of tonnes."
+  ]
  },
  {
   "id": "key-labels",
@@ -858,39 +834,39 @@
   "hook": "Stop trying every key in the door."
  },
  {
-  "id": "koala-prints",
+  "id": "spirit-level",
   "kind": "f",
-  "kicker": "RANDOM FACT",
-  "title": "Koalas have fingerprints",
+  "kicker": "DIY FACT",
+  "title": "Why it's called a spirit level",
+  "hook": "Why is it called a spirit level?",
   "steps": [
-   "Their fingerprints look a lot like human ones.",
-   "The ridges likely help them grip and sense texture."
+   "The liquid in the vial is usually alcohol, also called spirit.",
+   "It flows easily, so the bubble moves fast, and it doesn't freeze in a cold workshop."
   ],
   "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Koalas have fingerprints 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
+  "caption": "Why it's called a spirit level 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
   "acts": [
    [
     "point",
     "",
-    "🐨"
+    "🫧"
    ],
    [
     "point",
     "",
-    "👆"
+    "🧪"
    ],
    [
     "point",
     "",
-    "🌳"
+    "❄"
    ],
    [
     "thumb",
     "",
-    "🐨"
+    "🫧"
    ]
-  ],
-  "hook": "Koala fingerprints look almost like yours."
+  ]
  },
  {
   "id": "jar-grip",
@@ -934,39 +910,39 @@
   "hook": "Can't open that jar? Try this."
  },
  {
-  "id": "saturn-float",
+  "id": "carpenter-pencil",
   "kind": "f",
-  "kicker": "RANDOM FACT",
-  "title": "Saturn is less dense than water",
+  "kicker": "DIY FACT",
+  "title": "Carpenter pencils are flat for a reason",
+  "hook": "Carpenter pencils are flat on purpose.",
   "steps": [
-   "Saturn is mostly hydrogen and helium.",
-   "Its average density is lower than that of water."
+   "A flat pencil doesn't roll off a roof or a sloped board.",
+   "The wide lead also stays strong on rough wood."
   ],
   "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Saturn is less dense than water 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
+  "caption": "Carpenter pencils are flat for a reason 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
   "acts": [
    [
     "point",
     "",
-    "🪐"
+    "✏"
    ],
    [
     "point",
     "",
-    "🎈"
+    "🏠"
    ],
    [
     "point",
     "",
-    "💧"
+    "🪵"
    ],
    [
     "thumb",
     "",
-    "🪐"
+    "✏"
    ]
-  ],
-  "hook": "Saturn is lighter than water, for its size."
+  ]
  },
  {
   "id": "zipper-pencil",
@@ -1010,39 +986,39 @@
   "hook": "Stuck zipper? Grab a pencil."
  },
  {
-  "id": "blue-whale",
+  "id": "nail-penny",
   "kind": "f",
-  "kicker": "RANDOM FACT",
-  "title": "A blue whale's heart is huge",
+  "kicker": "DIY FACT",
+  "title": "Nail sizes are measured in pennies",
+  "hook": "Nails are sized in pennies. Really.",
   "steps": [
-   "It can weigh around 180 kilograms.",
-   "When diving, it may beat only a few times a minute."
+   "In the US, nail sizes use the letter d, for penny.",
+   "The system likely comes from old English prices per hundred nails."
   ],
   "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "A blue whale's heart is huge 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
+  "caption": "Nail sizes are measured in pennies 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
   "acts": [
    [
     "point",
     "",
-    "🐋"
+    "📌"
    ],
    [
     "point",
     "",
-    "⚖"
+    "🪙"
    ],
    [
     "point",
     "",
-    "🫀"
+    "💯"
    ],
    [
     "thumb",
     "",
-    "🐋"
+    "📌"
    ]
-  ],
-  "hook": "This heart weighs as much as two grown men."
+  ]
  },
  {
   "id": "paintbrush-wrap",
@@ -1086,39 +1062,39 @@
   "hook": "Taking a break from painting? Don't wash the brush."
  },
  {
-  "id": "oxford-aztec",
+  "id": "concrete-strength",
   "kind": "f",
-  "kicker": "RANDOM FACT",
-  "title": "Oxford University is older than the Aztec capital",
+  "kicker": "DIY FACT",
+  "title": "Concrete keeps getting stronger",
+  "hook": "Concrete keeps getting stronger after it's dry.",
   "steps": [
-   "Teaching in Oxford existed by 1096.",
-   "The Aztec city of Tenochtitlan was founded around 1325."
+   "Concrete hardens through a chemical reaction with water, not just by drying.",
+   "It's usually tested at 28 days, but it can keep gaining strength for years."
   ],
   "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Oxford University is older than the Aztec capital 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
+  "caption": "Concrete keeps getting stronger 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
   "acts": [
    [
     "point",
     "",
-    "🎓"
+    "🧱"
    ],
    [
     "point",
     "",
-    "📚"
+    "💧"
    ],
    [
     "point",
     "",
-    "🏛"
+    "📅"
    ],
    [
     "thumb",
     "",
-    "🎓"
+    "🧱"
    ]
-  ],
-  "hook": "Oxford University is older than the Aztec capital."
+  ]
  },
  {
   "id": "herb-ice",
@@ -1162,38 +1138,38 @@
   "hook": "Stop throwing away leftover herbs."
  },
  {
-  "id": "butterfly-taste",
+  "id": "rust-expands",
   "kind": "f",
-  "kicker": "RANDOM FACT",
-  "title": "Butterflies taste with their feet",
+  "kicker": "DIY FACT",
+  "title": "Rust can crack concrete",
+  "hook": "Rust can crack solid concrete.",
   "steps": [
-   "They have taste sensors on their legs and feet.",
-   "A female can test a leaf before laying eggs on it."
+   "When steel rusts, the rust takes up much more space than the metal did.",
+   "Rusting rebar pushes outwards and breaks the concrete around it."
   ],
   "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Butterflies taste with their feet 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
+  "caption": "Rust can crack concrete 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
   "acts": [
    [
     "point",
     "",
-    "🦋"
+    "🔩"
    ],
    [
     "point",
     "",
-    "👅"
+    "🟫"
    ],
    [
     "point",
     "",
-    "🍃"
+    "🧱"
    ],
    [
     "thumb",
     "",
-    "🦋"
+    "🔩"
    ]
-  ],
-  "hook": "Butterflies taste with their feet."
+  ]
  }
 ]
