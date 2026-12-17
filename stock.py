@@ -18,11 +18,11 @@ def fetch(q,key,used,tmp,need):
     path=f"{tmp}/c{h['id']}.mp4"
     with urllib.request.urlopen(urllib.request.Request(v["url"],headers=UA),timeout=120) as r,open(path,"wb") as f: f.write(r.read())
     return path,h
-def frames(path,dur,n):
+def frames(path,dur,n,start):
     """Clip as 1080x1920 rgb frames, cropped to fill, slight slow zoom, looped if short."""
     vf=(f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30,"
         f"scale=iw*1.08:ih*1.08,crop={W}:{H}:'(iw-ow)/2*(1-t/{dur})':'(ih-oh)/2',eq=brightness=-0.06:saturation=1.08")
-    p=subprocess.Popen(["ffmpeg","-loglevel","error","-stream_loop","-1","-i",path,"-t",f"{dur:.3f}","-vf",vf,
+    p=subprocess.Popen(["ffmpeg","-loglevel","error","-stream_loop","-1","-ss",f"{start:.2f}","-i",path,"-t",f"{dur:.3f}","-vf",vf,
         "-f","rawvideo","-pix_fmt","rgb24","-"],stdout=subprocess.PIPE)
     last=None
     for _ in range(n):
@@ -38,7 +38,12 @@ def render(item,out):
     parts=voices(texts,tmp)
     durs=[math.ceil(max(3.0,len(x)/SR+.6 if x else len(s.split())/2.5+.8)*30)/30 for x,s in zip(parts,texts)]
     try:
-        used=set();clips=[fetch(q,key,used,tmp,d) for q,d in zip(item["queries"],durs)]
+        used=set();clips=[]
+        for n,(q,d) in enumerate(zip(item["queries"],durs)):
+            try: clips.append(fetch(q,key,used,tmp,d)+(0,))
+            except RuntimeError:
+                if not clips: raise
+                p,h,_=clips[0];clips.append((p,h,2.5*n))  # reuse the opening clip, later in time
     except Exception as e:
         print("stock failed, using cartoon:",e);return cartoon.render(item,out)
     soundtrack(f"{tmp}/m.wav",parts,durs)
@@ -47,9 +52,9 @@ def render(item,out):
         "-i",f"{tmp}/m.wav","-c:v","libx264","-preset","veryfast","-crf","21","-pix_fmt","yuv420p","-c:a","aac","-shortest",
         "-movflags","+faststart",part_file],stdin=subprocess.PIPE)
     head=headline(item);last=len(texts)-1;badges={j:badge(j,last-1) for j in range(1,last)}
-    for i,((path,h),part,dur) in enumerate(zip(clips,parts,durs)):
+    for i,((path,h,start),part,dur) in enumerate(zip(clips,parts,durs)):
         n=round(dur*30);length=len(part)/SR if part else dur-.6;cards={}
-        for k,f in enumerate(frames(path,dur,n)):
+        for k,f in enumerate(frames(path,dur,n,start)):
             line=caption_at(texts[i],k/30-.2,length)
             if line not in cards: cards[line]=card(line)
             for o in (cards[line],head)+((badges[i],) if 0<i<last and item["kind"]!="f" else ())+((follow(k/max(1,n-1)),) if i==last else ()):
@@ -58,5 +63,5 @@ def render(item,out):
     enc.stdin.close()
     if enc.wait(): sys.exit("ffmpeg failed")
     os.rename(part_file,out)
-    names=sorted({h["user"] for _,h in clips})
+    names=sorted({h["user"] for _,h,_ in clips})
     json.dump({"credit":"🎥 Clips: "+", ".join(names)+" via Pixabay"},open(out[:-4]+".json","w"),ensure_ascii=False)
