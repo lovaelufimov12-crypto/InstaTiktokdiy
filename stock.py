@@ -88,4 +88,4 @@ def render(item,out):
     if enc.wait(): sys.exit("ffmpeg failed")
     os.rename(part_file,out)
     names=sorted({h["user"] for _,h,_ in clips})
-    json.dump({"credit":"🎥 Clips: "+", ".join(names)+" via Pixabay"},open(out[:-4]+".json","w"),ensure_ascii=False)
+    print("clips used:",[h["id"] for _,h,_ in clips]);json.dump({"clip_ids":[h["id"] for _,h,_ in clips],"credit":"🎥 Clips: "+", ".join(names)+" via Pixabay"},open(out[:-4]+".json","w"),ensure_ascii=False)
