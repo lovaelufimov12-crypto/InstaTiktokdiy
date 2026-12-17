@@ -4,8 +4,8 @@ from PIL import Image
 import carpenter as cartoon
 from carpenter import voices,soundtrack,caption_at,card,headline,badge,follow,SR,W,H
 UA={"User-Agent":"Mozilla/5.0 random-facts-diy"}
-def search(q,key):
-    url="https://pixabay.com/api/videos/?"+urllib.parse.urlencode({"key":key,"q":q,"safesearch":"true","per_page":50,"video_type":"film"})
+def search(q,key,**extra):
+    url="https://pixabay.com/api/videos/?"+urllib.parse.urlencode({"key":key,"q":q,"safesearch":"true","per_page":50,"video_type":"film",**extra})
     return json.load(urllib.request.urlopen(urllib.request.Request(url,headers=UA),timeout=60)).get("hits",[])
 def fetch(q,key,used,tmp,need):
     def ok(h):
@@ -18,6 +18,27 @@ def fetch(q,key,used,tmp,need):
     path=f"{tmp}/c{h['id']}.mp4"
     with urllib.request.urlopen(urllib.request.Request(v["url"],headers=UA),timeout=120) as r,open(path,"wb") as f: f.write(r.read())
     return path,h
+def fetch_id(vid,key,tmp):
+    h=search("",key,id=vid)[0]
+    v=h["videos"].get("large") or {};v=v if v.get("url") else h["videos"]["medium"]
+    path=f"{tmp}/c{vid}.mp4"
+    with urllib.request.urlopen(urllib.request.Request(v["url"],headers=UA),timeout=120) as r,open(path,"wb") as f: f.write(r.read())
+    return path,h
+def contact(queries,key,outdir="previews/search"):
+    """Contact sheet per query: top 8 film clips with id and tags, so clips can be chosen by eye."""
+    from PIL import ImageDraw
+    from carpenter import F
+    os.makedirs(outdir,exist_ok=True)
+    for q in queries:
+        hits=search(q,key)[:8];sheet=Image.new("RGB",(4*400,2*330),(20,20,20));d=ImageDraw.Draw(sheet);info=[]
+        for n,h in enumerate(hits):
+            t=(h["videos"].get("small") or h["videos"]["tiny"]).get("thumbnail")
+            try: im=Image.open(urllib.request.urlopen(urllib.request.Request(t,headers=UA),timeout=60)).convert("RGB")
+            except Exception: im=Image.new("RGB",(400,225))
+            im.thumbnail((400,240));x,y=n%4*400,n//4*330;sheet.paste(im,(x,y))
+            d.text((x+6,y+245),f'{h["id"]} {h["duration"]}s',font=F(26),fill=(255,220,80));d.text((x+6,y+280),h["tags"][:40],font=F(18),fill=(230,230,230))
+            info.append({"id":h["id"],"tags":h["tags"],"duration":h["duration"],"user":h["user"]})
+        slug=q.replace(" ","_");sheet.save(f"{outdir}/{slug}.jpg",quality=80);json.dump(info,open(f"{outdir}/{slug}.json","w"))
 def frames(path,dur,n,start):
     """Clip as 1080x1920 rgb frames, cropped to fill, slight slow zoom, looped if short."""
     vf=(f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30,"
@@ -39,7 +60,10 @@ def render(item,out):
     parts=voices(texts,tmp)
     durs=[math.ceil(max(3.0,len(x)/SR+.6 if x else len(s.split())/2.5+.8)*30)/30 for x,s in zip(parts,texts)]
     used=set();clips=[]
+    pinned=item.get("clips") or []
     for n,(q,d) in enumerate(zip(item.get("queries") or ["tools"]*len(texts),durs)):
+        if n<len(pinned) and pinned[n]:
+            clips.append(fetch_id(pinned[n],key,tmp)+(0,));used.add(pinned[n]);continue
         for qq in ([q] if clips else [q,"workshop","tool","construction"]):
             try: clips.append(fetch(qq,key,used,tmp,d)+(0,));break
             except RuntimeError: print("no clip for",qq)

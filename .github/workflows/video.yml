@@ -10,7 +10,7 @@ on:
         options: [preview, draft, publish]
         default: preview
       item:
-        description: "test render of one item id (leave empty normally)"
+        description: "test:<item id> renders one video, search:<q1>|<q2> makes clip contact sheets (leave empty normally)"
         default: ""
 permissions:
   contents: write
@@ -34,7 +34,7 @@ jobs:
       - run: |
           git config user.name "video-bot"
           git config user.email "video-bot@users.noreply.github.com"
-      - run: python publish.py "${{ inputs.item && format('test:{0}', inputs.item) || inputs.mode || 'publish' }}"
+      - run: python publish.py "${{ inputs.item && (contains(inputs.item, ':') && inputs.item || format('test:{0}', inputs.item)) || inputs.mode || 'publish' }}"
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}

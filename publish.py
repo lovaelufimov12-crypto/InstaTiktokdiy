@@ -29,6 +29,9 @@ def send(service,item,url,draft):
     if not post or post.get('status')=='error': raise RuntimeError(f"{service}: {json.dumps(res)}")
     print(service,"ok",post)
 def main(mode):
+    if mode.startswith("search:"):
+        from stock import contact
+        contact(mode[7:].split("|"),os.environ["PIXABAY_API_KEY"]);return save("Clip search","previews")
     if mode.startswith("test:"):
         item=next(x for x in json.load(open("content.json")) if x["id"]==mode[5:])
         os.makedirs("previews",exist_ok=True);path=f"previews/{item['id']}.mp4";render(item,path)
