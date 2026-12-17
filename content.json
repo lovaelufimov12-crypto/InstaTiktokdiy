@@ -334,54 +334,12 @@
     "",
     "🛢"
    ]
-  ]
- },
- {
-  "id": "nail-comb",
-  "kind": "d",
-  "kicker": "DIY HACK",
-  "title": "Hammer small nails without hitting your fingers",
-  "steps": [
-   "Slide the nail between the teeth of a comb.",
-   "Hold the comb instead of the nail.",
-   "Tap until the nail stands, then remove the comb."
   ],
-  "outro": "Save this, and follow for a new DIY hack every day.",
-  "caption": "Hammer small nails without hitting your fingers 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
-  "acts": [
-   [
-    "point",
-    "",
-    "🪵"
-   ],
-   [
-    "place",
-    "📌",
-    "🪵"
-   ],
-   [
-    "show",
-    "🪮",
-    "🪵"
-   ],
-   [
-    "tap",
-    "🔨",
-    "🪵"
-   ],
-   [
-    "thumb",
-    "",
-    "🪵"
-   ]
-  ],
-  "hook": "Stop hitting your fingers with the hammer.",
   "queries": [
-   "hammering nail",
-   "comb",
-   "hammer nail",
-   "hammering wood",
-   "carpenter"
+   "oil",
+   "rust",
+   "tools",
+   "tools"
   ]
  },
  {
@@ -426,51 +384,22 @@
   ]
  },
  {
-  "id": "paint-tray-foil",
-  "kind": "d",
-  "kicker": "DIY HACK",
-  "title": "Skip washing the paint tray",
+  "id": "wd40-rockets",
+  "kind": "f",
+  "kicker": "DIY FACT",
+  "title": "WD-40 was made to protect rockets",
+  "hook": "WD-40 was first made for rockets, not squeaky doors.",
   "steps": [
-   "Line the tray with foil or a plastic bag.",
-   "Pour in the paint and get to work.",
-   "When dry, peel off the liner. The tray stays clean."
+   "It was created to protect the outer skin of Atlas missiles from rust.",
+   "Workers kept sneaking cans home, so it was sold in stores."
   ],
-  "outro": "Save this, and follow for a new DIY hack every day.",
-  "caption": "Skip washing the paint tray 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
-  "acts": [
-   [
-    "point",
-    "",
-    "🪣"
-   ],
-   [
-    "place",
-    "🛍",
-    "🪣"
-   ],
-   [
-    "rub",
-    "🖌",
-    "🪣"
-   ],
-   [
-    "show",
-    "🛍",
-    "🪣"
-   ],
-   [
-    "thumb",
-    "",
-    "🪣"
-   ]
-  ],
-  "hook": "Never wash a paint tray again.",
+  "outro": "Did you know that? Follow for a new fact every day.",
+  "caption": "WD-40 was made to protect rockets 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
   "queries": [
-   "paint roller",
-   "aluminum foil",
-   "paint roller wall",
-   "painting wall",
-   "painting wall"
+   "oil",
+   "rocket",
+   "rust",
+   "tools"
   ]
  },
  {
@@ -515,54 +444,6 @@
   ]
  },
  {
-  "id": "sticker-residue",
-  "kind": "d",
-  "kicker": "DIY HACK",
-  "title": "Remove sticky label residue",
-  "steps": [
-   "Rub a few drops of cooking oil on the glue.",
-   "Wait a few minutes.",
-   "Wipe it off, then wash with soap and water."
-  ],
-  "outro": "Save this, and follow for a new DIY hack every day.",
-  "caption": "Remove sticky label residue 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
-  "acts": [
-   [
-    "point",
-    "",
-    "🫙"
-   ],
-   [
-    "rub",
-    "🫒",
-    "🫙"
-   ],
-   [
-    "show",
-    "⏳",
-    "🫙"
-   ],
-   [
-    "rub",
-    "🧽",
-    "🫙"
-   ],
-   [
-    "thumb",
-    "",
-    "🫙"
-   ]
-  ],
-  "hook": "Sticky label glue? Your kitchen has the fix.",
-  "queries": [
-   "sticker",
-   "cooking oil",
-   "clock",
-   "sponge",
-   "cleaning"
-  ]
- },
- {
   "id": "padlock-hole",
   "kind": "f",
   "kicker": "DIY FACT",
@@ -604,51 +485,41 @@
   ]
  },
  {
-  "id": "drill-dust",
-  "kind": "d",
-  "kicker": "DIY HACK",
-  "title": "Drill a hole without dust on the floor",
+  "id": "duct-tape-ducts",
+  "kind": "f",
+  "kicker": "DIY FACT",
+  "title": "Duct tape fails on ducts",
+  "hook": "Here's the funny part: duct tape is bad for ducts.",
   "steps": [
-   "Fold a sticky note to make a small pocket.",
-   "Stick it just below the drilling spot.",
-   "The pocket catches the dust."
+   "Lab tests found it dried out and fell off heating ducts.",
+   "Building codes in many places now require foil tape instead."
   ],
-  "outro": "Save this, and follow for a new DIY hack every day.",
-  "caption": "Drill a hole without dust on the floor 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
-  "acts": [
-   [
-    "point",
-    "",
-    "🧱"
-   ],
-   [
-    "show",
-    "📝",
-    "🧱"
-   ],
-   [
-    "place",
-    "📝",
-    "🧱"
-   ],
-   [
-    "tap",
-    "🔧",
-    "🧱"
-   ],
-   [
-    "thumb",
-    "",
-    "🧱"
-   ]
-  ],
-  "hook": "Drill a hole with zero dust on the floor.",
+  "outro": "Did you know that? Follow for a new fact every day.",
+  "caption": "Duct tape fails on ducts 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
   "queries": [
-   "drilling wall",
-   "sticky notes",
-   "drilling wall",
-   "drill",
-   "drilling wall"
+   "tape",
+   "ventilation",
+   "heat",
+   "tape"
+  ]
+ },
+ {
+  "id": "scotch-tape",
+  "kind": "f",
+  "kicker": "DIY FACT",
+  "title": "Scotch tape was named after an insult",
+  "hook": "Scotch tape got its name from an insult.",
+  "steps": [
+   "A painter testing early masking tape said it had too little glue.",
+   "He told the maker to stop being Scotch, slang for stingy, and the name stuck."
+  ],
+  "outro": "Did you know that? Follow for a new fact every day.",
+  "caption": "Scotch tape was named after an insult 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
+  "queries": [
+   "tape",
+   "car painting",
+   "tape",
+   "tape"
   ]
  },
  {
@@ -693,51 +564,22 @@
   ]
  },
  {
-  "id": "wall-dent",
-  "kind": "d",
-  "kicker": "DIY HACK",
-  "title": "Fill a small nail hole in a white wall",
+  "id": "tape-diamonds",
+  "kind": "f",
+  "kicker": "DIY FACT",
+  "title": "Your tape measure has secret marks",
+  "hook": "Your tape measure has secret marks. Here's what they mean.",
   "steps": [
-   "Press a little filler into the hole.",
-   "Scrape it flat with an old card.",
-   "Let it dry, sand lightly and touch up with paint."
+   "The red numbers every 16 inches mark standard spacing for wall studs.",
+   "The small black diamonds every 19.2 inches fit five joists across an 8-foot board."
   ],
-  "outro": "Save this, and follow for a new DIY hack every day.",
-  "caption": "Fill a small nail hole in a white wall 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
-  "acts": [
-   [
-    "point",
-    "",
-    "🧱"
-   ],
-   [
-    "tap",
-    "👇",
-    "🧱"
-   ],
-   [
-    "rub",
-    "💳",
-    "🧱"
-   ],
-   [
-    "rub",
-    "🖌",
-    "🧱"
-   ],
-   [
-    "thumb",
-    "",
-    "🧱"
-   ]
-  ],
-  "hook": "Make a nail hole disappear from your wall.",
+  "outro": "Did you know that? Follow for a new fact every day.",
+  "caption": "Your tape measure has secret marks 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
   "queries": [
-   "white wall",
-   "plaster wall",
-   "putty knife",
-   "painting wall",
-   "painting wall"
+   "tape measure",
+   "tape measure",
+   "construction",
+   "tape measure"
   ]
  },
  {
@@ -782,51 +624,22 @@
   ]
  },
  {
-  "id": "shoe-newspaper",
-  "kind": "d",
-  "kicker": "DIY HACK",
-  "title": "Dry wet shoes overnight",
+  "id": "light-switch",
+  "kind": "f",
+  "kicker": "DIY FACT",
+  "title": "Light switches flip the other way in the UK",
+  "hook": "In the UK, a light switch is on when it's down.",
   "steps": [
-   "Take out the insoles.",
-   "Stuff the shoes with crumpled newspaper.",
-   "Leave them at room temperature, away from strong heat."
+   "In the US and Canada, up means on.",
+   "In the UK, Ireland and Australia, down means on."
   ],
-  "outro": "Save this, and follow for a new DIY hack every day.",
-  "caption": "Dry wet shoes overnight 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
-  "acts": [
-   [
-    "point",
-    "",
-    "👟"
-   ],
-   [
-    "show",
-    "👟",
-    "👟"
-   ],
-   [
-    "place",
-    "📰",
-    "👟"
-   ],
-   [
-    "show",
-    "🌡",
-    "👟"
-   ],
-   [
-    "thumb",
-    "",
-    "👟"
-   ]
-  ],
-  "hook": "Soaked shoes? Dry them overnight like this.",
+  "outro": "Did you know that? Follow for a new fact every day.",
+  "caption": "Light switches flip the other way in the UK 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
   "queries": [
-   "wet shoes",
-   "shoes",
-   "newspaper",
-   "sneakers",
-   "sneakers"
+   "light switch",
+   "switch",
+   "london",
+   "light"
   ]
  },
  {
@@ -871,51 +684,22 @@
   ]
  },
  {
-  "id": "key-labels",
-  "kind": "d",
-  "kicker": "DIY HACK",
-  "title": "Tell your keys apart",
+  "id": "brick-frog",
+  "kind": "f",
+  "kicker": "DIY FACT",
+  "title": "The dent in a brick has a name",
+  "hook": "That dent in a brick has a name. It's called a frog.",
   "steps": [
-   "Pick a different nail polish colour for each key.",
-   "Paint the top of the key only.",
-   "Let it dry completely before using it."
+   "The frog gives the mortar more to grip.",
+   "It also makes the brick lighter and uses less clay."
   ],
-  "outro": "Save this, and follow for a new DIY hack every day.",
-  "caption": "Tell your keys apart 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
-  "acts": [
-   [
-    "point",
-    "",
-    "🔑"
-   ],
-   [
-    "show",
-    "💅",
-    "🔑"
-   ],
-   [
-    "rub",
-    "💅",
-    "🔑"
-   ],
-   [
-    "show",
-    "⏳",
-    "🔑"
-   ],
-   [
-    "thumb",
-    "",
-    "🔑"
-   ]
-  ],
-  "hook": "Stop trying every key in the door.",
+  "outro": "Did you know that? Follow for a new fact every day.",
+  "caption": "The dent in a brick has a name 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
   "queries": [
-   "keys",
-   "nail polish",
-   "painting nails",
-   "keys door",
-   "keys"
+   "brick",
+   "bricks",
+   "brick wall",
+   "brick"
   ]
  },
  {
@@ -960,51 +744,22 @@
   ]
  },
  {
-  "id": "jar-grip",
-  "kind": "d",
-  "kicker": "DIY HACK",
-  "title": "Open a stubborn jar",
+  "id": "jacuzzi",
+  "kind": "f",
+  "kicker": "DIY FACT",
+  "title": "Jacuzzi is a family name",
+  "hook": "Jacuzzi is a family name.",
   "steps": [
-   "Dry the lid and your hands.",
-   "Wrap a wide rubber band around the lid.",
-   "Grip the band and twist."
+   "The Jacuzzi brothers were Italian immigrants who made pumps in California.",
+   "One of them built a whirlpool pump to help his son's arthritis, and the hot tub was born."
   ],
-  "outro": "Save this, and follow for a new DIY hack every day.",
-  "caption": "Open a stubborn jar 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
-  "acts": [
-   [
-    "point",
-    "",
-    "🫙"
-   ],
-   [
-    "rub",
-    "🧻",
-    "🫙"
-   ],
-   [
-    "place",
-    "➰",
-    "🫙"
-   ],
-   [
-    "twist",
-    "➰",
-    "🫙"
-   ],
-   [
-    "thumb",
-    "",
-    "🫙"
-   ]
-  ],
-  "hook": "Can't open that jar? Try this.",
+  "outro": "Did you know that? Follow for a new fact every day.",
+  "caption": "Jacuzzi is a family name 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
   "queries": [
-   "jar",
-   "jar",
-   "rubber bands",
-   "hands jar",
-   "jar"
+   "jacuzzi",
+   "bath",
+   "water",
+   "jacuzzi"
   ]
  },
  {
@@ -1049,51 +804,22 @@
   ]
  },
  {
-  "id": "zipper-pencil",
-  "kind": "d",
-  "kicker": "DIY HACK",
-  "title": "Fix a stiff zipper",
+  "id": "edison-bulb",
+  "kind": "f",
+  "kicker": "DIY FACT",
+  "title": "Edison didn't invent the light bulb",
+  "hook": "Thomas Edison did not invent the light bulb.",
   "steps": [
-   "Rub a graphite pencil along both sides of the teeth.",
-   "Move the zipper up and down a few times.",
-   "Wipe off extra graphite. Avoid light fabrics."
+   "Inventors had made glowing bulbs for decades before him.",
+   "Edison's team made one that lasted long enough to sell to every home."
   ],
-  "outro": "Save this, and follow for a new DIY hack every day.",
-  "caption": "Fix a stiff zipper 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
-  "acts": [
-   [
-    "point",
-    "",
-    "👖"
-   ],
-   [
-    "rub",
-    "✏",
-    "👖"
-   ],
-   [
-    "rub",
-    "🤏",
-    "👖"
-   ],
-   [
-    "rub",
-    "🧻",
-    "👖"
-   ],
-   [
-    "thumb",
-    "",
-    "👖"
-   ]
-  ],
-  "hook": "Stuck zipper? Grab a pencil.",
+  "outro": "Did you know that? Follow for a new fact every day.",
+  "caption": "Edison didn't invent the light bulb 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
   "queries": [
-   "zipper",
-   "pencil",
-   "zipper",
-   "jacket zipper",
-   "jacket"
+   "light bulb",
+   "light bulb",
+   "lamp",
+   "light bulb"
   ]
  },
  {
@@ -1138,51 +864,22 @@
   ]
  },
  {
-  "id": "paintbrush-wrap",
-  "kind": "d",
-  "kicker": "DIY HACK",
-  "title": "Pause painting without washing the brush",
+  "id": "zipper-name",
+  "kind": "f",
+  "kicker": "DIY FACT",
+  "title": "The zipper got its name from a boot",
+  "hook": "The zipper wasn't always called a zipper.",
   "steps": [
-   "Wrap the wet brush tightly in cling film.",
-   "Squeeze out the air.",
-   "Keep it cool and use it again the next day."
+   "It was first sold as the hookless fastener.",
+   "A rubber company named its boots Zippers, after the sound, and the name stuck."
   ],
-  "outro": "Save this, and follow for a new DIY hack every day.",
-  "caption": "Pause painting without washing the brush 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
-  "acts": [
-   [
-    "point",
-    "",
-    "🛍"
-   ],
-   [
-    "place",
-    "🖌",
-    "🛍"
-   ],
-   [
-    "rub",
-    "🛍",
-    "🖌"
-   ],
-   [
-    "show",
-    "❄",
-    "🖌"
-   ],
-   [
-    "thumb",
-    "",
-    "🖌"
-   ]
-  ],
-  "hook": "Taking a break from painting? Don't wash the brush.",
+  "outro": "Did you know that? Follow for a new fact every day.",
+  "caption": "The zipper got its name from a boot 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
   "queries": [
-   "paint brush",
-   "plastic wrap",
-   "paint brush",
-   "refrigerator",
-   "painting wall"
+   "zipper",
+   "boots",
+   "zipper",
+   "jacket"
   ]
  },
  {
@@ -1227,51 +924,22 @@
   ]
  },
  {
-  "id": "herb-ice",
-  "kind": "d",
-  "kicker": "DIY HACK",
-  "title": "Save leftover herbs",
+  "id": "plywood",
+  "kind": "f",
+  "kicker": "DIY FACT",
+  "title": "Plywood is strong because of its layers",
+  "hook": "Why is plywood so strong?",
   "steps": [
-   "Chop the herbs and put them in an ice cube tray.",
-   "Cover them with olive oil or water.",
-   "Freeze, then drop a cube into your cooking."
+   "It's made of thin layers of wood glued together.",
+   "Each layer's grain runs at a right angle to the next, so it resists splitting and warping."
   ],
-  "outro": "Save this, and follow for a new DIY hack every day.",
-  "caption": "Save leftover herbs 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
-  "acts": [
-   [
-    "point",
-    "",
-    "🧊"
-   ],
-   [
-    "place",
-    "🌿",
-    "🧊"
-   ],
-   [
-    "place",
-    "🫒",
-    "🧊"
-   ],
-   [
-    "place",
-    "🧊",
-    "🍳"
-   ],
-   [
-    "thumb",
-    "",
-    "🍳"
-   ]
-  ],
-  "hook": "Stop throwing away leftover herbs.",
+  "outro": "Did you know that? Follow for a new fact every day.",
+  "caption": "Plywood is strong because of its layers 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
   "queries": [
-   "fresh herbs",
-   "chopping herbs",
-   "olive oil",
-   "ice cubes",
-   "cooking pan"
+   "plywood",
+   "wood",
+   "wood grain",
+   "plywood"
   ]
  },
  {
@@ -1313,6 +981,25 @@
    "chocolate",
    "popcorn",
    "microwave"
+  ]
+ },
+ {
+  "id": "wood-glue",
+  "kind": "f",
+  "kicker": "DIY FACT",
+  "title": "Wood glue can be stronger than wood",
+  "hook": "A good wood glue joint can be stronger than the wood.",
+  "steps": [
+   "When you break a glued joint, the wood often splits next to the glue line.",
+   "That's why clamping and a thin, even layer matter more than lots of glue."
+  ],
+  "outro": "Did you know that? Follow for a new fact every day.",
+  "caption": "Wood glue can be stronger than wood 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
+  "queries": [
+   "glue",
+   "wood",
+   "woodworking",
+   "woodworking"
   ]
  }
 ]

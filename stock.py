@@ -32,20 +32,20 @@ def frames(path,dur,n,start):
     p.kill()
 def render(item,out):
     key=os.environ.get("PIXABAY_API_KEY")
-    if not key or not item.get("queries") or item["kind"]!="f": return cartoon.render(item,out)
+    if item["kind"]!="f": return cartoon.render(item,out)  # cartoon is kept only for DIY items
+    if not key: sys.exit("PIXABAY_API_KEY missing")
     tmp=tempfile.mkdtemp();texts=[item.get("hook") or item["title"],*item["steps"],item["outro"]]
     texts[0]=texts[0] if texts[0][-1] in ".!?" else texts[0]+"."
     parts=voices(texts,tmp)
     durs=[math.ceil(max(3.0,len(x)/SR+.6 if x else len(s.split())/2.5+.8)*30)/30 for x,s in zip(parts,texts)]
-    try:
-        used=set();clips=[]
-        for n,(q,d) in enumerate(zip(item["queries"],durs)):
-            try: clips.append(fetch(q,key,used,tmp,d)+(0,))
-            except RuntimeError:
-                if not clips: raise
-                p,h,_=clips[0];clips.append((p,h,2.5*n))  # reuse the opening clip, later in time
-    except Exception as e:
-        print("stock failed, using cartoon:",e);return cartoon.render(item,out)
+    used=set();clips=[]
+    for n,(q,d) in enumerate(zip(item.get("queries") or ["tools"]*len(texts),durs)):
+        for qq in ([q] if clips else [q,"workshop tools","tools","construction"]):
+            try: clips.append(fetch(qq,key,used,tmp,d)+(0,));break
+            except RuntimeError: print("no clip for",qq)
+        else:
+            if not clips: sys.exit("no footage found")
+            p,h,_=clips[0];clips.append((p,h,2.5*n))  # reuse the opening clip, later in time
     soundtrack(f"{tmp}/m.wav",parts,durs)
     part_file=out[:-4]+".part.mp4"
     enc=subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r","30","-i","-",
