@@ -40,7 +40,7 @@ def render(item,out):
     durs=[math.ceil(max(3.0,len(x)/SR+.6 if x else len(s.split())/2.5+.8)*30)/30 for x,s in zip(parts,texts)]
     used=set();clips=[]
     for n,(q,d) in enumerate(zip(item.get("queries") or ["tools"]*len(texts),durs)):
-        for qq in ([q] if clips else [q,"workshop tools","tools","construction"]):
+        for qq in ([q] if clips else [q,"workshop","tool","construction"]):
             try: clips.append(fetch(qq,key,used,tmp,d)+(0,));break
             except RuntimeError: print("no clip for",qq)
         else:
