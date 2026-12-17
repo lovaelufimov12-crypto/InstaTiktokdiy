@@ -558,8 +558,8 @@
    "sticker",
    "cooking oil",
    "clock",
-   "washing sponge",
-   "cleaning kitchen"
+   "sponge",
+   "cleaning"
   ]
  },
  {
@@ -599,7 +599,7 @@
   "queries": [
    "padlock",
    "rain",
-   "oil",
+   "lubricant",
    "padlock"
   ]
  },
@@ -1000,10 +1000,10 @@
   ],
   "hook": "Can't open that jar? Try this.",
   "queries": [
-   "opening jar",
    "jar",
-   "rubber band",
-   "opening jar",
+   "jar",
+   "rubber bands",
+   "hands jar",
    "jar"
   ]
  },

@@ -5,11 +5,13 @@ import carpenter as cartoon
 from carpenter import voices,soundtrack,caption_at,card,headline,badge,follow,SR,W,H
 UA={"User-Agent":"Mozilla/5.0 random-facts-diy"}
 def search(q,key):
-    url="https://pixabay.com/api/videos/?"+urllib.parse.urlencode({"key":key,"q":q,"safesearch":"true","per_page":20})
+    url="https://pixabay.com/api/videos/?"+urllib.parse.urlencode({"key":key,"q":q,"safesearch":"true","per_page":50,"video_type":"film"})
     return json.load(urllib.request.urlopen(urllib.request.Request(url,headers=UA),timeout=60)).get("hits",[])
 def fetch(q,key,used,tmp,need):
-    hits=[h for h in search(q,key) if h["id"] not in used and h["duration"]>=min(need,6)]
-    if not hits and " " in q: hits=[h for h in search(q.split()[-1],key) if h["id"] not in used]
+    def ok(h):
+        tags=h.get("tags","").lower()
+        return h["id"] not in used and h["duration"]>=min(need,5) and all(w in tags for w in q.lower().split())
+    hits=[h for h in search(q,key) if ok(h)]
     if not hits: raise RuntimeError(f"no clip for {q!r}")
     h=random.Random(q).choice(hits[:6]);used.add(h["id"])
     v=h["videos"].get("large") or {};v=v if v.get("url") else h["videos"]["medium"]

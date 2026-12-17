@@ -188,7 +188,7 @@ def follow(p):
     w,h=330*k,62*k
     d.rounded_rectangle((540-w,1600-h,540+w,1600+h),int(h),fill=(254,44,85))
     d.text((540,1600),"FOLLOW FOR MORE",font=F(int(58*k)),fill=(255,255,255),anchor="mm")
-    d.text((540,1710),"@random.facts.diy",font=F(44),fill=(18,24,48),anchor="mm")
+    d.text((540,1710),"@random.facts.diy",font=F(44),fill=(255,255,255),anchor="mm",stroke_width=5,stroke_fill=(0,0,0))
     return t
 def card(line):
     t=Image.new("RGBA",(W,H));d=ImageDraw.Draw(t);size=64
