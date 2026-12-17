@@ -375,7 +375,14 @@
     "🪵"
    ]
   ],
-  "hook": "Stop hitting your fingers with the hammer."
+  "hook": "Stop hitting your fingers with the hammer.",
+  "queries": [
+   "hammering nail",
+   "comb",
+   "hammer nail",
+   "hammering wood",
+   "carpenter"
+  ]
  },
  {
   "id": "duct-tape",
@@ -410,6 +417,12 @@
     "",
     "🦆"
    ]
+  ],
+  "queries": [
+   "duct tape",
+   "soldiers",
+   "duck water",
+   "tape"
   ]
  },
  {
@@ -451,7 +464,14 @@
     "🪣"
    ]
   ],
-  "hook": "Never wash a paint tray again."
+  "hook": "Never wash a paint tray again.",
+  "queries": [
+   "paint roller",
+   "aluminum foil",
+   "paint roller wall",
+   "painting wall",
+   "painting wall"
+  ]
  },
  {
   "id": "play-doh",
@@ -486,6 +506,12 @@
     "",
     "🎨"
    ]
+  ],
+  "queries": [
+   "play dough",
+   "wallpaper",
+   "child playing clay",
+   "play dough"
   ]
  },
  {
@@ -527,7 +553,14 @@
     "🫙"
    ]
   ],
-  "hook": "Sticky label glue? Your kitchen has the fix."
+  "hook": "Sticky label glue? Your kitchen has the fix.",
+  "queries": [
+   "sticker",
+   "cooking oil",
+   "clock",
+   "washing sponge",
+   "cleaning kitchen"
+  ]
  },
  {
   "id": "padlock-hole",
@@ -562,6 +595,12 @@
     "",
     "🔒"
    ]
+  ],
+  "queries": [
+   "padlock",
+   "rain",
+   "oil",
+   "padlock"
   ]
  },
  {
@@ -603,7 +642,14 @@
     "🧱"
    ]
   ],
-  "hook": "Drill a hole with zero dust on the floor."
+  "hook": "Drill a hole with zero dust on the floor.",
+  "queries": [
+   "drilling wall",
+   "sticky notes",
+   "drilling wall",
+   "drill",
+   "drilling wall"
+  ]
  },
  {
   "id": "two-by-four",
@@ -638,6 +684,12 @@
     "",
     "🪵"
    ]
+  ],
+  "queries": [
+   "lumber",
+   "sawmill",
+   "measuring wood",
+   "lumber"
   ]
  },
  {
@@ -679,7 +731,14 @@
     "🧱"
    ]
   ],
-  "hook": "Make a nail hole disappear from your wall."
+  "hook": "Make a nail hole disappear from your wall.",
+  "queries": [
+   "white wall",
+   "plaster wall",
+   "putty knife",
+   "painting wall",
+   "painting wall"
+  ]
  },
  {
   "id": "bubble-wrap",
@@ -714,6 +773,12 @@
     "",
     "🫧"
    ]
+  ],
+  "queries": [
+   "bubble wrap",
+   "wallpaper",
+   "package",
+   "bubble wrap"
   ]
  },
  {
@@ -755,7 +820,14 @@
     "👟"
    ]
   ],
-  "hook": "Soaked shoes? Dry them overnight like this."
+  "hook": "Soaked shoes? Dry them overnight like this.",
+  "queries": [
+   "wet shoes",
+   "shoes",
+   "newspaper",
+   "sneakers",
+   "sneakers"
+  ]
  },
  {
   "id": "post-it",
@@ -790,6 +862,12 @@
     "",
     "📝"
    ]
+  ],
+  "queries": [
+   "sticky notes",
+   "laboratory",
+   "book",
+   "sticky notes"
   ]
  },
  {
@@ -831,7 +909,14 @@
     "🔑"
    ]
   ],
-  "hook": "Stop trying every key in the door."
+  "hook": "Stop trying every key in the door.",
+  "queries": [
+   "keys",
+   "nail polish",
+   "painting nails",
+   "keys door",
+   "keys"
+  ]
  },
  {
   "id": "super-glue",
@@ -866,6 +951,12 @@
     "",
     "🧪"
    ]
+  ],
+  "queries": [
+   "glue",
+   "laboratory",
+   "gluing",
+   "glue"
   ]
  },
  {
@@ -907,7 +998,14 @@
     "🫙"
    ]
   ],
-  "hook": "Can't open that jar? Try this."
+  "hook": "Can't open that jar? Try this.",
+  "queries": [
+   "opening jar",
+   "jar",
+   "rubber band",
+   "opening jar",
+   "jar"
+  ]
  },
  {
   "id": "tape-hook",
@@ -942,6 +1040,12 @@
     "",
     "📏"
    ]
+  ],
+  "queries": [
+   "tape measure",
+   "tape measure",
+   "measuring",
+   "tape measure"
   ]
  },
  {
@@ -983,7 +1087,14 @@
     "👖"
    ]
   ],
-  "hook": "Stuck zipper? Grab a pencil."
+  "hook": "Stuck zipper? Grab a pencil.",
+  "queries": [
+   "zipper",
+   "pencil",
+   "zipper",
+   "jacket zipper",
+   "jacket"
+  ]
  },
  {
   "id": "velcro",
@@ -1018,6 +1129,12 @@
     "",
     "🐕"
    ]
+  ],
+  "queries": [
+   "velcro",
+   "dog hiking",
+   "microscope",
+   "velcro"
   ]
  },
  {
@@ -1059,7 +1176,14 @@
     "🖌"
    ]
   ],
-  "hook": "Taking a break from painting? Don't wash the brush."
+  "hook": "Taking a break from painting? Don't wash the brush.",
+  "queries": [
+   "paint brush",
+   "plastic wrap",
+   "paint brush",
+   "refrigerator",
+   "painting wall"
+  ]
  },
  {
   "id": "teflon",
@@ -1094,6 +1218,12 @@
     "",
     "🍳"
    ]
+  ],
+  "queries": [
+   "frying pan",
+   "laboratory",
+   "frying pan",
+   "frying pan"
   ]
  },
  {
@@ -1135,7 +1265,14 @@
     "🍳"
    ]
   ],
-  "hook": "Stop throwing away leftover herbs."
+  "hook": "Stop throwing away leftover herbs.",
+  "queries": [
+   "fresh herbs",
+   "chopping herbs",
+   "olive oil",
+   "ice cubes",
+   "cooking pan"
+  ]
  },
  {
   "id": "microwave-chocolate",
@@ -1170,6 +1307,12 @@
     "",
     "🍫"
    ]
+  ],
+  "queries": [
+   "microwave",
+   "chocolate",
+   "popcorn",
+   "microwave"
   ]
  }
 ]

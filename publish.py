@@ -1,6 +1,6 @@
 """Render the next unposted item and send it to Buffer. Modes: preview, draft, publish."""
 import json,os,subprocess,sys,time,urllib.request
-from carpenter import render
+from stock import render
 REPO=os.environ.get("GITHUB_REPOSITORY","lovaelufimov12-crypto/InstaTiktokdiy")
 CHANNELS={"instagram":"6b1fd76ace80d47a49ae7e45","tiktok":"6b1fd7fcce80d47a49ae8312","youtube":"6b1ff7c6ce80d47a49b04c0d"}
 QUERY="""mutation P($input: CreatePostInput!){createPost(input:$input){
@@ -16,6 +16,8 @@ def send(service,item,url,draft):
           "youtube":{"youtube":{"title":item["title"].rstrip(".")[:100],"categoryId":"26","privacy":"public",
                                 "madeForKids":False,"isAiGenerated":True}}}[service]
     text=item["caption"]+(" #shorts" if service=="youtube" else "")
+    cr=f"media/{item['id']}.json"
+    if os.path.exists(cr): text+="\n"+json.load(open(cr))["credit"]
     inp={"channelId":CHANNELS[service],"text":text,"schedulingType":"automatic","mode":"shareNow",
          "metadata":meta,"assets":[{"video":{"url":url,"metadata":{"thumbnailOffset":500}}}]}
     if draft: inp.update(mode="addToQueue",saveToDraft=True)
@@ -27,6 +29,10 @@ def send(service,item,url,draft):
     if not post or post.get('status')=='error': raise RuntimeError(f"{service}: {json.dumps(res)}")
     print(service,"ok",post)
 def main(mode):
+    if mode.startswith("test:"):
+        item=next(x for x in json.load(open("content.json")) if x["id"]==mode[5:])
+        os.makedirs("previews",exist_ok=True);path=f"previews/{item['id']}.mp4";render(item,path)
+        return save(f"Preview {item['id']}",path)
     items=json.load(open("content.json"))
     state=json.load(open("state.json")) if os.path.exists("state.json") else {}
     # each channel has its own queue: the first item it has not had yet
@@ -37,7 +43,7 @@ def main(mode):
         path=f"media/{item['id']}.mp4"
         if not os.path.exists(path): render(item,path)
         if mode=="preview": continue
-        save(f"Add video {item['id']}",path)
+        save(f"Add video {item['id']}",path,*[c for c in [path[:-4]+'.json'] if os.path.exists(c)])
         url=f"https://cdn.jsdelivr.net/gh/{REPO}@{git('rev-parse','HEAD')}/{path}"
         for attempt in range(10):
             try:

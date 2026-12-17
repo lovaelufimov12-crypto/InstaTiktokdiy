@@ -1,0 +1,60 @@
+"""Real footage from Pixabay with voice, captions and end card. Falls back to the cartoon."""
+import json,math,os,random,subprocess,sys,tempfile,urllib.parse,urllib.request
+from PIL import Image
+import carpenter as cartoon
+from carpenter import voices,soundtrack,caption_at,card,headline,badge,follow,SR,W,H
+UA={"User-Agent":"Mozilla/5.0 random-facts-diy"}
+def search(q,key):
+    url="https://pixabay.com/api/videos/?"+urllib.parse.urlencode({"key":key,"q":q,"safesearch":"true","per_page":20})
+    return json.load(urllib.request.urlopen(urllib.request.Request(url,headers=UA),timeout=60)).get("hits",[])
+def fetch(q,key,used,tmp,need):
+    hits=[h for h in search(q,key) if h["id"] not in used and h["duration"]>=min(need,6)]
+    if not hits and " " in q: hits=[h for h in search(q.split()[-1],key) if h["id"] not in used]
+    if not hits: raise RuntimeError(f"no clip for {q!r}")
+    h=random.Random(q).choice(hits[:6]);used.add(h["id"])
+    v=h["videos"].get("large") or {};v=v if v.get("url") else h["videos"]["medium"]
+    path=f"{tmp}/c{h['id']}.mp4"
+    with urllib.request.urlopen(urllib.request.Request(v["url"],headers=UA),timeout=120) as r,open(path,"wb") as f: f.write(r.read())
+    return path,h
+def frames(path,dur,n):
+    """Clip as 1080x1920 rgb frames, cropped to fill, slight slow zoom, looped if short."""
+    vf=(f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30,"
+        f"scale=iw*1.08:ih*1.08,crop={W}:{H}:'(iw-ow)/2*(1-t/{dur})':'(ih-oh)/2',eq=brightness=-0.06:saturation=1.08")
+    p=subprocess.Popen(["ffmpeg","-loglevel","error","-stream_loop","-1","-i",path,"-t",f"{dur:.3f}","-vf",vf,
+        "-f","rawvideo","-pix_fmt","rgb24","-"],stdout=subprocess.PIPE)
+    last=None
+    for _ in range(n):
+        b=p.stdout.read(W*H*3)
+        if len(b)==W*H*3: last=b
+        yield Image.frombytes("RGB",(W,H),last)
+    p.kill()
+def render(item,out):
+    key=os.environ.get("PIXABAY_API_KEY")
+    if not key or not item.get("queries"): return cartoon.render(item,out)
+    tmp=tempfile.mkdtemp();texts=[item.get("hook") or item["title"],*item["steps"],item["outro"]]
+    texts[0]=texts[0] if texts[0][-1] in ".!?" else texts[0]+"."
+    parts=voices(texts,tmp)
+    durs=[math.ceil(max(3.0,len(x)/SR+.6 if x else len(s.split())/2.5+.8)*30)/30 for x,s in zip(parts,texts)]
+    try:
+        used=set();clips=[fetch(q,key,used,tmp,d) for q,d in zip(item["queries"],durs)]
+    except Exception as e:
+        print("stock failed, using cartoon:",e);return cartoon.render(item,out)
+    soundtrack(f"{tmp}/m.wav",parts,durs)
+    part_file=out[:-4]+".part.mp4"
+    enc=subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r","30","-i","-",
+        "-i",f"{tmp}/m.wav","-c:v","libx264","-preset","veryfast","-crf","21","-pix_fmt","yuv420p","-c:a","aac","-shortest",
+        "-movflags","+faststart",part_file],stdin=subprocess.PIPE)
+    head=headline(item);last=len(texts)-1;badges={j:badge(j,last-1) for j in range(1,last)}
+    for i,((path,h),part,dur) in enumerate(zip(clips,parts,durs)):
+        n=round(dur*30);length=len(part)/SR if part else dur-.6;cards={}
+        for k,f in enumerate(frames(path,dur,n)):
+            line=caption_at(texts[i],k/30-.2,length)
+            if line not in cards: cards[line]=card(line)
+            for o in (cards[line],head)+((badges[i],) if 0<i<last and item["kind"]!="f" else ())+((follow(k/max(1,n-1)),) if i==last else ()):
+                f.paste(o,(0,0),o)
+            enc.stdin.write(f.tobytes())
+    enc.stdin.close()
+    if enc.wait(): sys.exit("ffmpeg failed")
+    os.rename(part_file,out)
+    names=sorted({h["user"] for _,h in clips})
+    json.dump({"credit":"🎥 Clips: "+", ".join(names)+" via Pixabay"},open(out[:-4]+".json","w"),ensure_ascii=False)
