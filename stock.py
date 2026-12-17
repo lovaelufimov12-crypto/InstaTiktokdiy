@@ -32,7 +32,7 @@ def frames(path,dur,n,start):
     p.kill()
 def render(item,out):
     key=os.environ.get("PIXABAY_API_KEY")
-    if not key or not item.get("queries"): return cartoon.render(item,out)
+    if not key or not item.get("queries") or item["kind"]!="f": return cartoon.render(item,out)
     tmp=tempfile.mkdtemp();texts=[item.get("hook") or item["title"],*item["steps"],item["outro"]]
     texts[0]=texts[0] if texts[0][-1] in ".!?" else texts[0]+"."
     parts=voices(texts,tmp)
