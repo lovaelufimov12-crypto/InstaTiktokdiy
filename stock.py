@@ -100,16 +100,16 @@ def title_card(text):
     return t
 def caption(words,active):
     """A few words at a time, low in the frame but above the app buttons. The spoken word is yellow."""
-    f=F(82);t=Image.new("RGBA",(W,H));d=ImageDraw.Draw(t);space=d.textlength(" ",font=f);rows=[[]]
+    f=F(90);t=Image.new("RGBA",(W,H));d=ImageDraw.Draw(t);space=d.textlength(" ",font=f);rows=[[]]
     for i,w in enumerate(words):
-        if rows[-1] and sum(d.textlength(words[j],font=f)+space for j in rows[-1])+d.textlength(w,font=f)>840: rows.append([])
+        if rows[-1] and sum(d.textlength(words[j],font=f)+space for j in rows[-1])+d.textlength(w,font=f)>880: rows.append([])
         rows[-1].append(i)
     place=[];y=1240-len(rows)*52
     for r in rows:
         x=540-(sum(d.textlength(words[j],font=f) for j in r)+space*(len(r)-1))/2
         for j in r: place.append((x,y,j));x+=d.textlength(words[j],font=f)+space
         y+=104
-    s=Image.new("L",(W//4,H//4));sd=ImageDraw.Draw(s);small=F(20)
+    s=Image.new("L",(W//4,H//4));sd=ImageDraw.Draw(s);small=F(22)
     for x,y,j in place: sd.text((x/4,y/4+1.5),words[j],font=small,fill=230,anchor="lm",stroke_width=3)
     t.paste((0,0,0,255),(0,0),s.filter(ImageFilter.GaussianBlur(3)).resize((W,H),Image.BILINEAR))
     for x,y,j in place: d.text((x,y),words[j],font=f,fill=YELLOW if j==active else WHITE,anchor="lm",stroke_width=5,stroke_fill=(0,0,0))

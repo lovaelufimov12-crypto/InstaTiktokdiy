@@ -468,9 +468,9 @@
  "shots": [
   ["Duct tape is great at almost everything.", "p2202209"],
   ["Except ducts.", "p2560454"],
-  ["Researchers tested it on heating ducts,", "p1103725"],
+  ["Researchers tested it on heating ducts,", "p1103725/60"],
   ["with hot and cold air blowing through.", "v8064"],
-  ["The glue dried out,", "v112514"],
+  ["The glue dried out,", "p17575"],
   ["and the tape failed.", "p2202209/75"],
   ["So the pros use foil tape instead.", "p6961638"],
   ["Duct tape can fix the rest of your house.", "p10561550"]
@@ -507,7 +507,7 @@
  "title": "The secret marks on your tape measure",
  "caption": "Red numbers and tiny black diamonds. Now you know 📏\nGo check yours, is it there? 👇\n#diy #tools #construction #diyfacts",
  "shots": [
-  ["Your tape measure has secret marks.", "p2202258/60"],
+  ["Your tape measure has secret marks.", "p2202258/40"],
   ["On most American ones, every 16 inches is marked in red.", "p932759"],
   ["That's where the wall studs usually sit.", "p19696"],
   ["Now look for tiny black diamonds,", "p4070631"],
@@ -536,7 +536,7 @@
  "caption": "Up is on in America. Down is on in Britain 💡\nWhich way does yours go? 👇\n#didyouknow #home #diy #diyfacts",
  "shots": [
   ["In the UK, you push a light switch down", "p932872/30"],
-  ["to turn it on.", "v102@2"],
+  ["to turn it on.", "p4297386/75"],
   ["In America, it's the other way around.", "p1853552"],
   ["Up means on.", "p6861887"],
   ["Australia and Ireland", "v205119"],
@@ -577,7 +577,7 @@
  "caption": "They threw it out because it stuck to everything 🤦\nWhat did you last glue to your fingers? 👇\n#inventions #history #didyouknow #diyfacts",
  "shots": [
   ["Super glue was rejected", "p891422/70"],
-  ["for being too sticky.", "v114728@6/60"],
+  ["for being too sticky.", "v299823@2"],
   ["In 1942, researchers wanted clear plastic", "v262464@2"],
   ["for gun sights.", "p4919456/70"],
   ["But this stuff stuck to everything it touched,", "v216231@1"],
@@ -596,8 +596,8 @@
   ["and started out making airplane propellers.", "v294854@1"],
   ["Then they built water pumps", "p3647220/30"],
   ["for farms.", "v44765@2/70"],
-  ["When a little boy in the family got arthritis,", "v253998@1"],
-  ["they made a pump for his bathtub.", "v3967@1/60"],
+  ["When a little boy in the family got arthritis,", "p179377"],
+  ["they made a pump for his bathtub.", "p6686057"],
   ["And that pump turned into", "v222990@2"],
   ["the hot tub we know today.", "v38316@1"]
  ]},
@@ -619,7 +619,7 @@
  "caption": "He didn't make the first one. He made a better one 💡\nDid you learn this wrong in school too? 👇\n#history #inventions #didyouknow #diyfacts",
  "shots": [
   ["Thomas Edison did not invent the light bulb.", "v122@1"],
-  ["Others made bulbs glow decades before him.", "v102@2"],
+  ["Others made bulbs glow decades before him.", "p1875384/40"],
   ["But they burned out fast,", "p503881/60"],
   ["or cost too much.", "p7391388"],
   ["Edison's team tested thousands of plant fibers,", "v197486@2"],
@@ -658,13 +658,13 @@
  ]},
 {"id": "teflon", "kind": "f",
  "title": "Non-stick pans came from an empty gas bottle",
- "caption": "He almost threw it away 🍳\nIs your pan still non-stick? 👇\n#inventions #science #cooking #diyfacts",
+ "caption": "The bottle was full, but nothing came out 🍳\nIs your pan still non-stick? 👇\n#inventions #science #cooking #diyfacts",
  "shots": [
   ["Your non-stick pan started as a mistake.", "v213748@1"],
   ["In 1938, a chemist opened a full bottle of gas.", "p2147493"],
   ["Nothing came out.", "p5298757"],
   ["But the bottle was still heavy,", "p1689222"],
-  ["so he cut it open.", "v88226@1"],
+  ["so he cut it open.", "p4964907"],
   ["Inside was a strange white powder,", "v65278@1"],
   ["so slippery that almost nothing stuck to it.", "p186829"],
   ["That was Teflon.", "p554072/30"],
@@ -697,7 +697,7 @@
   ["Then he tried an egg.", "p1374141"],
   ["It exploded.", "p1510449"],
   ["The first microwave was almost six feet tall.", "p2174593/30"],
-  ["Now it fits on your counter.", "v42861@2/60"]
+  ["Now it fits on your counter.", "v42861@14/45"]
  ]},
 {"id": "wood-glue", "kind": "f",
  "title": "Wood glue can be stronger than wood",
@@ -706,9 +706,9 @@
   ["Wood glue can be stronger than the wood itself.", "p596161"],
   ["Break a good glue joint,", "p3429676"],
   ["and the wood often splits first.", "v62697@1"],
-  ["That's because the glue soaks into the fibers,", "v54708@2"],
+  ["That's because the glue soaks into the fibers,", "p591631"],
   ["and holds them together.", "p3860037"],
-  ["The trick isn't more glue.", "v73535@1"],
+  ["The trick isn't more glue.", "p4524838"],
   ["It's a thin, even layer,", "p596161/40"],
   ["and a firm clamp.", "v11791@1"],
   ["Then leave it alone until it's dry.", "p4966206"]
