@@ -29,7 +29,7 @@ def send(service,item,url,draft):
         headers={"Content-Type":"application/json","Authorization":"Bearer "+os.environ["BUFFER_API_KEY"],"User-Agent":"random-facts-diy"})
     res=json.load(urllib.request.urlopen(req,timeout=120))
     post=((res.get("data") or {}).get("createPost") or {}).get("post")
-    if service=="youtube" and post and post.get("status")=="error":
+    if service=="youtube" and ((post or {}).get("status")=="error" or "maximum number of posts" in json.dumps(res)):
         raise Later(f"youtube did not take {item['id']}, probably the daily limit. It is tried again next time.")
     if not post or post.get('status')=='error': raise RuntimeError(f"{service}: {json.dumps(res)}")
     print(service,"ok",post)
