@@ -4,7 +4,8 @@ search:<words>|<words> (contact sheets of clips)."""
 import json,os,subprocess,sys,time,urllib.request
 from stock import render,VERSION
 REPO=os.environ.get("GITHUB_REPOSITORY","lovaelufimov12-crypto/InstaTiktokdiy")
-CHANNELS={"instagram":"6b1fd76ace80d47a49ae7e45","tiktok":"6b1fd7fcce80d47a49ae8312","youtube":"6b1ff7c6ce80d47a49b04c0d"}
+# Instagram is paused. To bring it back, add "instagram":"<channel id from Buffer>" here.
+CHANNELS={"tiktok":"6b1fd7fcce80d47a49ae8312","youtube":"6b1ff7c6ce80d47a49b04c0d"}
 QUERY="""mutation P($input: CreatePostInput!){createPost(input:$input){
  ... on PostActionSuccess{post{id status}} ... on MutationError{message}}}"""
 class Later(Exception): pass

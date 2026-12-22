@@ -1,6 +1,6 @@
 # InstaTiktokdiy
 
-Makes and posts two videos a day to Instagram, TikTok and YouTube. Runs from Actions -> Video, every day at 12:07 and 16:07 UTC (often up to an hour late).
+Makes and posts two videos a day to TikTok and one to YouTube (YouTube's daily limit). Instagram is paused, see `CHANNELS` in `publish.py`. Runs from Actions -> Video, every day at 12:07 and 16:07 UTC (often up to an hour late).
 
 | File | Job |
 |---|---|
