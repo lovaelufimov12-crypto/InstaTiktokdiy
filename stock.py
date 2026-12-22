@@ -86,7 +86,8 @@ def film(c,n):
     p.stdout.close();p.wait()
 def photo(c,n,inward):
     """A photo with a slow, smooth camera push (in or out)."""
-    z=1.12;im=ImageOps.exif_transpose(Image.open(c["path"])).convert("RGB")
+    z=1.12;im=ImageOps.exif_transpose(Image.open(c["path"])).convert("RGBA")
+    im=Image.alpha_composite(Image.new("RGBA",im.size,(236,236,232,255)),im).convert("RGB")  # cut-out pictures get a plain background
     im=ImageOps.fit(im,(round(W*z),round(H*z)),Image.LANCZOS,centering=(c["crop"],.5))
     for k in range(n):
         p=k/max(1,n-1);s=z-(z-1)*(p if inward else 1-p)
