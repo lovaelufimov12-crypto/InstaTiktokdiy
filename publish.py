@@ -1,6 +1,8 @@
-"""Render the next unposted item and send it to Buffer. Modes: preview, draft, publish."""
+"""Render the next unposted item and send it to Buffer.
+Modes: preview, draft, publish, test:<id>|<id> (videos in previews/), check:<id>|<id> or check:all (one picture per shot),
+search:<words>|<words> (contact sheets of clips)."""
 import json,os,subprocess,sys,time,urllib.request
-from stock import render
+from stock import render,VERSION
 REPO=os.environ.get("GITHUB_REPOSITORY","lovaelufimov12-crypto/InstaTiktokdiy")
 CHANNELS={"instagram":"6b1fd76ace80d47a49ae7e45","tiktok":"6b1fd7fcce80d47a49ae8312","youtube":"6b1ff7c6ce80d47a49b04c0d"}
 QUERY="""mutation P($input: CreatePostInput!){createPost(input:$input){
@@ -28,14 +30,37 @@ def send(service,item,url,draft):
     post=((res.get("data") or {}).get("createPost") or {}).get("post")
     if not post or post.get('status')=='error': raise RuntimeError(f"{service}: {json.dumps(res)}")
     print(service,"ok",post)
+def sheet(video,out):
+    """One picture from the middle of every shot, side by side."""
+    from PIL import Image
+    cuts=json.load(open(video[:-4]+".json"))["cuts"];w=len(cuts)-1;im=Image.new("RGB",(w*270,480))
+    for i,(a,b) in enumerate(zip(cuts,cuts[1:])):
+        subprocess.run(["ffmpeg","-y","-loglevel","error","-ss",f"{(a+b)/2:.2f}","-i",video,"-frames:v","1","-vf","scale=270:480",out+".tmp.png"],check=True)
+        im.paste(Image.open(out+".tmp.png"),(i*270,0));os.remove(out+".tmp.png")
+    im.save(out,quality=85)
+def fresh(path):
+    """True when the video was made by the current version of the video engine."""
+    try: return os.path.exists(path) and json.load(open(path[:-4]+".json")).get("version")==VERSION
+    except FileNotFoundError: return False
 def main(mode):
     if mode.startswith("search:"):
         from stock import contact
         contact(mode[7:].split("|"),os.environ["PIXABAY_API_KEY"]);return save("Clip search","previews")
-    if mode.startswith("test:"):
-        item=next(x for x in json.load(open("content.json")) if x["id"]==mode[5:])
-        os.makedirs("previews",exist_ok=True);path=f"previews/{item['id']}.mp4";render(item,path)
-        return save(f"Preview {item['id']}",path)
+    if mode.startswith(("test:","check:")):
+        kind,_,ids=mode.partition(":");items=[x for x in json.load(open("content.json")) if x["id"] in ids.split("|") or (ids=="all" and "shots" in x)]
+        os.makedirs("previews/check",exist_ok=True);jobs=[]
+        def one(item):
+            path=f"previews/{item['id']}.mp4"
+            r=subprocess.run([sys.executable,"-c","import json,sys;from stock import render;render(json.loads(sys.argv[1]),sys.argv[2])",json.dumps(item),path],capture_output=True,text=True)
+            print(item["id"],r.stdout[-600:],r.stderr[-1500:] if r.returncode else "ok",flush=True)
+            if r.returncode: return item["id"]
+            sheet(path,f"previews/check/{item['id']}.jpg")
+            if kind=="check": os.remove(path)
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(3) as ex: failed=[x for x in ex.map(one,items) if x]
+        save(f"Preview {ids[:60]}","previews")
+        if failed: sys.exit("failed: "+", ".join(failed))
+        return
     items=json.load(open("content.json"))
     state=json.load(open("state.json")) if os.path.exists("state.json") else {}
     # each channel has its own queue: the first item it has not had yet
@@ -44,7 +69,9 @@ def main(mode):
     os.makedirs("media",exist_ok=True);errors=[];urls={}
     for item in {x["id"]:x for x in todo.values() if x}.values():
         path=f"media/{item['id']}.mp4"
-        if not os.path.exists(path): render(item,path)
+        if not fresh(path):  # one broken video must not stop the other channels
+            try: render(item,path)
+            except (Exception,SystemExit) as e: errors.append(f"{item['id']}: {e}");continue
         if mode=="preview": continue
         save(f"Add video {item['id']}",path,*[c for c in [path[:-4]+'.json'] if os.path.exists(c)])
         url=f"https://cdn.jsdelivr.net/gh/{REPO}@{git('rev-parse','HEAD')}/{path}"
@@ -55,9 +82,11 @@ def main(mode):
                 if attempt==9: raise
                 time.sleep(15)
         urls[item["id"]]=url
-    if mode=="preview": return
+    if mode=="preview": sys.exit("\n".join(errors) or 0)
+    left=min(sum(sv not in state.get(x["id"],[]) for x in items) for sv in CHANNELS)
+    if left<=7: print(f"::warning::Only {left} videos left in content.json")
     for service,item in todo.items():
-        if not item: continue
+        if not item or item["id"] not in urls: continue
         try: send(service,item,urls[item["id"]],mode=="draft")
         except Exception as e: errors.append(str(e));continue
         if mode=="publish":

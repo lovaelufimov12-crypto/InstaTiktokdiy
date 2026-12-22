@@ -1,18 +1,50 @@
 # InstaTiktokdiy
 
-Runs from Actions -> Video. Content lives in content.json, posted items in state.json.
+Makes and posts one video a day to Instagram, TikTok and YouTube. Runs from Actions -> Video, every day at 16:07 UTC.
+
+| File | Job |
+|---|---|
+| `content.json` | The videos: words, clips and post text, in posting order |
+| `state.json` | What has been posted where |
+| `voice.py` | Voice, exact time of every word, music and sound level |
+| `stock.py` | Gets film and photos from Pixabay and builds the video |
+| `publish.py` | Picks the next video per channel and sends it to Buffer |
+
+## Writing a video
+
+```json
+{"id": "padlock-hole", "kind": "f",
+ "title": "Why your padlock has a tiny hole",
+ "caption": "Text for the post\nA question 👇\n#tags",
+ "shots": [["There's a tiny hole under your padlock.", "v217070@2/40"], ["And it's not a mistake.", "p123"]]}
+```
+
+- `shots`: what is said, and the clip that is on screen while it is said. The cut lands on the first word of the shot.
+- `v` = film, `p` = photo. `@2` = start 2 seconds into the film. `/40` = crop position, 0 left, 50 middle, 100 right.
+- Title: at most about 40 characters. It is shown during the first sentence only, and it is the cover.
+
+Rules for the words:
+
+1. First sentence: the surprise itself, at most 10 words. No "did you know".
+2. Then why or how, one step per sentence. Short words. Say it the way you would tell a friend.
+3. Save one good point for the last sentence. No "follow for more" in the voice, the button does that.
+4. 45 to 65 words in all (16 to 22 seconds), 8 to 10 shots, 1 to 3 seconds each.
+5. Only facts that can be checked. If it is a story people tell, say "the story goes".
+
+Rules for the clips:
+
+1. The clip shows the thing that is named in that shot. Always choose by eye, never by search word alone ("tape" finds tape recorders).
+2. The first shot shows the main object, large and clear.
+3. Film when it fits, otherwise a real photo. AI-made pictures are filtered out.
+
+## Tools (Actions -> Video -> Run workflow, field "item")
+
+- `search:duct tape|air duct` makes contact sheets in `previews/search/`. Ids are in `index.json`.
+- `check:padlock-hole|velcro` or `check:all` makes one picture per shot in `previews/check/`.
+- `test:padlock-hole` makes the whole video in `previews/`. None of these post anything.
+
+Raise `VERSION` in `stock.py` when the look changes: videos made with an older version are then rebuilt before they are posted.
 
 ## Cartoon style (paused)
 
-All new videos are facts with real Pixabay footage (`stock.py`). The cartoon carpenter is kept for later:
-
-- `carpenter.py` draws the carpenter, props (emoji), effects and captions frame by frame. `act()` holds the motions (place, rub, twist, tap, show, thumb).
-- DIY items use `"kind": "d"` and an `"acts"` list: one `[action, tool emoji, object emoji]` per scene (hook, each step, outro).
-- `cartoon_diy.json` holds 11 finished DIY items that were never posted. To bring them back, move them into `content.json`; any item whose kind is not `f` is rendered as cartoon automatically.
-
-## Choosing clips (rules for next time)
-
-- Search words are matched against Pixabay tags; only real film clips are used, never animations.
-- When a word has no good match, try variants before giving up: plural/singular, the -ing form (tape → taping), close synonyms (adhesive tape, tape roll, packing tape), and the action or place (sealing box, repair, garage).
-- Watch out for double meanings (tape → cassette/recorder, oil → frying). Prefer two-word searches that pin the meaning.
-- To pick by eye: run the workflow with item `search:<word1>|<word2>|...`. Contact sheets land in `previews/search/`. Put the chosen clip ids in the item's `"clips"` list (one per scene, `null` = automatic).
+`carpenter.py` draws the cartoon carpenter. `cartoon_diy.json` holds 11 finished items that were never posted. Items whose kind is not `f` are drawn as cartoon.

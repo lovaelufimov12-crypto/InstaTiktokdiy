@@ -1,1011 +1,716 @@
 [
- {
-  "id": "lightbulb",
-  "kind": "lamp",
-  "title": "Let's change a light bulb, the safe way.",
-  "caption": "Change a light bulb safely 💡\nHave you tried this? 👇\n#diy #homehacks #lifehacks #randomfacts",
-  "steps": [
-   "First, unplug the lamp, and give the old bulb time to cool down.",
-   "Now gently twist the old bulb counterclockwise, and lift it out.",
-   "Check that the new bulb has the same fitting, and a wattage your lamp can handle.",
-   "Screw the new one in clockwise, until it's snug. Don't force it.",
-   "Plug the lamp back in, switch it on, and you're done!"
+{
+ "id": "lightbulb",
+ "kind": "lamp",
+ "title": "Let's change a light bulb, the safe way.",
+ "caption": "Change a light bulb safely 💡\nHave you tried this? 👇\n#diy #homehacks #lifehacks #randomfacts",
+ "steps": [
+  "First, unplug the lamp, and give the old bulb time to cool down.",
+  "Now gently twist the old bulb counterclockwise, and lift it out.",
+  "Check that the new bulb has the same fitting, and a wattage your lamp can handle.",
+  "Screw the new one in clockwise, until it's snug. Don't force it.",
+  "Plug the lamp back in, switch it on, and you're done!"
+ ],
+ "outro": "Save this, and follow for a new DIY hack every day.",
+ "hook": "Let's change a light bulb, the safe way."
+},
+{
+ "id": "microwave-lemon",
+ "kind": "d",
+ "kicker": "DIY HACK",
+ "title": "Clean your microwave without scrubbing",
+ "steps": [
+  "Fill a microwave-safe bowl with water. Add lemon slices and a wooden spoon.",
+  "Heat on high for about 3 minutes.",
+  "Keep the door closed for 5 minutes. Let the steam work.",
+  "Carefully remove the hot bowl and wipe the inside clean."
+ ],
+ "outro": "Save this, and follow for a new DIY hack every day.",
+ "caption": "Clean your microwave without scrubbing 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
+ "acts": [
+  [
+   "point",
+   "",
+   "micro"
   ],
-  "outro": "Save this, and follow for a new DIY hack every day.",
-  "hook": "Let's change a light bulb, the safe way."
- },
- {
-  "id": "microwave-lemon",
-  "kind": "d",
-  "kicker": "DIY HACK",
-  "title": "Clean your microwave without scrubbing",
-  "steps": [
-   "Fill a microwave-safe bowl with water. Add lemon slices and a wooden spoon.",
-   "Heat on high for about 3 minutes.",
-   "Keep the door closed for 5 minutes. Let the steam work.",
-   "Carefully remove the hot bowl and wipe the inside clean."
+  [
+   "place",
+   "🍋",
+   "micro"
   ],
-  "outro": "Save this, and follow for a new DIY hack every day.",
-  "caption": "Clean your microwave without scrubbing 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
-  "acts": [
-   [
-    "point",
-    "",
-    "micro"
-   ],
-   [
-    "place",
-    "🍋",
-    "micro"
-   ],
-   [
-    "place",
-    "⏲",
-    "micro"
-   ],
-   [
-    "show",
-    "⏳",
-    "micro"
-   ],
-   [
-    "rub",
-    "🧽",
-    "micro"
-   ],
-   [
-    "thumb",
-    "",
-    "micro"
-   ]
+  [
+   "place",
+   "⏲",
+   "micro"
   ],
-  "hook": "Stop scrubbing your microwave."
- },
- {
-  "id": "octopus-hearts",
-  "kind": "f",
-  "kicker": "RANDOM FACT",
-  "title": "Octopuses have three hearts",
-  "steps": [
-   "Two of them pump blood through the gills.",
-   "The third one pumps blood to the rest of the body.",
-   "Their blood is blue, because it uses copper to carry oxygen."
+  [
+   "show",
+   "⏳",
+   "micro"
   ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Octopuses have three hearts 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
-  "acts": [
-   [
-    "point",
-    "",
-    "🐙"
-   ],
-   [
-    "point",
-    "",
-    "🐙"
-   ],
-   [
-    "point",
-    "",
-    "🫀"
-   ],
-   [
-    "point",
-    "",
-    "🩸"
-   ],
-   [
-    "thumb",
-    "",
-    "🐙"
-   ]
+  [
+   "rub",
+   "🧽",
+   "micro"
   ],
-  "hook": "Octopuses have three hearts."
- },
- {
-  "id": "squeaky-hinge",
-  "kind": "d",
-  "kicker": "DIY HACK",
-  "title": "Stop a squeaky door hinge",
-  "steps": [
-   "Lift the hinge pin out, one hinge at a time.",
-   "Wipe off old dirt and add a little grease or oil.",
-   "Put the pin back and swing the door a few times."
-  ],
-  "outro": "Save this, and follow for a new DIY hack every day.",
-  "caption": "Stop a squeaky door hinge 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
-  "acts": [
-   [
-    "point",
-    "",
-    "🚪"
-   ],
-   [
-    "twist",
-    "🔧",
-    "🚪"
-   ],
-   [
-    "rub",
-    "🧽",
-    "🚪"
-   ],
-   [
-    "twist",
-    "🔧",
-    "🚪"
-   ],
-   [
-    "thumb",
-    "",
-    "🚪"
-   ]
-  ],
-  "hook": "That squeaky door? Fixed in two minutes."
- },
- {
-  "id": "banana-berry",
-  "kind": "f",
-  "kicker": "RANDOM FACT",
-  "title": "A banana is a berry",
-  "steps": [
-   "Botanically, a berry grows from a single flower ovary.",
-   "Bananas fit that rule.",
-   "Strawberries do not."
-  ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "A banana is a berry 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
-  "acts": [
-   [
-    "point",
-    "",
-    "🍌"
-   ],
-   [
-    "point",
-    "",
-    "🌸"
-   ],
-   [
-    "point",
-    "",
-    "🍌"
-   ],
-   [
-    "point",
-    "",
-    "🍓"
-   ],
-   [
-    "thumb",
-    "",
-    "🍌"
-   ]
-  ],
-  "hook": "A banana is a berry. A strawberry is not."
- },
- {
-  "id": "rubber-band-screw",
-  "kind": "d",
-  "kicker": "DIY HACK",
-  "title": "Rescue a stripped screw",
-  "steps": [
-   "Lay a wide rubber band over the screw head.",
-   "Press the screwdriver firmly into the band.",
-   "Turn slowly. The rubber adds grip."
-  ],
-  "outro": "Save this, and follow for a new DIY hack every day.",
-  "caption": "Rescue a stripped screw 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
-  "acts": [
-   [
-    "point",
-    "",
-    "🔩"
-   ],
-   [
-    "place",
-    "➰",
-    "🔩"
-   ],
-   [
-    "tap",
-    "🪛",
-    "🔩"
-   ],
-   [
-    "twist",
-    "🪛",
-    "🔩"
-   ],
-   [
-    "thumb",
-    "",
-    "🔩"
-   ]
-  ],
-  "hook": "Stripped screw? Grab a rubber band."
- },
- {
-  "id": "venus-day",
-  "kind": "f",
-  "kicker": "RANDOM FACT",
-  "title": "A day on Venus is longer than its year",
-  "steps": [
-   "Venus takes about 243 Earth days to spin once.",
-   "It orbits the Sun in about 225 Earth days."
-  ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "A day on Venus is longer than its year 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
-  "acts": [
-   [
-    "point",
-    "",
-    "🪐"
-   ],
-   [
-    "point",
-    "",
-    "🌍"
-   ],
-   [
-    "point",
-    "",
-    "☀"
-   ],
-   [
-    "thumb",
-    "",
-    "🪐"
-   ]
-  ],
-  "hook": "On Venus, a day is longer than a year."
- },
- {
-  "id": "cable-clips",
-  "kind": "d",
-  "kicker": "DIY HACK",
-  "title": "Keep cables from falling off your desk",
-  "steps": [
-   "Take a few binder clips.",
-   "Clip them to the edge of the desk.",
-   "Thread each cable through the metal loop."
-  ],
-  "outro": "Save this, and follow for a new DIY hack every day.",
-  "caption": "Keep cables from falling off your desk 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
-  "acts": [
-   [
-    "point",
-    "",
-    "🖥"
-   ],
-   [
-    "show",
-    "📎",
-    "🖥"
-   ],
-   [
-    "place",
-    "📎",
-    "🖥"
-   ],
-   [
-    "place",
-    "🔌",
-    "🖥"
-   ],
-   [
-    "thumb",
-    "",
-    "🖥"
-   ]
-  ],
-  "hook": "Your cables keep falling? Use binder clips."
- },
- {
-  "id": "wd40",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "WD-40 is named after failed attempts",
-  "hook": "WD-40 got its name from 39 failed attempts.",
-  "steps": [
-   "WD stands for Water Displacement.",
-   "The 40 means it was the fortieth formula they tried."
-  ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "WD-40 is named after failed attempts 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
-  "acts": [
-   [
-    "point",
-    "",
-    "🛢"
-   ],
-   [
-    "point",
-    "",
-    "💧"
-   ],
-   [
-    "point",
-    "",
-    "🔢"
-   ],
-   [
-    "thumb",
-    "",
-    "🛢"
-   ]
-  ],
-  "queries": [
-   "rusty",
-   "rust",
-   "garage",
-   "rusty"
+  [
+   "thumb",
+   "",
+   "micro"
   ]
- },
- {
-  "id": "duct-tape",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "Duct tape started in a war",
-  "hook": "Duct tape was invented for ammunition boxes.",
-  "steps": [
-   "During World War Two, soldiers needed a waterproof tape to seal ammo cases.",
-   "Its nickname was duck tape, because water rolled off it like off a duck."
+ ],
+ "hook": "Stop scrubbing your microwave."
+},
+{
+ "id": "octopus-hearts",
+ "kind": "f",
+ "kicker": "RANDOM FACT",
+ "title": "Octopuses have three hearts",
+ "steps": [
+  "Two of them pump blood through the gills.",
+  "The third one pumps blood to the rest of the body.",
+  "Their blood is blue, because it uses copper to carry oxygen."
+ ],
+ "outro": "Did you know that? Follow for a new fact every day.",
+ "caption": "Octopuses have three hearts 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
+ "acts": [
+  [
+   "point",
+   "",
+   "🐙"
   ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Duct tape started in a war 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
-  "acts": [
-   [
-    "point",
-    "",
-    "🦆"
-   ],
-   [
-    "point",
-    "",
-    "📦"
-   ],
-   [
-    "point",
-    "",
-    "💧"
-   ],
-   [
-    "thumb",
-    "",
-    "🦆"
-   ]
+  [
+   "point",
+   "",
+   "🐙"
   ],
-  "queries": [
-   "duct tape",
-   "soldiers",
-   "duck water",
-   "tape"
+  [
+   "point",
+   "",
+   "🫀"
   ],
-  "clips": [
-   4974,
-   375,
-   175882,
-   85340
+  [
+   "point",
+   "",
+   "🩸"
+  ],
+  [
+   "thumb",
+   "",
+   "🐙"
   ]
- },
- {
-  "id": "wd40-rockets",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "WD-40 was made to protect rockets",
-  "hook": "WD-40 was first made for rockets, not squeaky doors.",
-  "steps": [
-   "It was created to protect the outer skin of Atlas missiles from rust.",
-   "Workers kept sneaking cans home, so it was sold in stores."
+ ],
+ "hook": "Octopuses have three hearts."
+},
+{
+ "id": "squeaky-hinge",
+ "kind": "d",
+ "kicker": "DIY HACK",
+ "title": "Stop a squeaky door hinge",
+ "steps": [
+  "Lift the hinge pin out, one hinge at a time.",
+  "Wipe off old dirt and add a little grease or oil.",
+  "Put the pin back and swing the door a few times."
+ ],
+ "outro": "Save this, and follow for a new DIY hack every day.",
+ "caption": "Stop a squeaky door hinge 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
+ "acts": [
+  [
+   "point",
+   "",
+   "🚪"
   ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "WD-40 was made to protect rockets 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "queries": [
-   "rusty",
-   "rocket launch",
-   "rust",
-   "garage"
+  [
+   "twist",
+   "🔧",
+   "🚪"
+  ],
+  [
+   "rub",
+   "🧽",
+   "🚪"
+  ],
+  [
+   "twist",
+   "🔧",
+   "🚪"
+  ],
+  [
+   "thumb",
+   "",
+   "🚪"
   ]
- },
- {
-  "id": "play-doh",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "Play-Doh was made to clean wallpaper",
-  "hook": "Play-Doh was invented to clean wallpaper.",
-  "steps": [
-   "In the 1930s it was sold as a putty for wiping soot off wallpaper.",
-   "When homes moved away from coal heating, sales dropped, so it was turned into a toy."
+ ],
+ "hook": "That squeaky door? Fixed in two minutes."
+},
+{
+ "id": "banana-berry",
+ "kind": "f",
+ "kicker": "RANDOM FACT",
+ "title": "A banana is a berry",
+ "steps": [
+  "Botanically, a berry grows from a single flower ovary.",
+  "Bananas fit that rule.",
+  "Strawberries do not."
+ ],
+ "outro": "Did you know that? Follow for a new fact every day.",
+ "caption": "A banana is a berry 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
+ "acts": [
+  [
+   "point",
+   "",
+   "🍌"
   ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Play-Doh was made to clean wallpaper 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "acts": [
-   [
-    "point",
-    "",
-    "🎨"
-   ],
-   [
-    "point",
-    "",
-    "🏠"
-   ],
-   [
-    "point",
-    "",
-    "🧸"
-   ],
-   [
-    "thumb",
-    "",
-    "🎨"
-   ]
+  [
+   "point",
+   "",
+   "🌸"
   ],
-  "queries": [
-   "plasticine",
-   "wallpaper",
-   "child plasticine",
-   "plasticine"
+  [
+   "point",
+   "",
+   "🍌"
+  ],
+  [
+   "point",
+   "",
+   "🍓"
+  ],
+  [
+   "thumb",
+   "",
+   "🍌"
   ]
- },
- {
-  "id": "padlock-hole",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "The tiny hole in a padlock has a job",
-  "hook": "That tiny hole under your padlock isn't a mistake.",
-  "steps": [
-   "It lets rain water drain out, so the lock doesn't rust or freeze.",
-   "You can also spray a little lubricant in it to keep the lock working."
+ ],
+ "hook": "A banana is a berry. A strawberry is not."
+},
+{
+ "id": "rubber-band-screw",
+ "kind": "d",
+ "kicker": "DIY HACK",
+ "title": "Rescue a stripped screw",
+ "steps": [
+  "Lay a wide rubber band over the screw head.",
+  "Press the screwdriver firmly into the band.",
+  "Turn slowly. The rubber adds grip."
+ ],
+ "outro": "Save this, and follow for a new DIY hack every day.",
+ "caption": "Rescue a stripped screw 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
+ "acts": [
+  [
+   "point",
+   "",
+   "🔩"
   ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "The tiny hole in a padlock has a job 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "acts": [
-   [
-    "point",
-    "",
-    "🔒"
-   ],
-   [
-    "point",
-    "",
-    "💧"
-   ],
-   [
-    "point",
-    "",
-    "❄"
-   ],
-   [
-    "thumb",
-    "",
-    "🔒"
-   ]
+  [
+   "place",
+   "➰",
+   "🔩"
   ],
-  "queries": [
-   "padlock",
-   "rain",
-   "lubricant",
-   "padlock"
+  [
+   "tap",
+   "🪛",
+   "🔩"
+  ],
+  [
+   "twist",
+   "🪛",
+   "🔩"
+  ],
+  [
+   "thumb",
+   "",
+   "🔩"
   ]
- },
- {
-  "id": "duct-tape-ducts",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "Duct tape fails on ducts",
-  "hook": "Here's the funny part: duct tape is bad for ducts.",
-  "steps": [
-   "Lab tests found it dried out and fell off heating ducts.",
-   "Building codes in many places now require foil tape instead."
+ ],
+ "hook": "Stripped screw? Grab a rubber band."
+},
+{
+ "id": "venus-day",
+ "kind": "f",
+ "kicker": "RANDOM FACT",
+ "title": "A day on Venus is longer than its year",
+ "steps": [
+  "Venus takes about 243 Earth days to spin once.",
+  "It orbits the Sun in about 225 Earth days."
+ ],
+ "outro": "Did you know that? Follow for a new fact every day.",
+ "caption": "A day on Venus is longer than its year 🤯\nDid you know this? 👇\n#randomfacts #didyouknow #facts #learning",
+ "acts": [
+  [
+   "point",
+   "",
+   "🪐"
   ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Duct tape fails on ducts 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "queries": [
-   "tape",
-   "ventilation",
-   "heat",
-   "tape"
+  [
+   "point",
+   "",
+   "🌍"
+  ],
+  [
+   "point",
+   "",
+   "☀"
+  ],
+  [
+   "thumb",
+   "",
+   "🪐"
   ]
- },
- {
-  "id": "scotch-tape",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "Scotch tape was named after an insult",
-  "hook": "Scotch tape got its name from an insult.",
-  "steps": [
-   "A painter testing early masking tape said it had too little glue.",
-   "He told the maker to stop being Scotch, slang for stingy, and the name stuck."
+ ],
+ "hook": "On Venus, a day is longer than a year."
+},
+{
+ "id": "cable-clips",
+ "kind": "d",
+ "kicker": "DIY HACK",
+ "title": "Keep cables from falling off your desk",
+ "steps": [
+  "Take a few binder clips.",
+  "Clip them to the edge of the desk.",
+  "Thread each cable through the metal loop."
+ ],
+ "outro": "Save this, and follow for a new DIY hack every day.",
+ "caption": "Keep cables from falling off your desk 🛠️\nHave you tried this? 👇\n#diy #lifehacks #homehacks #randomfacts",
+ "acts": [
+  [
+   "point",
+   "",
+   "🖥"
   ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Scotch tape was named after an insult 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "queries": [
-   "tape",
-   "car painting",
-   "tape",
-   "tape"
+  [
+   "show",
+   "📎",
+   "🖥"
+  ],
+  [
+   "place",
+   "📎",
+   "🖥"
+  ],
+  [
+   "place",
+   "🔌",
+   "🖥"
+  ],
+  [
+   "thumb",
+   "",
+   "🖥"
   ]
- },
- {
-  "id": "two-by-four",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "A 2x4 is not 2 by 4 inches",
-  "hook": "Measure a two by four. It's not two by four.",
-  "steps": [
-   "The board is cut at that size while still rough and wet.",
-   "After drying and planing, it's about one and a half by three and a half inches."
+ ],
+ "hook": "Your cables keep falling? Use binder clips."
+},
+{
+ "id": "wd40",
+ "kind": "f",
+ "kicker": "DIY FACT",
+ "title": "WD-40 is named after failed attempts",
+ "hook": "WD-40 got its name from 39 failed attempts.",
+ "steps": [
+  "WD stands for Water Displacement.",
+  "The 40 means it was the fortieth formula they tried."
+ ],
+ "outro": "Did you know that? Follow for a new fact every day.",
+ "caption": "WD-40 is named after failed attempts 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
+ "acts": [
+  [
+   "point",
+   "",
+   "🛢"
   ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "A 2x4 is not 2 by 4 inches 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
-  "acts": [
-   [
-    "point",
-    "",
-    "🪵"
-   ],
-   [
-    "point",
-    "",
-    "🪚"
-   ],
-   [
-    "point",
-    "",
-    "🪵"
-   ],
-   [
-    "thumb",
-    "",
-    "🪵"
-   ]
+  [
+   "point",
+   "",
+   "💧"
   ],
-  "queries": [
-   "lumber",
-   "sawmill",
-   "measuring wood",
-   "lumber"
+  [
+   "point",
+   "",
+   "🔢"
+  ],
+  [
+   "thumb",
+   "",
+   "🛢"
   ]
- },
- {
-  "id": "tape-diamonds",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "Your tape measure has secret marks",
-  "hook": "Your tape measure has secret marks. Here's what they mean.",
-  "steps": [
-   "The red numbers every 16 inches mark standard spacing for wall studs.",
-   "The small black diamonds every 19.2 inches fit five joists across an 8-foot board."
+ ],
+ "queries": [
+  "rusty",
+  "rust",
+  "garage",
+  "rusty"
+ ]
+},
+{
+ "id": "duct-tape",
+ "kind": "f",
+ "kicker": "DIY FACT",
+ "title": "Duct tape started in a war",
+ "hook": "Duct tape was invented for ammunition boxes.",
+ "steps": [
+  "During World War Two, soldiers needed a waterproof tape to seal ammo cases.",
+  "Its nickname was duck tape, because water rolled off it like off a duck."
+ ],
+ "outro": "Did you know that? Follow for a new fact every day.",
+ "caption": "Duct tape started in a war 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
+ "acts": [
+  [
+   "point",
+   "",
+   "🦆"
   ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Your tape measure has secret marks 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "queries": [
-   "tape measure",
-   "tape measure",
-   "construction",
-   "tape measure"
+  [
+   "point",
+   "",
+   "📦"
+  ],
+  [
+   "point",
+   "",
+   "💧"
+  ],
+  [
+   "thumb",
+   "",
+   "🦆"
   ]
- },
- {
-  "id": "bubble-wrap",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "Bubble wrap was meant to be wallpaper",
-  "hook": "Bubble wrap was supposed to be wallpaper.",
-  "steps": [
-   "In 1957, two engineers sealed plastic sheets together, hoping to sell textured wallpaper.",
-   "Nobody wanted it on their walls, but it was perfect for protecting packages."
+ ],
+ "queries": [
+  "duct tape",
+  "soldiers",
+  "duck water",
+  "tape"
+ ],
+ "clips": [
+  4974,
+  375,
+  175882,
+  85340
+ ]
+},
+{
+ "id": "wd40-rockets",
+ "kind": "f",
+ "kicker": "DIY FACT",
+ "title": "WD-40 was made to protect rockets",
+ "hook": "WD-40 was first made for rockets, not squeaky doors.",
+ "steps": [
+  "It was created to protect the outer skin of Atlas missiles from rust.",
+  "Workers kept sneaking cans home, so it was sold in stores."
+ ],
+ "outro": "Did you know that? Follow for a new fact every day.",
+ "caption": "WD-40 was made to protect rockets 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
+ "queries": [
+  "rusty",
+  "rocket launch",
+  "rust",
+  "garage"
+ ]
+},
+{
+ "id": "play-doh",
+ "kind": "f",
+ "kicker": "DIY FACT",
+ "title": "Play-Doh was made to clean wallpaper",
+ "hook": "Play-Doh was invented to clean wallpaper.",
+ "steps": [
+  "In the 1930s it was sold as a putty for wiping soot off wallpaper.",
+  "When homes moved away from coal heating, sales dropped, so it was turned into a toy."
+ ],
+ "outro": "Did you know that? Follow for a new fact every day.",
+ "caption": "Play-Doh was made to clean wallpaper 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
+ "acts": [
+  [
+   "point",
+   "",
+   "🎨"
   ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Bubble wrap was meant to be wallpaper 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "acts": [
-   [
-    "point",
-    "",
-    "🫧"
-   ],
-   [
-    "point",
-    "",
-    "🖼"
-   ],
-   [
-    "point",
-    "",
-    "📦"
-   ],
-   [
-    "thumb",
-    "",
-    "🫧"
-   ]
+  [
+   "point",
+   "",
+   "🏠"
   ],
-  "queries": [
-   "bubble wrap",
-   "wallpaper",
-   "package",
-   "bubble wrap"
+  [
+   "point",
+   "",
+   "🧸"
+  ],
+  [
+   "thumb",
+   "",
+   "🎨"
   ]
- },
- {
-  "id": "light-switch",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "Light switches flip the other way in the UK",
-  "hook": "In the UK, a light switch is on when it's down.",
-  "steps": [
-   "In the US and Canada, up means on.",
-   "In the UK, Ireland and Australia, down means on."
-  ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Light switches flip the other way in the UK 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "queries": [
-   "light switch",
-   "switch",
-   "london",
-   "light"
-  ]
- },
- {
-  "id": "post-it",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "Post-it notes came from a failed glue",
-  "hook": "Post-it notes started as a failed super glue.",
-  "steps": [
-   "A 3M scientist was trying to make a strong adhesive, but made a weak one that peeled right off.",
-   "Years later, a colleague used it to keep bookmarks in place, and the sticky note was born."
-  ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Post-it notes came from a failed glue 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "acts": [
-   [
-    "point",
-    "",
-    "📝"
-   ],
-   [
-    "point",
-    "",
-    "🧪"
-   ],
-   [
-    "point",
-    "",
-    "📖"
-   ],
-   [
-    "thumb",
-    "",
-    "📝"
-   ]
-  ],
-  "queries": [
-   "sticky notes",
-   "laboratory",
-   "book",
-   "sticky notes"
-  ]
- },
- {
-  "id": "brick-frog",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "The dent in a brick has a name",
-  "hook": "That dent in a brick has a name. It's called a frog.",
-  "steps": [
-   "The frog gives the mortar more to grip.",
-   "It also makes the brick lighter and uses less clay."
-  ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "The dent in a brick has a name 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "queries": [
-   "brick",
-   "bricks",
-   "brick wall",
-   "brick"
-  ]
- },
- {
-  "id": "super-glue",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "Super glue was discovered by accident",
-  "hook": "Super glue was invented by mistake.",
-  "steps": [
-   "During World War Two, researchers were trying to make clear plastic gun sights.",
-   "The material stuck to everything, so it was rejected, until someone saw its real use years later."
-  ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Super glue was discovered by accident 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
-  "acts": [
-   [
-    "point",
-    "",
-    "🧪"
-   ],
-   [
-    "point",
-    "",
-    "🔭"
-   ],
-   [
-    "point",
-    "",
-    "🧪"
-   ],
-   [
-    "thumb",
-    "",
-    "🧪"
-   ]
-  ],
-  "queries": [
-   "glue",
-   "laboratory",
-   "gluing",
-   "glue"
-  ]
- },
- {
-  "id": "jacuzzi",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "Jacuzzi is a family name",
-  "hook": "Jacuzzi is a family name.",
-  "steps": [
-   "The Jacuzzi brothers were Italian immigrants who made pumps in California.",
-   "One of them built a whirlpool pump to help his son's arthritis, and the hot tub was born."
-  ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Jacuzzi is a family name 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "queries": [
-   "jacuzzi",
-   "bath",
-   "water",
-   "jacuzzi"
-  ]
- },
- {
-  "id": "tape-hook",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "The loose tape measure hook is on purpose",
-  "hook": "That wobbly hook on your tape measure isn't broken.",
-  "steps": [
-   "It slides exactly the thickness of the hook.",
-   "So you get the same reading when you push against a wall or hook over an edge."
-  ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "The loose tape measure hook is on purpose 🤯\nDid you know this? 👇\n#diyfacts #diy #tools #didyouknow",
-  "acts": [
-   [
-    "point",
-    "",
-    "📏"
-   ],
-   [
-    "point",
-    "",
-    "📏"
-   ],
-   [
-    "point",
-    "",
-    "🧱"
-   ],
-   [
-    "thumb",
-    "",
-    "📏"
-   ]
-  ],
-  "queries": [
-   "tape measure",
-   "tape measure",
-   "measuring",
-   "tape measure"
-  ]
- },
- {
-  "id": "edison-bulb",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "Edison didn't invent the light bulb",
-  "hook": "Thomas Edison did not invent the light bulb.",
-  "steps": [
-   "Inventors had made glowing bulbs for decades before him.",
-   "Edison's team made one that lasted long enough to sell to every home."
-  ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Edison didn't invent the light bulb 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "queries": [
-   "light bulb",
-   "light bulb",
-   "lamp",
-   "light bulb"
-  ]
- },
- {
-  "id": "velcro",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "Velcro was inspired by a dog walk",
-  "hook": "Velcro was invented after a walk with a dog.",
-  "steps": [
-   "A Swiss engineer noticed burrs stuck to his dog's fur after a hike.",
-   "Under a microscope he saw tiny hooks, and copied the idea."
-  ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Velcro was inspired by a dog walk 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "acts": [
-   [
-    "point",
-    "",
-    "🐕"
-   ],
-   [
-    "point",
-    "",
-    "🌿"
-   ],
-   [
-    "point",
-    "",
-    "🔍"
-   ],
-   [
-    "thumb",
-    "",
-    "🐕"
-   ]
-  ],
-  "queries": [
-   "velcro",
-   "dog hiking",
-   "microscope",
-   "velcro"
-  ]
- },
- {
-  "id": "zipper-name",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "The zipper got its name from a boot",
-  "hook": "The zipper wasn't always called a zipper.",
-  "steps": [
-   "It was first sold as the hookless fastener.",
-   "A rubber company named its boots Zippers, after the sound, and the name stuck."
-  ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "The zipper got its name from a boot 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "queries": [
-   "zipper",
-   "boots",
-   "zipper",
-   "jacket"
-  ]
- },
- {
-  "id": "teflon",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "Teflon was discovered by accident",
-  "hook": "The non-stick coating on your pan was found by accident.",
-  "steps": [
-   "In 1938, a chemist opened a gas cylinder that seemed empty.",
-   "Inside, the gas had turned into a slippery white powder. That was Teflon."
-  ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Teflon was discovered by accident 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "acts": [
-   [
-    "point",
-    "",
-    "🍳"
-   ],
-   [
-    "point",
-    "",
-    "🧪"
-   ],
-   [
-    "point",
-    "",
-    "🍳"
-   ],
-   [
-    "thumb",
-    "",
-    "🍳"
-   ]
-  ],
-  "queries": [
-   "frying pan",
-   "laboratory",
-   "frying pan",
-   "frying pan"
-  ]
- },
- {
-  "id": "plywood",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "Plywood is strong because of its layers",
-  "hook": "Why is plywood so strong?",
-  "steps": [
-   "It's made of thin layers of wood glued together.",
-   "Each layer's grain runs at a right angle to the next, so it resists splitting and warping."
-  ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Plywood is strong because of its layers 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "queries": [
-   "plywood",
-   "wood",
-   "wood grain",
-   "plywood"
-  ]
- },
- {
-  "id": "microwave-chocolate",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "A melted chocolate bar led to the microwave",
-  "hook": "The microwave oven was invented because of a melted chocolate bar.",
-  "steps": [
-   "An engineer working with radar noticed the chocolate in his pocket had melted.",
-   "He tried popcorn next, and it popped."
-  ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "A melted chocolate bar led to the microwave 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "acts": [
-   [
-    "point",
-    "",
-    "🍫"
-   ],
-   [
-    "point",
-    "",
-    "📡"
-   ],
-   [
-    "point",
-    "",
-    "🍿"
-   ],
-   [
-    "thumb",
-    "",
-    "🍫"
-   ]
-  ],
-  "queries": [
-   "microwave",
-   "chocolate",
-   "popcorn",
-   "microwave"
-  ]
- },
- {
-  "id": "wood-glue",
-  "kind": "f",
-  "kicker": "DIY FACT",
-  "title": "Wood glue can be stronger than wood",
-  "hook": "A good wood glue joint can be stronger than the wood.",
-  "steps": [
-   "When you break a glued joint, the wood often splits next to the glue line.",
-   "That's why clamping and a thin, even layer matter more than lots of glue."
-  ],
-  "outro": "Did you know that? Follow for a new fact every day.",
-  "caption": "Wood glue can be stronger than wood 🤯\nDid you know this? 👇\n#diyfacts #diy #lifehacks #didyouknow",
-  "queries": [
-   "glue",
-   "wood",
-   "woodworking",
-   "woodworking"
-  ]
- }
+ ],
+ "queries": [
+  "plasticine",
+  "wallpaper",
+  "child plasticine",
+  "plasticine"
+ ]
+},
+{"id": "padlock-hole", "kind": "f",
+ "title": "Why your padlock has a tiny hole",
+ "caption": "That tiny hole under a padlock isn't a mistake 🔒\nDid you ever notice it? 👇\n#diy #lifehacks #tools #diyfacts",
+ "shots": [
+  ["There's a tiny hole under your padlock.", "v217098@2/40"],
+  ["And it's not a mistake.", "p428549"],
+  ["Rain gets in through the top,", "v17013@1"],
+  ["so the water needs a way out.", "v144847"],
+  ["Without that hole, the lock can rust inside,", "p3483434"],
+  ["or freeze solid in winter.", "p6881337"],
+  ["It's also where you put a little lubricant,", "p295620"],
+  ["when the lock gets stiff.", "p172770"]
+ ]},
+{"id": "duct-tape-ducts", "kind": "f",
+ "title": "Never use duct tape on this",
+ "caption": "Duct tape is bad at the one thing it's named after 😅\nWhat do you use it for? 👇\n#diy #homeimprovement #tools #diyfacts",
+ "shots": [
+  ["Duct tape is great at almost everything.", "p2202209"],
+  ["Except ducts.", "p2560454"],
+  ["Researchers tested it on heating ducts,", "p1103725/60"],
+  ["with hot and cold air blowing through.", "v8064"],
+  ["The glue dried out,", "p17575"],
+  ["and the tape failed.", "p2202209/75"],
+  ["So the pros use foil tape instead.", "p6961638"],
+  ["Duct tape can fix the rest of your house.", "p10561550"]
+ ]},
+{"id": "scotch-tape", "kind": "f",
+ "title": "This tape is named after an insult",
+ "caption": "Scotch tape got its name from an annoyed painter 🎨\nDid you know this one? 👇\n#didyouknow #history #diy #diyfacts",
+ "shots": [
+  ["Scotch tape is named after an insult.", "p2202307"],
+  ["In the 1920s, two color cars were in fashion,", "p4519310"],
+  ["and painters needed tape to get clean lines.", "p4891966"],
+  ["The first version barely had any glue,", "p4717183"],
+  ["so it kept falling off.", "p5956473/70"],
+  ["The story goes that one angry painter", "v61299@1"],
+  ["called the makers Scotch, meaning cheap.", "p5956469"],
+  ["They fixed the glue,", "p1986602/70"],
+  ["and kept the name.", "p2202307/60"]
+ ]},
+{"id": "two-by-four", "kind": "f",
+ "title": "A 2x4 is not 2 by 4",
+ "caption": "You pay for the rough size and take home the smooth one 🪵\nDid you ever measure yours? 👇\n#woodworking #diy #tools #diyfacts",
+ "shots": [
+  ["A two by four is not two by four.", "p877368"],
+  ["Go ahead, measure one.", "v4974@1"],
+  ["It's really one and a half by three and a half inches.", "p4070631"],
+  ["Here's why. The log is cut", "v150346@2"],
+  ["while the wood is still rough and wet.", "p10582673"],
+  ["Then it dries and shrinks,", "p850558"],
+  ["and gets planed smooth.", "p4015109"],
+  ["So the name is the rough size.", "p61846"],
+  ["You take home the smooth one.", "v209883@3"]
+ ]},
+{"id": "tape-diamonds", "kind": "f",
+ "title": "The secret marks on your tape measure",
+ "caption": "Red numbers and tiny black diamonds. Now you know 📏\nGo check yours, is it there? 👇\n#diy #tools #construction #diyfacts",
+ "shots": [
+  ["Your tape measure has secret marks.", "p2202258/40"],
+  ["On most American ones, every 16 inches is marked in red.", "p932759"],
+  ["That's where the wall studs usually sit.", "p19696"],
+  ["Now look for tiny black diamonds,", "p4070631"],
+  ["every 19.2 inches.", "p2202258/30"],
+  ["They split an 8 foot sheet", "p5446219"],
+  ["into five equal spaces for floor joists.", "p641787"],
+  ["So builders can mark a whole floor", "p2585807"],
+  ["without doing any math.", "p3339206"]
+ ]},
+{"id": "bubble-wrap", "kind": "f",
+ "title": "Bubble wrap was a failed wallpaper",
+ "caption": "It flopped on walls and won in boxes 📦\nWould you put it on your wall? 👇\n#didyouknow #history #inventions #diyfacts",
+ "shots": [
+  ["Bubble wrap was supposed to be wallpaper.", "p316133"],
+  ["In 1957, two inventors took two shower curtains,", "p2094713"],
+  ["and sealed them together with air inside.", "v132829@2"],
+  ["They called it textured wallpaper.", "p581073"],
+  ["Nobody wanted it.", "p899358"],
+  ["Then a computer company needed a safe way", "p7353861"],
+  ["to ship fragile machines.", "p2072221"],
+  ["And the failed wallpaper", "p316133/70"],
+  ["ended up in boxes everywhere.", "p2366468"]
+ ]},
+{"id": "light-switch", "kind": "f",
+ "title": "In the UK, down means on",
+ "caption": "Up is on in America. Down is on in Britain 💡\nWhich way does yours go? 👇\n#didyouknow #home #diy #diyfacts",
+ "shots": [
+  ["In the UK, you push a light switch down", "p932872/30"],
+  ["to turn it on.", "p4297386/75"],
+  ["In America, it's the other way around.", "p1853552"],
+  ["Up means on.", "p6861887"],
+  ["Australia and Ireland", "v205119"],
+  ["do it like the British.", "v21437@1"],
+  ["Neither one is wrong.", "p5111525"],
+  ["It's just what each country got used to.", "p1854093"],
+  ["So which way does yours go?", "p932872/40"]
+ ]},
+{"id": "post-it", "kind": "f",
+ "title": "Sticky notes are a failed glue",
+ "caption": "The worst glue in the lab became the best one for paper 📝\nWhat's on your last sticky note? 👇\n#didyouknow #inventions #history #diyfacts",
+ "shots": [
+  ["Sticky notes exist because a glue failed.", "v67590@1"],
+  ["In 1968, a scientist at 3M", "v197483@1"],
+  ["was trying to make a really strong glue.", "v216230@2"],
+  ["He got the opposite. It stuck, but peeled right off.", "p1925752"],
+  ["Years later, a colleague was tired of bookmarks", "v20156@1"],
+  ["falling out of his church songbook.", "p7642093"],
+  ["So he tried the weak glue,", "v215477@2"],
+  ["and the sticky note was born.", "p1284667"]
+ ]},
+{"id": "brick-frog", "kind": "f",
+ "title": "The dent in a brick has a funny name",
+ "caption": "Yes, it's really called a frog 🐸🧱\nDid you know this one? 👇\n#construction #diy #didyouknow #diyfacts",
+ "shots": [
+  ["Some bricks have a dent in them. It's called a frog.", "v128535@2"],
+  ["Yes, really.", "v108098@1"],
+  ["When a wall goes up,", "p2376322"],
+  ["mortar fills the dent,", "v99059@1"],
+  ["and helps lock the bricks together.", "p450106"],
+  ["It also saves clay,", "v45455@2"],
+  ["and makes every brick lighter to lift.", "p3242271"],
+  ["And nobody is completely sure", "v113403@2"],
+  ["where the name comes from.", "v28247@2"]
+ ]},
+{"id": "super-glue", "kind": "f",
+ "title": "Super glue was rejected for being too sticky",
+ "caption": "They threw it out because it stuck to everything 🤦\nWhat did you last glue to your fingers? 👇\n#inventions #history #didyouknow #diyfacts",
+ "shots": [
+  ["Super glue was rejected", "p891422/70"],
+  ["for being too sticky.", "v299823@2"],
+  ["In 1942, researchers wanted clear plastic", "v262464@2"],
+  ["for gun sights.", "p4919456/70"],
+  ["But this stuff stuck to everything it touched,", "v216231@1"],
+  ["so they dropped it.", "v192281@2"],
+  ["Nine years later, the team tried it again,", "v197485@1"],
+  ["and glued two expensive lab prisms together.", "p6174502/30"],
+  ["That's when they realized", "v262188@2"],
+  ["the problem was the product.", "p891422/60"]
+ ]},
+{"id": "jacuzzi", "kind": "f",
+ "title": "Jacuzzi is a real family name",
+ "caption": "From airplane propellers to hot tubs 🛁\nDid you know this one? 👇\n#history #inventions #didyouknow #diyfacts",
+ "shots": [
+  ["Jacuzzi is a real family.", "p256887"],
+  ["Seven brothers left Italy for America,", "v67201@1"],
+  ["and started out making airplane propellers.", "v294854@1"],
+  ["Then they built water pumps", "p3647220/30"],
+  ["for farms.", "v44765@2/70"],
+  ["When a little boy in the family got arthritis,", "p179377"],
+  ["they made a pump for his bathtub.", "p6686057"],
+  ["And that pump turned into", "v222990@2"],
+  ["the hot tub we know today.", "v38316@1"]
+ ]},
+{"id": "tape-hook", "kind": "f",
+ "title": "Your tape measure isn't broken",
+ "caption": "That wobbly hook is there on purpose 📏\nDid you ever try to fix it? 👇\n#tools #diy #woodworking #diyfacts",
+ "shots": [
+  ["The hook on your tape measure is loose.", "p2202258/0"],
+  ["Please don't fix it.", "p10561550"],
+  ["It slides back and forth", "p2157306/70"],
+  ["by exactly its own thickness.", "p4070631"],
+  ["Push it against a wall, and it slides in.", "p450106"],
+  ["Hook it over a board, and it slides out.", "p5446219"],
+  ["Either way, you start at true zero,", "p92412/70"],
+  ["and your measurement is right.", "p2209756"]
+ ]},
+{"id": "edison-bulb", "kind": "f",
+ "title": "Edison did not invent the light bulb",
+ "caption": "He didn't make the first one. He made a better one 💡\nDid you learn this wrong in school too? 👇\n#history #inventions #didyouknow #diyfacts",
+ "shots": [
+  ["Thomas Edison did not invent the light bulb.", "v122@1"],
+  ["Others made bulbs glow decades before him.", "p1875384/40"],
+  ["But they burned out fast,", "p503881/60"],
+  ["or cost too much.", "p7391388"],
+  ["Edison's team tested thousands of plant fibers,", "v197486@2"],
+  ["and found a winner. Bamboo.", "v253831@1"],
+  ["It could glow for over a thousand hours.", "v302739@1/60"],
+  ["So he didn't make the first bulb.", "v143419@2"],
+  ["He made one worth buying.", "p3489395"]
+ ]},
+{"id": "velcro", "kind": "f",
+ "title": "A dog walk gave us Velcro",
+ "caption": "All thanks to one very messy dog 🐕\nDid you know this one? 👇\n#inventions #nature #didyouknow #diyfacts",
+ "shots": [
+  ["Velcro exists because of a dog walk.", "v8752@0"],
+  ["In 1941, a Swiss engineer", "p4727668"],
+  ["came home with burrs stuck all over his dog.", "v91410@2"],
+  ["Instead of just picking them off,", "v15305@1"],
+  ["he put one under a microscope.", "v262187@1"],
+  ["It was covered in tiny hooks,", "p5769786"],
+  ["that grabbed onto the fur.", "v171030@2"],
+  ["So he copied it. Hooks on one side, loops on the other.", "p1044137"],
+  ["Nature did it first.", "p10594404"]
+ ]},
+{"id": "zipper-name", "kind": "f",
+ "title": "The zipper is named after a boot",
+ "caption": "Not pants. Not jackets. Boots 🥾\nDid you know this one? 👇\n#history #fashion #didyouknow #diyfacts",
+ "shots": [
+  ["The zipper is named after a boot.", "p1708632"],
+  ["At first, it had a terrible name.", "p2952852"],
+  ["The hookless fastener.", "p4802469"],
+  ["Then in 1923, a rubber company", "v99845@2"],
+  ["put it on a pair of boots,", "p5028821"],
+  ["and called them Zippers.", "p1708632/40"],
+  ["After the sound they make.", "v118047@1"],
+  ["People forgot the boots,", "p682712"],
+  ["but they kept the name.", "p2979818"]
+ ]},
+{"id": "teflon", "kind": "f",
+ "title": "Non-stick pans came from an empty gas bottle",
+ "caption": "The bottle was full, but nothing came out 🍳\nIs your pan still non-stick? 👇\n#inventions #science #cooking #diyfacts",
+ "shots": [
+  ["Your non-stick pan started as a mistake.", "v213748@1"],
+  ["In 1938, a chemist opened a full bottle of gas.", "p2147493"],
+  ["Nothing came out.", "p5298757"],
+  ["But the bottle was still heavy,", "p1689222"],
+  ["so he cut it open.", "p4964907"],
+  ["Inside was a strange white powder,", "v65278@1"],
+  ["so slippery that almost nothing stuck to it.", "p186829"],
+  ["That was Teflon.", "p554072/30"],
+  ["Now your eggs slide right off.", "p9418029"]
+ ]},
+{"id": "plywood", "kind": "f",
+ "title": "Why plywood hardly ever splits",
+ "caption": "The trick is in the layers 🪵\nWhat have you built with it? 👇\n#woodworking #diy #construction #diyfacts",
+ "shots": [
+  ["Why does plywood hardly ever split?", "v65577@2"],
+  ["Normal wood splits easily", "v11001@1"],
+  ["along the grain.", "p84678"],
+  ["So plywood is made of thin sheets,", "p1915245"],
+  ["glued on top of each other,", "p596161"],
+  ["with every layer turned sideways.", "p1866639"],
+  ["Now the grain runs both ways,", "p3860037"],
+  ["and there's no easy way to crack it.", "p5151695"],
+  ["That's why builders use it", "p1664325"],
+  ["for floors, walls and roofs.", "p1664302"]
+ ]},
+{"id": "microwave-chocolate", "kind": "f",
+ "title": "A melted snack gave us the microwave",
+ "caption": "The first one was almost as tall as a door 😳\nWhat do you use yours for most? 👇\n#inventions #history #food #diyfacts",
+ "shots": [
+  ["The microwave oven started with a melted snack.", "v98283@1"],
+  ["In 1945, an engineer was working with radar,", "v42065@2"],
+  ["when the chocolate in his pocket turned soft.", "p1934"],
+  ["So he tried popcorn.", "v2793@2"],
+  ["It popped.", "v2792@12"],
+  ["Then he tried an egg.", "p1374141"],
+  ["It exploded.", "p1510449"],
+  ["The first microwave was almost six feet tall.", "p2174593/30"],
+  ["Now it fits on your counter.", "v42861@14/45"]
+ ]},
+{"id": "wood-glue", "kind": "f",
+ "title": "Wood glue can be stronger than wood",
+ "caption": "Less glue, more clamp 🪵\nDo you use too much? 👇\n#woodworking #diy #tools #diyfacts",
+ "shots": [
+  ["Wood glue can be stronger than the wood itself.", "p596161"],
+  ["Break a good glue joint,", "p3429676"],
+  ["and the wood often splits first.", "v62697@1"],
+  ["That's because the glue soaks into the fibers,", "p591631"],
+  ["and holds them together.", "p3860037"],
+  ["The trick isn't more glue.", "p4524838"],
+  ["It's a thin, even layer,", "p596161/40"],
+  ["and a firm clamp.", "v11791@1"],
+  ["Then leave it alone until it's dry.", "p4966206"]
+ ]}
 ]
