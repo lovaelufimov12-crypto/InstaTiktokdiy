@@ -1,0 +1,31 @@
+name: Beast
+on:
+  schedule:
+    - cron: "23 17 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: beast
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install pillow numpy kokoro-onnx soundfile
+      - run: |
+          mkdir -p voices
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          curl -sSfL -o voices/kokoro-v1.0.onnx $base/kokoro-v1.0.onnx
+          curl -sSfL -o voices/voices-v1.0.bin $base/voices-v1.0.bin
+      - run: |
+          git config user.name "video-bot"
+          git config user.email "video-bot@users.noreply.github.com"
+      - run: python beast.py publish
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
