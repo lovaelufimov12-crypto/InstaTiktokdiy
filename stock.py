@@ -24,21 +24,32 @@ def fetch_id(vid,key,tmp):
     path=f"{tmp}/c{vid}.mp4"
     with urllib.request.urlopen(urllib.request.Request(v["url"],headers=UA),timeout=120) as r,open(path,"wb") as f: f.write(r.read())
     return path,h
+def is_ai(h): return bool(h.get("isAiGenerated")) or "ai generated" in h.get("tags","").lower() or "ai-generated" in h.get("tags","").lower()
+def photos(q,key,**extra):
+    url="https://pixabay.com/api/?"+urllib.parse.urlencode({"key":key,"q":q,"safesearch":"true","per_page":50,"image_type":"photo",**extra})
+    return json.load(urllib.request.urlopen(urllib.request.Request(url,headers=UA),timeout=60)).get("hits",[])
 def contact(queries,key,outdir="previews/search"):
-    """Contact sheet per query: top 8 film clips with id and tags, so clips can be chosen by eye."""
-    from PIL import ImageDraw
+    """Contact sheets, 10 searches per sheet: 7 film clips (v) and 5 photos (p) per search, to choose by eye."""
+    from PIL import ImageDraw,ImageOps
+    from concurrent.futures import ThreadPoolExecutor
     from carpenter import F
-    os.makedirs(outdir,exist_ok=True)
-    for q in queries:
-        hits=search(q,key)[:8];sheet=Image.new("RGB",(4*400,2*330),(20,20,20));d=ImageDraw.Draw(sheet);info=[]
-        for n,h in enumerate(hits):
-            t=(h["videos"].get("small") or h["videos"]["tiny"]).get("thumbnail")
-            try: im=Image.open(urllib.request.urlopen(urllib.request.Request(t,headers=UA),timeout=60)).convert("RGB")
-            except Exception: im=Image.new("RGB",(400,225))
-            im.thumbnail((400,240));x,y=n%4*400,n//4*330;sheet.paste(im,(x,y))
-            d.text((x+6,y+245),f'{h["id"]} {h["duration"]}s',font=F(26),fill=(255,220,80));d.text((x+6,y+280),h["tags"][:40],font=F(18),fill=(230,230,230))
-            info.append({"id":h["id"],"tags":h["tags"],"duration":h["duration"],"user":h["user"]})
-        slug=q.replace(" ","_");sheet.save(f"{outdir}/{slug}.jpg",quality=80);json.dump(info,open(f"{outdir}/{slug}.json","w"))
+    os.makedirs(outdir,exist_ok=True);index={}
+    def thumb(u):
+        try: return ImageOps.fit(Image.open(urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=60)).convert("RGB"),(164,164))
+        except Exception: return Image.new("RGB",(164,164),(90,0,0))
+    for s in range(0,len(queries),10):
+        group=queries[s:s+10];sheet=Image.new("RGB",(12*166,len(group)*200),(20,20,20));d=ImageDraw.Draw(sheet)
+        for r,q in enumerate(group):
+            v=[("v",h,(h["videos"].get("small") or h["videos"]["tiny"]).get("thumbnail")) for h in search(q,key) if not is_ai(h)][:7]
+            p=[("p",h,h["webformatURL"]) for h in photos(q,key) if not is_ai(h)][:5]
+            cells=[(i,c) for i,c in enumerate(v)]+[(7+i,c) for i,c in enumerate(p)]
+            with ThreadPoolExecutor(8) as ex: ims=list(ex.map(lambda c:thumb(c[1][2]),cells))
+            d.text((4,r*200+2),q,font=F(20),fill=(255,220,80))
+            for (i,(k,h,_)),im in zip(cells,ims):
+                sheet.paste(im,(i*166,r*200+32));d.text((i*166+(60 if i==0 and False else 100),r*200+6),f"{k}{i}"+(f" {h['duration']}s" if k=="v" else ""),font=F(15),fill=(230,230,230))
+            index[q]={f"{k}{i}":[h["id"],h["tags"][:80],h["user"],h.get("duration")] for i,(k,h,_) in cells}
+        sheet.save(f"{outdir}/sheet{s//10:02d}.jpg",quality=82)
+    json.dump(index,open(f"{outdir}/index.json","w"),ensure_ascii=False,indent=0)
 def frames(path,dur,n,start):
     """Clip as 1080x1920 rgb frames, cropped to fill, slight slow zoom, looped if short."""
     vf=(f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30,"
