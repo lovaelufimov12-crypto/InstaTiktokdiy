@@ -1,0 +1,623 @@
+[
+ {
+  "id": "jellyfish",
+  "teaser": "It's missing 3 things you'd die without",
+  "reveal": 3,
+  "caption": "The third one is the strangest 🪼 Which animal should be next?\n#animals #wildlife #animalfacts #nature #didyouknow",
+  "scenes": [
+   {
+    "say": "This animal is missing three things you would die without.",
+    "clips": [
+     [
+      213616,
+      1,
+      0.6
+     ],
+     [
+      110877,
+      1,
+      0.35
+     ]
+    ]
+   },
+   {
+    "say": "It has no heart. And it has no blood.",
+    "clips": [
+     [
+      26818,
+      1,
+      0.6
+     ],
+     [
+      10480,
+      5,
+      0.4
+     ]
+    ]
+   },
+   {
+    "say": "But the third one is the strangest. It still hunts, swims, and reacts to danger without it.",
+    "clips": [
+     [
+      137572,
+      3,
+      0.5
+     ],
+     [
+      213616,
+      7,
+      0.6
+     ]
+    ]
+   },
+   {
+    "say": "It has no brain.",
+    "clips": [
+     [
+      110877,
+      4,
+      0.35
+     ]
+    ]
+   },
+   {
+    "say": "Just a simple net of nerves. And jellyfish were here long before the dinosaurs.",
+    "clips": [
+     [
+      10480,
+      40,
+      0.5
+     ],
+     [
+      26818,
+      8,
+      0.5
+     ]
+    ]
+   },
+   {
+    "say": "Which animal should be next? Follow, and tell me.",
+    "clips": [
+     [
+      213616,
+      1,
+      0.6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "owl",
+  "teaser": "Why does it turn its head like that?",
+  "reveal": 3,
+  "caption": "Now you can't unsee it 🦉 Did you know?\n#animals #wildlife #animalfacts #nature #didyouknow",
+  "scenes": [
+   {
+    "say": "There is a creepy reason owls turn their heads like this.",
+    "clips": [
+     [
+      102626,
+      2,
+      0.4
+     ],
+     [
+      18244,
+      4,
+      0.4
+     ]
+    ]
+   },
+   {
+    "say": "They can twist up to 270 degrees. That could cut off the blood to your brain.",
+    "clips": [
+     [
+      161402,
+      2,
+      0.5
+     ],
+     [
+      93235,
+      2,
+      0.4
+     ]
+    ]
+   },
+   {
+    "say": "Owls have special arteries that keep the blood flowing. But why do they need to turn that far?",
+    "clips": [
+     [
+      91186,
+      1,
+      0.2
+     ],
+     [
+      134476,
+      3,
+      0.5
+     ]
+    ]
+   },
+   {
+    "say": "Because their eyes can't move.",
+    "clips": [
+     [
+      161402,
+      8,
+      0.5
+     ]
+    ]
+   },
+   {
+    "say": "They are shaped like tubes, locked in place by bone. To look sideways, the whole head has to turn.",
+    "clips": [
+     [
+      93235,
+      8,
+      0.4
+     ],
+     [
+      81032,
+      6,
+      0.3
+     ]
+    ]
+   },
+   {
+    "say": "Follow for the next beast.",
+    "clips": [
+     [
+      102626,
+      20,
+      0.4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "polar-bear",
+  "teaser": "This bear is NOT white",
+  "reveal": 3,
+  "caption": "Look at the nose 👀 Did you know this about polar bears?\n#animals #wildlife #animalfacts #nature #didyouknow",
+  "scenes": [
+   {
+    "say": "You have been wrong about this bear your whole life.",
+    "clips": [
+     [
+      6643,
+      2,
+      0.45
+     ],
+     [
+      387953,
+      1,
+      0.45
+     ]
+    ]
+   },
+   {
+    "say": "It looks white. But its fur has no white color in it at all.",
+    "clips": [
+     [
+      17715,
+      3,
+      0.3
+     ],
+     [
+      81455,
+      1,
+      0.45
+     ]
+    ]
+   },
+   {
+    "say": "Every hair is see-through. It only looks white because it scatters the light. And under all that fur?",
+    "clips": [
+     [
+      389742,
+      3,
+      0.55
+     ],
+     [
+      107526,
+      4,
+      0.35
+     ]
+    ]
+   },
+   {
+    "say": "Its skin is black.",
+    "clips": [
+     [
+      6643,
+      10,
+      0.45
+     ]
+    ]
+   },
+   {
+    "say": "Look at the nose. That's the real color of a polar bear.",
+    "clips": [
+     [
+      17715,
+      14,
+      0.3
+     ],
+     [
+      81455,
+      4,
+      0.45
+     ]
+    ]
+   },
+   {
+    "say": "Did you know? Follow for the next beast.",
+    "clips": [
+     [
+      387953,
+      2,
+      0.45
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hippo",
+  "teaser": "It looks like it's sweating blood",
+  "reveal": 3,
+  "caption": "Not blood. Not sweat 🦛 Did you guess it?\n#animals #wildlife #animalfacts #nature #didyouknow",
+  "scenes": [
+   {
+    "say": "This animal looks like it is sweating blood.",
+    "clips": [
+     [
+      133586,
+      1,
+      0.3
+     ],
+     [
+      215533,
+      3,
+      0.6
+     ]
+    ]
+   },
+   {
+    "say": "A red liquid really does leak out of its skin. But it isn't blood. And it isn't even sweat.",
+    "clips": [
+     [
+      216242,
+      14,
+      0.45
+     ],
+     [
+      216240,
+      4,
+      0.4
+     ]
+    ]
+   },
+   {
+    "say": "So what is it? In the hot sun, this animal has a serious problem. It burns easily.",
+    "clips": [
+     [
+      216389,
+      3,
+      0.5
+     ],
+     [
+      216242,
+      5,
+      0.45
+     ]
+    ]
+   },
+   {
+    "say": "It makes its own sunscreen.",
+    "clips": [
+     [
+      215533,
+      12,
+      0.6
+     ]
+    ]
+   },
+   {
+    "say": "The red liquid blocks sunlight, and it even slows down bacteria.",
+    "clips": [
+     [
+      133586,
+      6,
+      0.3
+     ],
+     [
+      216240,
+      20,
+      0.4
+     ]
+    ]
+   },
+   {
+    "say": "Hippos are built different. Follow for the next beast.",
+    "clips": [
+     [
+      215533,
+      20,
+      0.6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chameleon",
+  "teaser": "It's NOT hiding. So why change color?",
+  "reveal": 3,
+  "caption": "It was never about hiding 🦎 What did you think?\n#animals #wildlife #animalfacts #nature #didyouknow",
+  "scenes": [
+   {
+    "say": "Everyone thinks chameleons change color to hide.",
+    "clips": [
+     [
+      268193,
+      2,
+      0.3
+     ],
+     [
+      233037,
+      2,
+      0.4
+     ]
+    ]
+   },
+   {
+    "say": "Mostly, they don't. When they're calm, many of them already match the leaves.",
+    "clips": [
+     [
+      216445,
+      1,
+      0.5
+     ],
+     [
+      72394,
+      3,
+      0.5
+     ]
+    ]
+   },
+   {
+    "say": "So when a male suddenly turns bright, he's doing something else. He wants to be seen.",
+    "clips": [
+     [
+      219153,
+      1,
+      0.4
+     ],
+     [
+      2019,
+      3,
+      0.55
+     ]
+    ]
+   },
+   {
+    "say": "He's sending a message.",
+    "clips": [
+     [
+      219153,
+      4,
+      0.4
+     ]
+    ]
+   },
+   {
+    "say": "Back off, or, look at me. Tiny crystals in the skin shift, and the color changes in minutes.",
+    "clips": [
+     [
+      233037,
+      12,
+      0.4
+     ],
+     [
+      268193,
+      12,
+      0.3
+     ]
+    ]
+   },
+   {
+    "say": "Follow for the next beast.",
+    "clips": [
+     [
+      233037,
+      22,
+      0.4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ostrich",
+  "teaser": "Its eye is bigger than its...",
+  "reveal": 3,
+  "caption": "Big eyes, small... 👀 Did you guess it?\n#animals #wildlife #animalfacts #nature #didyouknow",
+  "scenes": [
+   {
+    "say": "This bird has the biggest eyes of any land animal.",
+    "clips": [
+     [
+      44411,
+      1,
+      0.35
+     ],
+     [
+      237551,
+      4,
+      0.45
+     ]
+    ]
+   },
+   {
+    "say": "Each one is about five centimeters wide. That's almost as big as a billiard ball.",
+    "clips": [
+     [
+      237551,
+      18,
+      0.45
+     ],
+     [
+      44411,
+      5,
+      0.35
+     ]
+    ]
+   },
+   {
+    "say": "It can spot danger from far away. But those eyes take up a lot of room. So something else got smaller.",
+    "clips": [
+     [
+      175029,
+      3,
+      0.25
+     ],
+     [
+      80296,
+      2,
+      0.55
+     ]
+    ]
+   },
+   {
+    "say": "Its brain.",
+    "clips": [
+     [
+      237551,
+      30,
+      0.45
+     ]
+    ]
+   },
+   {
+    "say": "An ostrich's eye is bigger than its brain. Luckily, it can outrun almost everything.",
+    "clips": [
+     [
+      85716,
+      2,
+      0.5
+     ],
+     [
+      175029,
+      12,
+      0.25
+     ]
+    ]
+   },
+   {
+    "say": "Follow for the next beast.",
+    "clips": [
+     [
+      44411,
+      2,
+      0.35
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cheetah",
+  "teaser": "The big cat that can't roar",
+  "reveal": 3,
+  "caption": "Deadly... and adorable 🐆 Did you know?\n#animals #wildlife #animalfacts #nature #didyouknow",
+  "scenes": [
+   {
+    "say": "This is one of the deadliest cats on Earth. But it has an embarrassing secret.",
+    "clips": [
+     [
+      119527,
+      2,
+      0.5
+     ],
+     [
+      80680,
+      3,
+      0.4
+     ]
+    ]
+   },
+   {
+    "say": "Lions roar. Tigers roar. This cat can't.",
+    "clips": [
+     [
+      82311,
+      3,
+      0.55
+     ],
+     [
+      143892,
+      3,
+      0.55
+     ],
+     [
+      202278,
+      1,
+      0.3
+     ]
+    ]
+   },
+   {
+    "say": "Its throat is built differently. So when it's happy, it makes a sound you already know.",
+    "clips": [
+     [
+      202278,
+      5,
+      0.3
+     ],
+     [
+      53486,
+      2,
+      0.3
+     ]
+    ]
+   },
+   {
+    "say": "It purrs.",
+    "clips": [
+     [
+      119527,
+      14,
+      0.5
+     ]
+    ]
+   },
+   {
+    "say": "Just like a house cat. And when it calls its cubs, it chirps like a bird.",
+    "clips": [
+     [
+      192688,
+      2,
+      0.45
+     ],
+     [
+      319746,
+      3,
+      0.35
+     ]
+    ]
+   },
+   {
+    "say": "Follow for the next beast.",
+    "clips": [
+     [
+      80680,
+      15,
+      0.4
+     ]
+    ]
+   }
+  ]
+ }
+]
