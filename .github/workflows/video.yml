@@ -1,6 +1,7 @@
 name: Video
 on:
   schedule:
+    - cron: "7 12 * * *"
     - cron: "7 16 * * *"
   workflow_dispatch:
     inputs:

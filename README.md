@@ -1,6 +1,6 @@
 # InstaTiktokdiy
 
-Makes and posts one video a day to Instagram, TikTok and YouTube. Runs from Actions -> Video, every day at 16:07 UTC.
+Makes and posts two videos a day to Instagram, TikTok and YouTube. Runs from Actions -> Video, every day at 12:07 and 16:07 UTC (often up to an hour late).
 
 | File | Job |
 |---|---|

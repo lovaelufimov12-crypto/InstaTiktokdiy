@@ -7,6 +7,7 @@ REPO=os.environ.get("GITHUB_REPOSITORY","lovaelufimov12-crypto/InstaTiktokdiy")
 CHANNELS={"instagram":"6b1fd76ace80d47a49ae7e45","tiktok":"6b1fd7fcce80d47a49ae8312","youtube":"6b1ff7c6ce80d47a49b04c0d"}
 QUERY="""mutation P($input: CreatePostInput!){createPost(input:$input){
  ... on PostActionSuccess{post{id status}} ... on MutationError{message}}}"""
+class Later(Exception): pass
 def git(*a): return subprocess.run(["git",*a],check=True,capture_output=True,text=True).stdout.strip()
 def save(msg,*paths):
     git("add",*paths)
@@ -28,6 +29,8 @@ def send(service,item,url,draft):
         headers={"Content-Type":"application/json","Authorization":"Bearer "+os.environ["BUFFER_API_KEY"],"User-Agent":"random-facts-diy"})
     res=json.load(urllib.request.urlopen(req,timeout=120))
     post=((res.get("data") or {}).get("createPost") or {}).get("post")
+    if service=="youtube" and post and post.get("status")=="error":
+        raise Later(f"youtube did not take {item['id']}, probably the daily limit. It is tried again next time.")
     if not post or post.get('status')=='error': raise RuntimeError(f"{service}: {json.dumps(res)}")
     print(service,"ok",post)
 def sheet(video,out):
@@ -88,6 +91,7 @@ def main(mode):
     for service,item in todo.items():
         if not item or item["id"] not in urls: continue
         try: send(service,item,urls[item["id"]],mode=="draft")
+        except Later as e: print("::warning::",e);continue
         except Exception as e: errors.append(str(e));continue
         if mode=="publish":
             state.setdefault(item["id"],[]).append(service)
