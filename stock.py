@@ -4,9 +4,17 @@ from PIL import Image
 import carpenter as cartoon
 from carpenter import voices,soundtrack,caption_at,card,headline,badge,follow,SR,W,H
 UA={"User-Agent":"Mozilla/5.0 random-facts-diy"}
+def api(url):
+    """Pixabay allows 100 calls a minute: wait and retry instead of failing."""
+    import time,urllib.error
+    for n in range(6):
+        try: return json.load(urllib.request.urlopen(urllib.request.Request(url,headers=UA),timeout=60))
+        except (urllib.error.HTTPError,urllib.error.URLError,TimeoutError) as e:
+            if getattr(e,"code",429) not in (429,500,502,503) or n==5: raise RuntimeError(f"Pixabay: {getattr(e,'code',e)}") from None
+            time.sleep(15)
 def search(q,key,**extra):
     url="https://pixabay.com/api/videos/?"+urllib.parse.urlencode({"key":key,"q":q,"safesearch":"true","per_page":50,"video_type":"film",**extra})
-    return json.load(urllib.request.urlopen(urllib.request.Request(url,headers=UA),timeout=60)).get("hits",[])
+    return api(url).get("hits",[])
 def fetch(q,key,used,tmp,need):
     def ok(h):
         tags=h.get("tags","").lower()
@@ -27,7 +35,7 @@ def fetch_id(vid,key,tmp):
 def is_ai(h): return bool(h.get("isAiGenerated")) or "ai generated" in h.get("tags","").lower() or "ai-generated" in h.get("tags","").lower()
 def photos(q,key,**extra):
     url="https://pixabay.com/api/?"+urllib.parse.urlencode({"key":key,"q":q,"safesearch":"true","per_page":50,"image_type":"photo",**extra})
-    return json.load(urllib.request.urlopen(urllib.request.Request(url,headers=UA),timeout=60)).get("hits",[])
+    return api(url).get("hits",[])
 def contact(queries,key,outdir="previews/search"):
     """Contact sheets, 10 searches per sheet: 7 film clips (v) and 5 photos (p) per search, to choose by eye."""
     from PIL import ImageDraw,ImageOps
