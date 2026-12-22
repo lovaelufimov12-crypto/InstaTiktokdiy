@@ -6,7 +6,7 @@
   "caption": "The third one is the strangest 🪼 Which animal should be next?\n#animals #wildlife #animalfacts #nature #didyouknow",
   "scenes": [
    {
-    "say": "This animal is missing three things you would die without.",
+    "say": "It's missing three things you'd die without. And it's still alive.",
     "clips": [
      [
       213616,
@@ -94,7 +94,7 @@
   "caption": "Now you can't unsee it 🦉 Did you know?\n#animals #wildlife #animalfacts #nature #didyouknow",
   "scenes": [
    {
-    "say": "There is a creepy reason owls turn their heads like this.",
+    "say": "Why does it turn its head like that? The reason is creepy.",
     "clips": [
      [
       102626,
@@ -109,7 +109,7 @@
     ]
    },
    {
-    "say": "They can twist up to 270 degrees. That could cut off the blood to your brain.",
+    "say": "Owls can twist up to 270 degrees. That could cut off the blood to your brain.",
     "clips": [
      [
       161402,
@@ -124,7 +124,7 @@
     ]
    },
    {
-    "say": "Owls have special arteries that keep the blood flowing. But why do they need to turn that far?",
+    "say": "They have special arteries that keep the blood flowing. But why do they need to turn that far?",
     "clips": [
      [
       91186,
@@ -182,7 +182,7 @@
   "caption": "Look at the nose 👀 Did you know this about polar bears?\n#animals #wildlife #animalfacts #nature #didyouknow",
   "scenes": [
    {
-    "say": "You have been wrong about this bear your whole life.",
+    "say": "This bear is not white. You've been wrong about it your whole life.",
     "clips": [
      [
       81455,
@@ -265,7 +265,7 @@
   "caption": "Not blood. Not sweat 🦛 Did you guess it?\n#animals #wildlife #animalfacts #nature #didyouknow",
   "scenes": [
    {
-    "say": "This animal looks like it is sweating blood.",
+    "say": "It looks like it's sweating blood. And something red really is leaking out.",
     "clips": [
      [
       133586,
@@ -280,7 +280,7 @@
     ]
    },
    {
-    "say": "A red liquid really does leak out of its skin. But it isn't blood. And it isn't even sweat.",
+    "say": "But it isn't blood. And it isn't even sweat.",
     "clips": [
      [
       216242,
@@ -353,7 +353,7 @@
   "caption": "It was never about hiding 🦎 What did you think?\n#animals #wildlife #animalfacts #nature #didyouknow",
   "scenes": [
    {
-    "say": "Everyone thinks chameleons change color to hide.",
+    "say": "It's not hiding. So why does it change color?",
     "clips": [
      [
       268193,
@@ -368,7 +368,7 @@
     ]
    },
    {
-    "say": "Mostly, they don't. When they're calm, many of them already match the leaves.",
+    "say": "Everyone thinks chameleons do it to blend in. But when they're calm, many already match the leaves.",
     "clips": [
      [
       216445,
@@ -436,12 +436,12 @@
  },
  {
   "id": "ostrich",
-  "teaser": "Its eye is bigger than its...",
+  "teaser": "Its eye is bigger than WHAT?",
   "reveal": 3,
   "caption": "Big eyes, small... 👀 Did you guess it?\n#animals #wildlife #animalfacts #nature #didyouknow",
   "scenes": [
    {
-    "say": "This bird has the biggest eyes of any land animal.",
+    "say": "Its eye is bigger than what? This bird has the biggest eyes of any land animal.",
     "clips": [
      [
       44411,
@@ -524,12 +524,12 @@
  },
  {
   "id": "cheetah",
-  "teaser": "The big cat that can't roar",
+  "teaser": "This big cat can't ROAR",
   "reveal": 3,
   "caption": "Deadly... and adorable 🐆 Did you know?\n#animals #wildlife #animalfacts #nature #didyouknow",
   "scenes": [
    {
-    "say": "This is one of the deadliest cats on Earth. But it has an embarrassing secret.",
+    "say": "This big cat can't roar. And it's hiding an embarrassing secret.",
     "clips": [
      [
       119527,
@@ -544,7 +544,7 @@
     ]
    },
    {
-    "say": "Lions roar. Tigers roar. This cat can't.",
+    "say": "Lions can. Tigers can. This one never will.",
     "clips": [
      [
       82311,
