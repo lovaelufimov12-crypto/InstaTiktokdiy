@@ -20,16 +20,19 @@ def send(service,item,url,draft):
           "youtube":{"youtube":{"title":item["title"].rstrip(".")[:100],"categoryId":"26","privacy":"public",
                                 "madeForKids":False,"isAiGenerated":True}}}[service]
     text=item["caption"]+(" #shorts" if service=="youtube" else "")
-    cr=f"media/{item['id']}.json"
-    if os.path.exists(cr): text+="\n"+json.load(open(cr))["credit"]
+    if os.path.exists(f"media/{item['id']}.mp4"): text+="\n🎥 Pixabay"
     inp={"channelId":CHANNELS[service],"text":text,"schedulingType":"automatic","mode":"shareNow",
          "metadata":meta,"assets":[{"video":{"url":url,"metadata":{"thumbnailOffset":500}}}]}
     if draft: inp.update(mode="addToQueue",saveToDraft=True)
     req=urllib.request.Request("https://api.buffer.com",
         data=json.dumps({"query":QUERY,"variables":{"input":inp}}).encode(),
         headers={"Content-Type":"application/json","Authorization":"Bearer "+os.environ["BUFFER_API_KEY"],"User-Agent":"random-facts-diy"})
-    res=json.load(urllib.request.urlopen(req,timeout=120))
-    post=((res.get("data") or {}).get("createPost") or {}).get("post")
+    for n in range(5):
+        res=json.load(urllib.request.urlopen(req,timeout=120))
+        post=((res.get("data") or {}).get("createPost") or {}).get("post")
+        # the file host can need a few minutes: Buffer then makes no post, so it is safe to ask again
+        if post or "could not be read" not in json.dumps(res) or n==4: break
+        print(service,"cannot read the video yet, waiting");time.sleep(90)
     if service=="youtube" and ((post or {}).get("status")=="error" or "maximum number of posts" in json.dumps(res)):
         raise Later(f"youtube did not take {item['id']}, probably the daily limit. It is tried again next time.")
     if not post or post.get('status')=='error': raise RuntimeError(f"{service}: {json.dumps(res)}")

@@ -1,6 +1,6 @@
 # InstaTiktokdiy
 
-Makes and posts one video a day to TikTok and YouTube. Instagram is paused, see `CHANNELS` in `publish.py`. Runs from Actions -> Video, every day at 16:07 UTC (often up to an hour late).
+Makes and posts one video a day to TikTok and YouTube. Instagram is paused, see `CHANNELS` in `publish.py`. Runs from Actions -> Video, every day at 22:07 UTC, late afternoon and evening in the USA (often up to an hour late).
 
 | File | Job |
 |---|---|
@@ -28,7 +28,8 @@ Rules for the words:
 1. First sentence: the surprise itself, at most 10 words. No "did you know".
 2. Then why or how, one step per sentence. Short words. Say it the way you would tell a friend.
 3. Save one good point for the last sentence. No "follow for more" in the voice, the button does that.
-4. 45 to 65 words in all (16 to 22 seconds), 8 to 10 shots, 1 to 3 seconds each.
+4. 38 to 48 words in all (13 to 17 seconds), 6 to 8 shots, 1 to 3 seconds each. Viewers leave after 4 to 8 seconds, so every word must earn its place.
+   Best so far: surprising origin stories of things everyone has at home (Scotch tape, bubble wrap, duct tape).
 5. Only facts that can be checked. If it is a story people tell, say "the story goes".
 
 Rules for the clips:
