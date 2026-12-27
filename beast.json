@@ -614,5 +614,621 @@
     ]
    }
   ]
+ },
+ {
+  "id": "octopus",
+  "teaser": "It has 3 hearts. One keeps STOPPING",
+  "reveal": 3,
+  "caption": "Three hearts, one problem 🐙 Did you know?\n#fyp #octopus #animalfacts #ocean #didyouknow",
+  "scenes": [
+   {
+    "say": "It has three hearts. But one of them keeps stopping.",
+    "clips": [
+     [
+      216284,
+      1,
+      0.6
+     ],
+     [
+      253705,
+      1,
+      0.5
+     ]
+    ]
+   },
+   {
+    "say": "Two hearts push blood through the gills. The third one feeds the rest of the body.",
+    "clips": [
+     [
+      152482,
+      5,
+      0.5
+     ],
+     [
+      253707,
+      2,
+      0.5
+     ]
+    ]
+   },
+   {
+    "say": "And that blood is blue, because it's full of copper. So when does the big heart stop?",
+    "clips": [
+     [
+      1198,
+      5,
+      0.5
+     ],
+     [
+      216284,
+      5,
+      0.6
+     ]
+    ]
+   },
+   {
+    "say": "When it swims.",
+    "clips": [
+     [
+      253705,
+      4,
+      0.5
+     ]
+    ]
+   },
+   {
+    "say": "That could be one reason it would rather crawl. Scientists still don't know exactly why it happens.",
+    "clips": [
+     [
+      1198,
+      25,
+      0.5
+     ],
+     [
+      152482,
+      25,
+      0.5
+     ]
+    ]
+   },
+   {
+    "say": "Follow for the next beast.",
+    "clips": [
+     [
+      253707,
+      6,
+      0.5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tiger",
+  "teaser": "Its prey sees it in the WRONG color",
+  "reveal": 3,
+  "caption": "Not what the deer sees 🐅 Did you guess it?\n#fyp #tiger #animalfacts #bigcats #didyouknow",
+  "scenes": [
+   {
+    "say": "Its prey sees it in the wrong color. And that mistake can be deadly.",
+    "clips": [
+     [
+      174896,
+      2,
+      0.39
+     ],
+     [
+      80796,
+      3,
+      0.55
+     ]
+    ]
+   },
+   {
+    "say": "To you, a tiger is bright orange. In a green forest, that should be terrible camouflage.",
+    "clips": [
+     [
+      145320,
+      2,
+      0.6
+     ],
+     [
+      213130,
+      2,
+      0.5
+     ]
+    ]
+   },
+   {
+    "say": "But deer can't see orange the way you do. Their eyes only pick up blue and green. So what do they see?",
+    "clips": [
+     [
+      143892,
+      4,
+      0.46
+     ],
+     [
+      80796,
+      14,
+      0.55
+     ]
+    ]
+   },
+   {
+    "say": "A green tiger.",
+    "clips": [
+     [
+      174896,
+      10,
+      0.39
+     ]
+    ]
+   },
+   {
+    "say": "The orange fades into the leaves, and the stripes break up its shape.",
+    "clips": [
+     [
+      213130,
+      10,
+      0.5
+     ],
+     [
+      145320,
+      10,
+      0.6
+     ]
+    ]
+   },
+   {
+    "say": "Follow for the next beast.",
+    "clips": [
+     [
+      143892,
+      18,
+      0.46
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "snake",
+  "teaser": "It has NEVER blinked. Not once.",
+  "reveal": 3,
+  "caption": "You would lose this staring contest 🐍 Did you know why?\n#fyp #snake #animalfacts #reptiles #didyouknow",
+  "scenes": [
+   {
+    "say": "It has never blinked. Not once. Not even when it sleeps.",
+    "clips": [
+     [
+      111135,
+      2,
+      0.55
+     ],
+     [
+      143409,
+      2,
+      0.57
+     ]
+    ]
+   },
+   {
+    "say": "Stare at it as long as you want. You will lose every single time.",
+    "clips": [
+     [
+      220923,
+      3,
+      0.46
+     ],
+     [
+      111135,
+      10,
+      0.55
+     ]
+    ]
+   },
+   {
+    "say": "And it's not because it's brave. Something is missing from its face. Can you see it?",
+    "clips": [
+     [
+      143409,
+      10,
+      0.57
+     ],
+     [
+      212433,
+      1,
+      0.5
+     ]
+    ]
+   },
+   {
+    "say": "It has no eyelids.",
+    "clips": [
+     [
+      111135,
+      18,
+      0.55
+     ]
+    ]
+   },
+   {
+    "say": "A clear scale covers each eye, like a built-in contact lens. And when it sheds its skin, the eye covers come off too.",
+    "clips": [
+     [
+      220923,
+      14,
+      0.46
+     ],
+     [
+      143409,
+      20,
+      0.57
+     ]
+    ]
+   },
+   {
+    "say": "Follow for the next beast.",
+    "clips": [
+     [
+      111135,
+      24,
+      0.55
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hummingbird",
+  "teaser": "At night, this bird can look DEAD",
+  "reveal": 3,
+  "caption": "It's not dead... 👀 Did you guess it?\n#fyp #hummingbird #animalfacts #birds #didyouknow",
+  "scenes": [
+   {
+    "say": "At night, this bird can look dead. And by morning, it's flying again.",
+    "clips": [
+     [
+      56128,
+      1,
+      0.39
+     ],
+     [
+      110462,
+      2,
+      0.39
+     ]
+    ]
+   },
+   {
+    "say": "By day, its heart can beat twelve hundred times a minute. It burns energy so fast, a night without food is dangerous.",
+    "clips": [
+     [
+      110462,
+      8,
+      0.39
+     ],
+     [
+      180483,
+      2,
+      0.87
+     ]
+    ]
+   },
+   {
+    "say": "So its heart can drop to forty beats, and its body goes cold as a rock. What's happening?",
+    "clips": [
+     [
+      263460,
+      2,
+      0.48
+     ],
+     [
+      56128,
+      5,
+      0.39
+     ]
+    ]
+   },
+   {
+    "say": "It shuts itself down.",
+    "clips": [
+     [
+      263460,
+      8,
+      0.48
+     ]
+    ]
+   },
+   {
+    "say": "It's called torpor. In the morning, it shivers until it's warm, and flies away.",
+    "clips": [
+     [
+      56128,
+      8,
+      0.39
+     ],
+     [
+      180483,
+      9,
+      0.87
+     ]
+    ]
+   },
+   {
+    "say": "Follow for the next beast.",
+    "clips": [
+     [
+      110462,
+      12,
+      0.39
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "shark",
+  "teaser": "It's missing something you have 206 of",
+  "reveal": 3,
+  "caption": "Not even one 🦈 Did you guess it?\n#fyp #shark #animalfacts #ocean #didyouknow",
+  "scenes": [
+   {
+    "say": "It's missing something you have two hundred and six of. And it doesn't need a single one.",
+    "clips": [
+     [
+      6681,
+      2,
+      0.5
+     ],
+     [
+      155552,
+      3,
+      0.3
+     ]
+    ]
+   },
+   {
+    "say": "It has rows of sharp teeth. It has powerful jaws. It's built to hunt.",
+    "clips": [
+     [
+      114099,
+      3,
+      0.6
+     ],
+     [
+      6681,
+      10,
+      0.5
+     ]
+    ]
+   },
+   {
+    "say": "But look inside, and one thing just isn't there. Can you guess what?",
+    "clips": [
+     [
+      155552,
+      20,
+      0.4
+     ],
+     [
+      182914,
+      3,
+      0.5
+     ]
+    ]
+   },
+   {
+    "say": "It has no bones.",
+    "clips": [
+     [
+      6681,
+      16,
+      0.5
+     ]
+    ]
+   },
+   {
+    "say": "Its skeleton is made of cartilage, like your nose and ears. That keeps it light and flexible in the water.",
+    "clips": [
+     [
+      182914,
+      14,
+      0.5
+     ],
+     [
+      114099,
+      12,
+      0.6
+     ]
+    ]
+   },
+   {
+    "say": "Follow for the next beast.",
+    "clips": [
+     [
+      155552,
+      35,
+      0.4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "frog",
+  "teaser": "It swallows with WHAT?",
+  "reveal": 3,
+  "caption": "You'll never look at a frog the same way 🐸 Did you know?\n#fyp #frog #animalfacts #wildlife #didyouknow",
+  "scenes": [
+   {
+    "say": "It swallows with what? The answer is staring right at you.",
+    "clips": [
+     [
+      108098,
+      1,
+      0.61
+     ],
+     [
+      106568,
+      2,
+      0.17
+     ]
+    ]
+   },
+   {
+    "say": "A frog grabs its prey with a sticky tongue. Then the whole thing has to go down in one piece.",
+    "clips": [
+     [
+      107294,
+      1,
+      0.9
+     ],
+     [
+      28247,
+      3,
+      0.24
+     ]
+    ]
+   },
+   {
+    "say": "That's not easy. So another body part drops down to help push. And it's not the tongue.",
+    "clips": [
+     [
+      81254,
+      3,
+      0.37
+     ],
+     [
+      113403,
+      2,
+      0.52
+     ]
+    ]
+   },
+   {
+    "say": "Its eyeballs.",
+    "clips": [
+     [
+      108098,
+      5,
+      0.61
+     ]
+    ]
+   },
+   {
+    "say": "They sink down into its throat and push the food. Without that, frogs in one study needed far more swallows.",
+    "clips": [
+     [
+      106568,
+      9,
+      0.17
+     ],
+     [
+      81254,
+      11,
+      0.37
+     ]
+    ]
+   },
+   {
+    "say": "Follow for the next beast.",
+    "clips": [
+     [
+      108098,
+      7,
+      0.61
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "giraffe",
+  "teaser": "How many bones are in this neck?",
+  "reveal": 3,
+  "caption": "What was your guess? 🦒\n#fyp #giraffe #animalfacts #wildlife #didyouknow",
+  "scenes": [
+   {
+    "say": "How many bones are in this neck? Your first guess is probably wrong.",
+    "clips": [
+     [
+      85690,
+      1,
+      0.45
+     ],
+     [
+      227950,
+      3,
+      0.46
+     ]
+    ]
+   },
+   {
+    "say": "This neck can be longer than you are tall. So is it fifty bones? A hundred?",
+    "clips": [
+     [
+      85689,
+      3,
+      0.2
+     ],
+     [
+      267188,
+      1,
+      0.66
+     ]
+    ]
+   },
+   {
+    "say": "Here's a clue. You have a neck too. And yours has exactly the same number.",
+    "clips": [
+     [
+      81661,
+      1,
+      0.55
+     ],
+     [
+      227950,
+      14,
+      0.46
+     ]
+    ]
+   },
+   {
+    "say": "Just seven.",
+    "clips": [
+     [
+      81661,
+      5,
+      0.55
+     ]
+    ]
+   },
+   {
+    "say": "But every one of them can be ten inches long. Yours are tiny.",
+    "clips": [
+     [
+      85690,
+      7,
+      0.45
+     ],
+     [
+      85689,
+      14,
+      0.2
+     ]
+    ]
+   },
+   {
+    "say": "Follow for the next beast.",
+    "clips": [
+     [
+      227950,
+      22,
+      0.46
+     ]
+    ]
+   }
+  ]
  }
 ]
