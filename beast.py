@@ -24,11 +24,11 @@ def clip(vid,tmp):
     v=h["videos"].get("large") or {};v=v if v.get("url") else h["videos"]["medium"]
     with urllib.request.urlopen(urllib.request.Request(v["url"],headers=UA),timeout=180) as r,open(path,"wb") as f: f.write(r.read())
     info={"id":vid,"user":h["user"]};json.dump(info,open(path+".json","w"));return path,info
-def frames(path,start,n,x,zin):
-    """n frames cropped to 9:16 around x (0..1), with a slow push in or out."""
+def frames(path,start,n,x,zin,prey=False):
+    """n frames cropped to 9:16 around x (0..1), with a slow push in or out. prey: orange shown as green, as red-green colorblind prey see it."""
     d=n/FPS
     vf=(f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}:(iw-ow)*{x}:(ih-oh)/2,"
-        "eq=contrast=1.06:saturation=1.12:brightness=-0.03")
+        "eq=contrast=1.06:saturation=1.12:brightness=-0.03"+(",colorchannelmixer=rr=.30:rg=.45:rb=0:gr=.50:gg=.50:gb=0" if prey else ""))
     p=subprocess.Popen(["ffmpeg","-loglevel","error","-stream_loop","-1","-ss",f"{start}","-i",path,"-t",f"{d+.2:.3f}","-vf",vf,
         "-f","rawvideo","-pix_fmt","rgb24","-"],stdout=subprocess.PIPE,stderr=subprocess.DEVNULL)
     last=None
@@ -114,7 +114,7 @@ def render(item,out,tmp):
         n=round(dur*FPS);tl=timeline(s["say"],len(part)/SR);cache={};cl=s["clips"];k=0
         for j,c in enumerate(cl):
             m=n*(j+1)//len(cl)-n*j//len(cl);path,info=clip(c[0],tmp);users.append(info["user"])
-            for f in frames(path,c[1],m,c[2],(i+j)%2==0):
+            for f in frames(path,c[1],m,c[2],(i+j)%2==0,len(c)>3):
                 sec=k/FPS-.1;ix=next((q for q,(e,_,_) in enumerate(tl) if sec<e),len(tl)-1)
                 if ix not in cache: cache[ix]=caption(tl[ix][1],tl[ix][2],i==item["reveal"])
                 f.paste(sh,(0,0),sh);f.paste(tz,(0,0),tz) if i<item["reveal"] else None
