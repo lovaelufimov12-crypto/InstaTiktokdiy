@@ -1,5 +1,6 @@
 """Interactive beast videos: guess (zoomed detail), vs (two animals), lie (one false statement).
-Called from beast.py for items with "kind":"quiz". A clip is [pixabay id, start second, x, y, zoom], x and y 0..1."""
+Called from beast.py for items with "kind":"quiz". A clip is [pixabay id, start second, x, y, zoom], x and y 0..1.
+A guess round may have a second clip that shows the whole animal at the answer."""
 import json,math,os,subprocess
 import numpy as np
 from PIL import Image,ImageDraw,ImageEnhance
@@ -62,7 +63,7 @@ def draw(item,r,i,cl,phase,p,sec):
     """One frame. phase: ask, count, show. p: 0..1 in the phase, sec: seconds in the phase."""
     n=len(item["rounds"]);t=r["type"]
     if t=="guess":
-        c=cl[0];z=c.z*(1+.05*sec/2) if phase!="show" else 1.02+(c.z-1)*max(0,1-sec/.3)**2
+        c=cl[-1] if phase=="show" else cl[0];z=c.z*(1+.05*sec/2) if phase!="show" else 1.02+(cl[0].z-1)*max(0,1-sec/.3)**2
         im=c.crop(W,H,z);d=ImageDraw.Draw(im);head(d,item)
         pill(d,(540,420),f"{LEVEL[min(i,3)]}  {i+1}/{n}",44,[GRN,YEL,(255,149,0),RED][min(i,3)])
         if phase=="count": ring(d,(540,1330),3*(1-p))
@@ -77,7 +78,7 @@ def draw(item,r,i,cl,phase,p,sec):
             if phase=="show" and q!=win: v=ImageEnhance.Brightness(v.convert("L").convert("RGB")).enhance(.35)
             im.paste(v,(0,q*h))
         d=ImageDraw.Draw(im);head(d,item);d.rectangle((0,952,W,968),fill=WHT)
-        for q,y in((0,800),(1,1370)):
+        for q,y in((0,800),(1,1155)):
             ok=phase=="show" and q==win;text(d,(540,y),r["names"][q],120 if not ok else int(140*pop(sec)),GRN if ok else WHT if phase!="show" else (150,150,150),sw=12)
             if ok: d.rectangle((8,q*960+8,W-8,q*960+952),outline=GRN,width=16)
             s=r.get("stats",["",""])[q]
@@ -145,7 +146,8 @@ def render(item,out,tmp):
         cl=[Clip(c,tmp) for c in r["clips"]];users+=[c.user for c in cl]
         for name,n in ph:
             for k in range(n):
-                for c in cl: c.next()
+                for q,c in enumerate(cl):
+                    if r["type"]!="guess" or q==(len(cl)-1 if name=="show" else 0): c.next()
                 im=draw(item,r,i,cl,name,k/n,k/FPS)
                 if name=="show" and k<4: im=Image.blend(im,Image.new("RGB",(W,H),WHT),.55*(1-k/4))
                 ImageDraw.Draw(im).rectangle((0,0,int(W*(done+1)/total),12),fill=YEL);enc.stdin.write(im.tobytes());done+=1
