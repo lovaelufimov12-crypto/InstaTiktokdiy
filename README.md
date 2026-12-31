@@ -43,6 +43,7 @@ Rules for the clips:
 - `search:duct tape|air duct` makes contact sheets in `previews/search/`. Ids are in `index.json`.
 - `check:padlock-hole|velcro` or `check:all` makes one picture per shot in `previews/check/`.
 - `test:padlock-hole` makes the whole video in `previews/`. None of these post anything.
+- `catchup:2027-01-01T17:00:00Z|2027-01-01T20:00:00Z` **does post**: it schedules videos YouTube lacks, one per time.
 
 Raise `VERSION` in `stock.py` when the look changes: videos made with an older version are then rebuilt before they are posted.
 

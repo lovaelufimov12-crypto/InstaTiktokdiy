@@ -14,7 +14,7 @@ def save(msg,*paths):
     git("add",*paths)
     if git("status","--porcelain",*paths):
         git("commit","-m",msg);git("pull","--rebase");git("push")
-def send(service,item,url,draft):
+def send(service,item,url,draft,due=None):
     meta={"instagram":{"instagram":{"type":"reel","shouldShareToFeed":True,"isAiGenerated":True}},
           "tiktok":{"tiktok":{"isAiGenerated":True}},
           "youtube":{"youtube":{"title":item["title"].rstrip(".")[:100],"categoryId":"26","privacy":"public",
@@ -24,6 +24,7 @@ def send(service,item,url,draft):
     inp={"channelId":CHANNELS[service],"text":text,"schedulingType":"automatic","mode":"shareNow",
          "metadata":meta,"assets":[{"video":{"url":url,"metadata":{"thumbnailOffset":500}}}]}
     if draft: inp.update(mode="addToQueue",saveToDraft=True)
+    if due: inp.update(mode="customScheduled",dueAt=due)
     req=urllib.request.Request("https://api.buffer.com",
         data=json.dumps({"query":QUERY,"variables":{"input":inp}}).encode(),
         headers={"Content-Type":"application/json","Authorization":"Bearer "+os.environ["BUFFER_API_KEY"],"User-Agent":"random-facts-diy"})
@@ -34,7 +35,7 @@ def send(service,item,url,draft):
         if post or "could not be read" not in json.dumps(res) or n==4: break
         print(service,"cannot read the video yet, waiting");time.sleep(90)
     if service=="youtube" and ((post or {}).get("status")=="error" or "maximum number of posts" in json.dumps(res)):
-        raise Later(f"youtube did not take {item['id']}, probably the daily limit. It is tried again next time.")
+        raise Later(f"youtube did not take {item['id']}, probably the daily limit. It is tried again next time. {json.dumps(res)[:300]}")
     if not post or post.get('status')=='error': raise RuntimeError(f"{service}: {json.dumps(res)}")
     print(service,"ok",post)
 def sheet(video,out):
@@ -49,7 +50,21 @@ def fresh(path):
     """True when the video was made by the current version of the video engine."""
     try: return os.path.exists(path) and json.load(open(path[:-4]+".json")).get("version")==VERSION
     except FileNotFoundError: return False
+def catchup(times):
+    """catchup:<UTC time>|<UTC time>: puts the videos YouTube lacks but TikTok has had in Buffer's schedule, one per time.
+    Stops at the first refusal; the rest stay in the normal daily queue."""
+    items=json.load(open("content.json"));state=json.load(open("state.json"))
+    todo=[x for x in items if "shots" in x and "tiktok" in state.get(x["id"],[]) and "youtube" not in state.get(x["id"],[])]
+    for item,due in zip(todo,times):
+        path=f"media/{item['id']}.mp4"
+        if not fresh(path): render(item,path)
+        save(f"Add video {item['id']}",path,path[:-4]+".json")
+        url=f"https://cdn.jsdelivr.net/gh/{REPO}@{git('rev-parse','HEAD')}/{path}"
+        send("youtube",item,url,False,due)
+        state.setdefault(item["id"],[]).append("youtube")
+        json.dump(state,open("state.json","w"),indent=1);save(f"Scheduled {item['id']} for youtube at {due}","state.json")
 def main(mode):
+    if mode.startswith("catchup:"): return catchup(mode[8:].split("|"))
     if mode.startswith("search:"):
         from stock import contact
         contact(mode[7:].split("|"),os.environ["PIXABAY_API_KEY"]);return save("Clip search","previews")
