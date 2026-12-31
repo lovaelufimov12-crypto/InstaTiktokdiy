@@ -11,7 +11,7 @@ import carpenter as cartoon
 from carpenter import follow,F,W,H
 from render import wrap
 import voice
-FPS=30;SR=44100;VERSION=2
+FPS=30;SR=44100;VERSION=3
 YELLOW=(255,214,64);WHITE=(255,255,255)
 UA={"User-Agent":"Mozilla/5.0 random-facts-diy"}
 def api(url):

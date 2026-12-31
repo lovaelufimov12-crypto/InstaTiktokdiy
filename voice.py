@@ -2,7 +2,7 @@
 import os,re,subprocess
 import numpy as np
 SR=44100
-VOICE=os.environ.get("KOKORO_VOICE","am_michael");SPEED=1.06
+VOICE=os.environ.get("KOKORO_VOICE","af_heart");SPEED=1.06
 ONES="zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
 TENS="_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
 IPA={"tʃ":"CH","dʒ":"JH","ʧ":"CH","ʤ":"JH","aɪ":"AY","aʊ":"AW","eɪ":"EY","oʊ":"OW","ɔɪ":"OY","ɑ":"AA","æ":"AE","ʌ":"AH","ə":"AH","ɐ":"AH","ɔ":"AO","ɛ":"EH",
