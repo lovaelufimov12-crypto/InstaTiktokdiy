@@ -1232,5 +1232,551 @@
     ]
    }
   ]
+ },
+ {
+  "id": "quiz-eyes",
+  "kind": "quiz",
+  "title": "GUESS THE ANIMAL",
+  "sub": "from just the eye",
+  "caption": "Be honest, how many did you get? 👁️\n#fyp #animals #animalfacts #quiz #didyouknow",
+  "rounds": [
+   {
+    "type": "guess",
+    "ask": "Can you guess all four from just the eye?",
+    "answer": "TIGER",
+    "tell": "Tiger. Too easy.",
+    "clips": [
+     [
+      174896,
+      8,
+      0.43,
+      0.35,
+      2.3
+     ]
+    ]
+   },
+   {
+    "type": "guess",
+    "ask": "Number two.",
+    "answer": "EAGLE",
+    "tell": "Bald eagle.",
+    "clips": [
+     [
+      236808,
+      0.5,
+      0.52,
+      0.33,
+      2.3
+     ]
+    ]
+   },
+   {
+    "type": "guess",
+    "ask": "Getting harder.",
+    "answer": "FROG",
+    "tell": "Tree frog!",
+    "clips": [
+     [
+      108098,
+      1,
+      0.44,
+      0.38,
+      2.3
+     ]
+    ]
+   },
+   {
+    "type": "guess",
+    "ask": "This one is the hardest.",
+    "answer": "CHAMELEON",
+    "tell": "Chameleon! How many did you get?",
+    "clips": [
+     [
+      233037,
+      2,
+      0.43,
+      0.47,
+      2.2
+     ]
+    ],
+    "end": "COMMENT YOUR SCORE"
+   }
+  ]
+ },
+ {
+  "id": "vs-deadly",
+  "kind": "quiz",
+  "title": "WHICH KILLS MORE?",
+  "sub": "people every year",
+  "caption": "The last one is a shock 😳 Did you get all 3?\n#fyp #deadliestanimals #animalfacts #wildlife #didyouknow",
+  "rounds": [
+   {
+    "type": "vs",
+    "ask": "Which one kills more people? Shark, or lion?",
+    "names": [
+     "SHARK",
+     "LION"
+    ],
+    "win": "b",
+    "tell": "Lion. Sharks kill about six people a year.",
+    "clips": [
+     [
+      155552,
+      36,
+      0.5,
+      0.45,
+      1
+     ],
+     [
+      82311,
+      3,
+      0.55,
+      0.45,
+      1
+     ]
+    ],
+    "stats": [
+     "about 6 a year",
+     ""
+    ]
+   },
+   {
+    "type": "vs",
+    "ask": "Okay. Lion, or crocodile?",
+    "names": [
+     "LION",
+     "CROCODILE"
+    ],
+    "win": "b",
+    "tell": "Crocodile. About a thousand a year.",
+    "clips": [
+     [
+      215846,
+      1,
+      0.55,
+      0.6,
+      1
+     ],
+     [
+      34564,
+      1,
+      0.6,
+      0.5,
+      1
+     ]
+    ],
+    "stats": [
+     "",
+     "about 1,000 a year"
+    ]
+   },
+   {
+    "type": "vs",
+    "ask": "Last one. Crocodile, or snake?",
+    "names": [
+     "CROCODILE",
+     "SNAKE"
+    ],
+    "win": "b",
+    "tell": "Snake. Around a hundred thousand, every year!",
+    "clips": [
+     [
+      111289,
+      1,
+      0.4,
+      0.5,
+      1
+     ],
+     [
+      111135,
+      3,
+      0.5,
+      0.45,
+      1
+     ]
+    ],
+    "stats": [
+     "about 1,000 a year",
+     "about 100,000 a year"
+    ],
+    "end": "DID YOU GET ALL 3?"
+   }
+  ]
+ },
+ {
+  "id": "lie-mix",
+  "kind": "quiz",
+  "title": "ONE IS A LIE",
+  "sub": "can you spot it?",
+  "caption": "Did it fool you? 🤥 Comment your guess\n#fyp #animals #animalfacts #wildlife #didyouknow",
+  "rounds": [
+   {
+    "type": "fact",
+    "ask": "One of these is a lie. One. Frogs swallow with their eyes.",
+    "text": "Frogs swallow with their eyes",
+    "clips": [
+     [
+      108098,
+      1,
+      0.6,
+      0.5,
+      1
+     ]
+    ]
+   },
+   {
+    "type": "fact",
+    "ask": "Two. Owls can spin their heads all the way around.",
+    "text": "Owls can spin their heads all the way around",
+    "clips": [
+     [
+      93235,
+      1,
+      0.48,
+      0.5,
+      1
+     ]
+    ]
+   },
+   {
+    "type": "fact",
+    "ask": "Three. Sharks have no bones.",
+    "text": "Sharks have zero bones",
+    "clips": [
+     [
+      155552,
+      36,
+      0.5,
+      0.5,
+      1
+     ]
+    ]
+   },
+   {
+    "type": "lie",
+    "ask": "Which one is the lie?",
+    "tell": "Number two! Owls stop at two hundred and seventy degrees.",
+    "lie": 1,
+    "clips": [
+     [
+      102626,
+      2,
+      0.55,
+      0.5,
+      1
+     ]
+    ],
+    "end": "DID IT FOOL YOU?",
+    "end_at": 1.4
+   }
+  ]
+ },
+ {
+  "id": "quiz-skin",
+  "kind": "quiz",
+  "title": "GUESS THE ANIMAL",
+  "sub": "from just the skin",
+  "caption": "Number 4 is evil 😈 What was your score?\n#fyp #animals #animalfacts #quiz #didyouknow",
+  "rounds": [
+   {
+    "type": "guess",
+    "ask": "Can you guess all four from just the skin?",
+    "answer": "GIRAFFE",
+    "tell": "Giraffe. Easy.",
+    "clips": [
+     [
+      85689,
+      3,
+      0.7,
+      0.6,
+      2.4
+     ]
+    ]
+   },
+   {
+    "type": "guess",
+    "ask": "Number two.",
+    "answer": "ELEPHANT",
+    "tell": "Elephant.",
+    "clips": [
+     [
+      217512,
+      3,
+      0.75,
+      0.55,
+      2.4
+     ]
+    ]
+   },
+   {
+    "type": "guess",
+    "ask": "Look closely.",
+    "answer": "CROCODILE",
+    "tell": "Crocodile!",
+    "clips": [
+     [
+      34564,
+      1,
+      0.25,
+      0.35,
+      2.4
+     ]
+    ]
+   },
+   {
+    "type": "guess",
+    "ask": "This one is really hard.",
+    "answer": "OCTOPUS",
+    "tell": "It's an octopus! How many did you get?",
+    "clips": [
+     [
+      216284,
+      2,
+      0.42,
+      0.4,
+      2.6
+     ]
+    ],
+    "end": "COMMENT YOUR SCORE"
+   }
+  ]
+ },
+ {
+  "id": "vs-heavy",
+  "kind": "quiz",
+  "title": "WHICH IS HEAVIER?",
+  "sub": "get all 3 right",
+  "caption": "Giraffe or hippo? 😅 What did you say?\n#fyp #animals #animalfacts #wildlife #didyouknow",
+  "rounds": [
+   {
+    "type": "vs",
+    "ask": "Which one is heavier? Tiger, or polar bear?",
+    "names": [
+     "TIGER",
+     "POLAR BEAR"
+    ],
+    "win": "b",
+    "tell": "Polar bear. More than twice as heavy.",
+    "clips": [
+     [
+      80796,
+      3,
+      0.53,
+      0.4,
+      1
+     ],
+     [
+      81455,
+      0.3,
+      0.45,
+      0.4,
+      1
+     ]
+    ],
+    "stats": [
+     "up to 660 lb",
+     "up to 1,500 lb"
+    ]
+   },
+   {
+    "type": "vs",
+    "ask": "Giraffe, or hippo?",
+    "names": [
+     "GIRAFFE",
+     "HIPPO"
+    ],
+    "win": "b",
+    "tell": "Hippo! And it's not even close.",
+    "clips": [
+     [
+      85690,
+      6.5,
+      0.45,
+      0.3,
+      1
+     ],
+     [
+      215533,
+      3,
+      0.55,
+      0.5,
+      1
+     ]
+    ],
+    "stats": [
+     "",
+     ""
+    ]
+   },
+   {
+    "type": "vs",
+    "ask": "Hippo, or elephant?",
+    "names": [
+     "HIPPO",
+     "ELEPHANT"
+    ],
+    "win": "b",
+    "tell": "Elephant. It can weigh as much as four hippos.",
+    "clips": [
+     [
+      133586,
+      1,
+      0.3,
+      0.5,
+      1
+     ],
+     [
+      126213,
+      1,
+      0.55,
+      0.45,
+      1
+     ]
+    ],
+    "stats": [
+     "",
+     "= about 4 hippos"
+    ],
+    "end": "DID YOU GET ALL 3?"
+   }
+  ]
+ },
+ {
+  "id": "lie-snake",
+  "kind": "quiz",
+  "title": "ONE IS A LIE",
+  "sub": "about snakes",
+  "caption": "Most people get this wrong 🐍 Which one did you pick?\n#fyp #snake #animalfacts #reptiles #didyouknow",
+  "rounds": [
+   {
+    "type": "fact",
+    "ask": "One of these is a lie. One. Snakes can never blink.",
+    "text": "Snakes can never blink",
+    "clips": [
+     [
+      111135,
+      2,
+      0.53,
+      0.47,
+      1
+     ]
+    ]
+   },
+   {
+    "type": "fact",
+    "ask": "Two. Snakes smell with their tongue.",
+    "text": "Snakes smell with their tongue",
+    "clips": [
+     [
+      143409,
+      2,
+      0.55,
+      0.5,
+      1
+     ]
+    ]
+   },
+   {
+    "type": "fact",
+    "ask": "Three. Snakes are completely deaf.",
+    "text": "Snakes are completely deaf",
+    "clips": [
+     [
+      220923,
+      3,
+      0.47,
+      0.6,
+      1
+     ]
+    ]
+   },
+   {
+    "type": "lie",
+    "ask": "Which one is the lie?",
+    "tell": "Number three! Snakes can hear you.",
+    "lie": 2,
+    "clips": [
+     [
+      111135,
+      14,
+      0.53,
+      0.47,
+      1
+     ]
+    ],
+    "end": "DID IT FOOL YOU?",
+    "end_at": 1
+   }
+  ]
+ },
+ {
+  "id": "quiz-eyes-2",
+  "kind": "quiz",
+  "title": "GUESS THE ANIMAL",
+  "sub": "from just the eye",
+  "caption": "The last one is watching you 👀 Your score?\n#fyp #animals #animalfacts #quiz #didyouknow",
+  "rounds": [
+   {
+    "type": "guess",
+    "ask": "Can you guess all four from just the eye?",
+    "answer": "LION",
+    "tell": "Lion.",
+    "clips": [
+     [
+      99890,
+      2,
+      0.49,
+      0.42,
+      2.2
+     ]
+    ]
+   },
+   {
+    "type": "guess",
+    "ask": "Number two.",
+    "answer": "OSTRICH",
+    "tell": "Ostrich!",
+    "clips": [
+     [
+      44411,
+      1,
+      0.52,
+      0.27,
+      2.4
+     ]
+    ]
+   },
+   {
+    "type": "guess",
+    "ask": "Careful with this one.",
+    "answer": "SNAKE",
+    "tell": "Rattlesnake.",
+    "clips": [
+     [
+      111135,
+      3,
+      0.53,
+      0.47,
+      2.0
+     ]
+    ]
+   },
+   {
+    "type": "guess",
+    "ask": "Last one. Good luck.",
+    "answer": "SHARK",
+    "tell": "Shark! How many did you get?",
+    "clips": [
+     [
+      155552,
+      36,
+      0.49,
+      0.41,
+      2.6
+     ]
+    ],
+    "end": "COMMENT YOUR SCORE"
+   }
+  ]
  }
 ]

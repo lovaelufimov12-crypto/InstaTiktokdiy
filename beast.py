@@ -148,7 +148,7 @@ def main(mode):
     tmp=tempfile.mkdtemp()
     for x in todo:
         path=f"media/beast/{x['id']}.mp4"
-        if not os.path.exists(path): render(x,path,tmp);print("rendered",path,os.path.getsize(path)//1024,"kB")
+        if not os.path.exists(path): (__import__('quiz').render if x.get('kind')=='quiz' else render)(x,path,tmp);print("rendered",path,os.path.getsize(path)//1024,"kB")
     save("Beast videos","media/beast")
     if mode!="publish": return
     x=todo[0];path=f"media/beast/{x['id']}.mp4"
