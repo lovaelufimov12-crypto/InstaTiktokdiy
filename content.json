@@ -662,7 +662,7 @@
  "shots": [
   ["There's a tiny hole in your airplane window.", "p6867678"],
   ["And it's supposed to be there.", "p6511878/40"],
-  ["The window has three layers.", "v10834@2"],
+  ["The window has three layers.", "v10834@2/30"],
   ["The outer one takes the pressure.", "v32975@2"],
   ["The hole lets the middle one stay as a backup.", "p2588202"],
   ["It also keeps your window from fogging up.", "p6897046"],
@@ -672,13 +672,13 @@
  "title": "The number on your tape measure",
  "caption": "It's not the model number 📏\nWhat number is on yours? 👇\n#tools #diy #construction #diyfacts",
  "shots": [
-  ["There's a number printed on your tape measure.", "p2202258/40"],
+  ["There's a number printed on your tape measure.", "p2202258/100"],
   ["It's the length of the case itself.", "p10561550"],
   ["Say you're measuring inside a window.", "p2563976"],
   ["Don't bend the tape into the corner.", "p2157306/70"],
   ["Push the case against the side,", "p2209756"],
   ["and add that number.", "p4070631"],
-  ["What number is on yours?", "p2202258/65"]
+  ["What number is on yours?", "p2202258/85"]
  ]},
 {"id": "pen-cap", "kind": "f",
  "title": "Why your pen cap has a hole",
@@ -710,10 +710,10 @@
  "shots": [
   ["Your jeans have a tiny pocket for a reason.", "p2160265/75"],
   ["It's not for coins.", "v68559@3"],
-  ["In the 1800s, workers carried pocket watches.", "p560937"],
+  ["In the 1800s, workers carried pocket watches.", "p3179167"],
   ["So Levi's added a small pocket to keep them safe.", "p428614"],
   ["The watches are gone,", "v151868@2"],
-  ["but the pocket never left.", "v20457@2"],
+  ["but the pocket never left.", "p428614/15"],
   ["What do you keep in yours?", "p2160265/60"]
  ]},
 {"id": "tire-bars", "kind": "f",
@@ -735,7 +735,7 @@
   ["The lines on this knife aren't decoration.", "p2202190"],
   ["They're made to snap off.", "p1668382"],
   ["When the tip gets dull, you break off one piece,", "p10500205"],
-  ["and get a fresh, sharp edge.", "p2202190/20"],
+  ["and get a fresh, sharp edge.", "p1668382/25"],
   ["The inventor got the idea from a chocolate bar.", "p183543"],
   ["Use pliers, and point it away from you.", "p10561550/95"],
   ["When did you last snap yours?", "p10500205/35"]
@@ -749,7 +749,7 @@
   ["Lace it into a small loop on each side.", "p5020612"],
   ["Cross the laces through the loops, and pull.", "v8257@2"],
   ["Now your heel stops slipping.", "v188159@2"],
-  ["Runners use it to avoid blisters.", "v15748@1"],
+  ["Runners use it to avoid blisters.", "p4782722"],
   ["Do your shoes have it?", "p2216498"]
  ]},
 {"id": "keyboard-bumps", "kind": "f",
