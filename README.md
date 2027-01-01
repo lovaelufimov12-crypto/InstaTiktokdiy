@@ -29,7 +29,8 @@ Rules for the words:
 2. Then why or how, one step per sentence. Short words. Say it the way you would tell a friend.
 3. Save one good point for the last sentence. No "follow for more" in the voice, the button does that.
 4. 38 to 48 words in all (13 to 17 seconds), 6 to 8 shots, 1 to 3 seconds each. Viewers leave after 4 to 8 seconds, so every word must earn its place.
-   Best so far: surprising origin stories of things everyone has at home (Scotch tape, bubble wrap, duct tape).
+   Best on YouTube: a hidden detail on something the viewer owns and can check right now (tape measure marks, 2x4). Best watch time on TikTok: origin stories of things at home.
+   End with a question the viewer can answer by looking at their own thing.
 5. Only facts that can be checked. If it is a story people tell, say "the story goes".
 
 Rules for the clips:
