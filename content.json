@@ -634,6 +634,17 @@
   ["People forgot the boots,", "p682712"],
   ["but kept the name.", "p2979818"]
  ]},
+{"id": "tape-hook", "kind": "f",
+ "title": "Your tape measure isn't broken",
+ "caption": "That wobbly hook is there on purpose 📏\nDid you ever try to fix it? 👇\n#tools #diy #woodworking #diyfacts",
+ "shots": [
+  ["The hook on your tape measure is loose.", "p2202258/0"],
+  ["Please don't fix it.", "p10561550"],
+  ["It slides by exactly its own thickness.", "p4070631"],
+  ["Push it against a wall, it slides in.", "p450106"],
+  ["Hook it over a board, it slides out.", "p5446219"],
+  ["So you always start at true zero.", "p2209756"]
+ ]},
 {"id": "jacuzzi", "kind": "f",
  "title": "Jacuzzi is a real family name",
  "caption": "From airplane propellers to hot tubs 🛁\nDid you know this one? 👇\n#history #inventions #didyouknow #diyfacts",
@@ -657,17 +668,6 @@
   ["and found a winner. Bamboo.", "v253831@1"],
   ["It could glow for over a thousand hours.", "v302739@1/60"],
   ["He just made one worth buying.", "p3489395"]
- ]},
-{"id": "tape-hook", "kind": "f",
- "title": "Your tape measure isn't broken",
- "caption": "That wobbly hook is there on purpose 📏\nDid you ever try to fix it? 👇\n#tools #diy #woodworking #diyfacts",
- "shots": [
-  ["The hook on your tape measure is loose.", "p2202258/0"],
-  ["Please don't fix it.", "p10561550"],
-  ["It slides by exactly its own thickness.", "p4070631"],
-  ["Push it against a wall, it slides in.", "p450106"],
-  ["Hook it over a board, it slides out.", "p5446219"],
-  ["So you always start at true zero.", "p2209756"]
  ]},
 {"id": "wood-glue", "kind": "f",
  "title": "Wood glue can be stronger than wood",
